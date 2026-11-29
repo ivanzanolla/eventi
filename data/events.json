@@ -1,23 +1,23 @@
 {
-"generated": "2026-11-28T14:02+01:00",
+"generated": "2026-11-29T14:27+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 39
+"count": 36
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 17
+"count": 14
 },
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 65
+"count": 60
 },
 {
 "name": "il Tacco di Bacco",
@@ -29,7 +29,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 97
+"count": 96
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -47,7 +47,7 @@
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Mart Rovereto",
@@ -293,75 +293,6 @@
 "id": "f1aed46e50"
 },
 {
-"title": "34^ Rassegna Corale Sot L’Ansul",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://www.turismofvg.it/eventi/34-rassegna-corale-sot-l-ansul",
-"src": "Turismo FVG",
-"time": "20:45",
-"town": "Cordenons",
-"prov": "PN",
-"id": "0dcdba9a77"
-},
-{
-"title": "37^ Rassegna di Musica Sacra \"Don Sergio Manfroi\"",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/37-rassegna-di-musica-sacra-don-sergio-manfroi?day=2026-11-28",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa B.V. Maria Annunziata",
-"town": "Sedico",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/37-rassegna-di-musica-sacra-don-sergio-manfroi-908ee024-e148-475a-a6d7-2d04b9a7bea2/123249/image-thumb__123249__thumb500/images-trn-1-a58e29ec-963a-4639-8c56-f2da051d4f12-99-image.jpg",
-"id": "55b129cfff"
-},
-{
-"title": "APERTURA STRAORDINARIA DEL MUSEO DEL VINO DI VO' (PD)",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/apertura-straordinaria-del-museo-del-vino-di-vo-pd/",
-"src": "Veneto Segreto",
-"venue": "Musei",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/9e608e520f343fa48a9e8bc0c3e709b1.webp",
-"price": "12€",
-"id": "8cd16dfb22"
-},
-{
-"title": "Club56 Live Music & Atmosphere \"Alberto Visentin & Rob Daz\"",
-"cat": "concerti",
-"start": "2026-11-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/club56-live-music-atmosphere-alberto-visentin-rob-daz?day=2026-11-28",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Mansarda G.Belli - ex asilo vecio",
-"town": "San Vito di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/club56-live-music-atmosphere-alberto-visentin-rob-daz-d792712d-b929-449b-9097-f56a271ef89b/121618/image-thumb__121618__thumb500/images-trn-1-df73be2f-db69-4a79-abb9-3a441a0723c6-99-image.jpg",
-"id": "7a6d20b737"
-},
-{
-"title": "Concerto Corale",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-corale-10?day=2026-11-28",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa della Beata Vergine Maria Annunziata",
-"town": "Sedico",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-corale-abe962b1-6f2c-4e4a-9aba-47ae941e2612/123378/image-thumb__123378__thumb500/images-trn-1-a7436316-77bf-4e19-9ccb-99773c7cb9c2-99-image.jpg",
-"id": "8a5c0f6241"
-},
-{
-"title": "Delegazione FAI Trieste - Atelier d' Artista 2026",
-"cat": "mostre",
-"start": "2026-11-28",
-"url": "https://www.turismofvg.it/eventi/delegazione-fai-trieste-atelier-d-artista-2026",
-"src": "Turismo FVG",
-"town": "Trieste, Muggia",
-"prov": "TS",
-"id": "b8e0e84a2d"
-},
-{
 "title": "FRIDA e MARILYN. Destini incrociati. Amori, Passioni e Tormenti tra fotografia e arte",
 "cat": "mostre",
 "start": "2026-11-28",
@@ -375,16 +306,6 @@
 "id": "361269ee58"
 },
 {
-"title": "Flor de Amor - Costruiamo insieme la corona dell'Avvento!",
-"cat": "mostre",
-"start": "2026-11-28",
-"url": "https://www.turismofvg.it/eventi/flor-de-amor-costruiamo-insieme-la-corona-dell-avvento",
-"src": "Turismo FVG",
-"town": "Muggia",
-"prov": "TS",
-"id": "469d26ff3c"
-},
-{
 "title": "Fronti opposti. Arte italiana tra Guttuso e Vedova",
 "cat": "mostre",
 "start": "2026-11-28",
@@ -396,138 +317,6 @@
 "prov": "TN",
 "img": "https://media.mart.tn.it/media/dk5lvtfe/guttuso-le-donne-degli-zolfatari-di-lercara-durante-uno-sciopero-le-donne-dei-minatori-vaf-2113.png",
 "id": "ce12e596f8"
-},
-{
-"title": "Il Parco di Villa Cittadella Vigodarzere",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/il-parco-di-villa-cittadella-vigodarzere/",
-"src": "Veneto Segreto",
-"venue": "Natura e parchi",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/0ef5a5555739d687cfb64696132548c2.webp",
-"price": "15€",
-"id": "b5d64fcac3"
-},
-{
-"title": "La Treviso del Trecento: Sulle tracce di Dante, Petrarca e Boccaccio",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/la-treviso-del-trecento-sulle-tracce-di-dante-petrarca-e-boccaccio/",
-"src": "Veneto Segreto",
-"venue": "Città e borghi",
-"prov": "TV",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/71650f7df2c1c5036379d8e47feb703a.webp",
-"price": "15€",
-"more": 1,
-"id": "a4ea4ebc63"
-},
-{
-"title": "La musica unisce. Ricordando Renato.",
-"cat": "concerti",
-"start": "2026-11-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/la-musica-unisce-ricordando-renato?day=2026-11-28",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Duomo di Lamon",
-"town": "Lamon",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/la-musica-unisce-ricordando-renato-58f2eb7f-79c2-4d70-8ebb-02b196127897/124002/image-thumb__124002__thumb500/images-trn-1-24418f4f-d660-4c62-98bd-89006560f7c0-99-image.jpg",
-"id": "29c4e7394d"
-},
-{
-"title": "Passeggiata alla scoperta del Ponte Romano di Bardies",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/passeggiata-alla-scoperta-del-ponte-romano-di-bardies?day=2026-11-28",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Partenza Impianti sportivi Lentiai",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/passeggiata-alla-scoperta-del-ponte-romano-di-bardies-da9853fe-26da-4fdf-93bd-5a7ca5c2af31/123300/image-thumb__123300__thumb500/images-trn-1-2e1eba71-91c9-412f-b6cf-eceb37d0c5fb-99-image.jpg",
-"id": "09e693c520"
-},
-{
-"title": "Rocking roots – Coro del Rojale Story",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://www.turismofvg.it/eventi/rocking-roots-coro-del-rojale-story",
-"src": "Turismo FVG",
-"town": "Reana del Rojale",
-"prov": "FVG",
-"id": "53eac51dff"
-},
-{
-"title": "UN VIAGGIO NELLA PRIMA DISTILLERIA D'ITALIA",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/un-viaggio-nella-prima-distilleria-d-italia/",
-"src": "Veneto Segreto",
-"venue": "Prodotti tipici",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/7a2b9ca3b61b95308b30d236a029fbf0.webp",
-"price": "19€",
-"more": 1,
-"id": "6b1bf63bb5"
-},
-{
-"title": "Vespri in Cattedrale con Daniel Boldini e Tommaso Cona",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://iltaccodibacco.it/veneto/eventi/337338.html",
-"src": "il Tacco di Bacco",
-"venue": "Cattedrale di Santa Maria Assunta – Duomo di Verona Verona",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/337337_20261120_164858.jpg",
-"id": "0f42882906"
-},
-{
-"title": "Visita alla mostra fotografica Francesco Dolfo \"Fuoriserie\"",
-"cat": "mostre",
-"start": "2026-11-28",
-"url": "https://www.turismofvg.it/eventi/visita-alla-mostra-fotografica-francesco-dolfo-fuoriserie",
-"src": "Turismo FVG",
-"town": "Pordenone",
-"prov": "PN",
-"id": "a8af3017e2"
-},
-{
-"title": "Visita esclusiva a Casa Conti nel cuore di Padova",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/visita-esclusiva-a-casa-conti-nel-cuore-di-padova/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/e015b183a9b363593384b145e77fc552.webp",
-"price": "15€",
-"more": 1,
-"id": "1c2b7f6312"
-},
-{
-"title": "Visita guidata al Teatro La Fenice",
-"cat": "visite",
-"start": "2026-11-28",
-"url": "https://venetosegreto.com/evento/visita-guidata-al-teatro-la-fenice/",
-"src": "Veneto Segreto",
-"venue": "Laguna e gite in barca",
-"prov": "VE",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/7f961f080657cfa3a324aaa814b28639.webp",
-"price": "26€",
-"id": "b0f9329251"
-},
-{
-"title": "Concerto diretto da Riccardo Frizza",
-"cat": "classica",
-"start": "2026-11-28",
-"url": "https://www.teatrolafenice.it/event/concertoriccardofrizzasinopoliperosi/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-09-28-alle-12.42.09-scaled.png",
-"id": "4d2281de4f"
 },
 {
 "title": "37^ Rassegna di Musica Sacra \"Don Sergio Manfroi\"",
@@ -712,18 +501,6 @@
 "id": "ad827148d2"
 },
 {
-"title": "Visita guidata a Villa Angarano, gioiello palladiano a Bassano del Grappa",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/visita-guidata-a-villa-angarano-gioiello-palladiano-a-bassano-del-grappa/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/acae12beedafd0ebd54a01c94208da53.webp",
-"price": "14€",
-"id": "ea723fadcc"
-},
-{
 "title": "Visita guidata alla Cappella degli Scrovegni e Museo degli Eremitani",
 "cat": "visite",
 "start": "2026-11-29",
@@ -787,6 +564,26 @@
 "id": "38a23578db"
 },
 {
+"title": "Concerto di Natale - Coro di Santa Cecilia Caneva",
+"cat": "classica",
+"start": "2026-12-02",
+"url": "https://www.turismofvg.it/eventi/concerto-di-natale-coro-di-santa-cecilia-caneva",
+"src": "Turismo FVG",
+"town": "Caneva",
+"prov": "PN",
+"id": "29d6915bcd"
+},
+{
+"title": "Conservatorio Trieste - Concerto di inaugurazione dell’anno accademico 2026-2027",
+"cat": "classica",
+"start": "2026-12-02",
+"url": "https://www.turismofvg.it/eventi/conservatorio-trieste-concerto-di-inaugurazione-dell-anno-accademico-2026-2027",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "c2c48167f4"
+},
+{
 "title": "Saverio Tasca Vibes Trio",
 "cat": "concerti",
 "start": "2026-12-02",
@@ -821,6 +618,16 @@
 "prov": "VR",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
 "id": "b770e3393e"
+},
+{
+"title": "Orchestra Mozart",
+"cat": "classica",
+"start": "2026-12-03",
+"url": "https://www.turismofvg.it/eventi/orchestra-mozart-494858",
+"src": "Turismo FVG",
+"town": "Udine",
+"prov": "UD",
+"id": "2db1573ead"
 },
 {
 "title": "György Kurtág compie 100 anni!",
@@ -1129,6 +936,16 @@
 "id": "e358c821a0"
 },
 {
+"title": "Non nego niente di me di Cristian Di Blas",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/non-nego-niente-di-me-di-cristian-di-blas",
+"src": "Turismo FVG",
+"town": "Camino al Tagliamento",
+"prov": "FVG",
+"id": "ce91bae57d"
+},
+{
 "title": "Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
 "cat": "visite",
 "start": "2026-12-06",
@@ -1212,6 +1029,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/05/Screenshot-2026-06-04-alle-11.46.59-scaled.png",
 "id": "1028cae13a"
+},
+{
+"title": "Concerto del coro Serena...mente",
+"cat": "classica",
+"start": "2026-12-08",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-del-coro-serena-mente?day=2026-12-08",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-serena-mente-6b1f08a7-6cd8-4f04-947c-946794d8ae65/124345/image-thumb__124345__thumb500/images-trn-1-21424dbe-a696-449a-ad04-b892f97ee1b2-99-image.jpg",
+"id": "8c1c9f269e"
 },
 {
 "title": "SECRET TOUR: VILLA TIEPOLO PASSI",
@@ -1446,6 +1275,18 @@
 "id": "16ed2fb02f"
 },
 {
+"title": "La Treviso del Trecento: Sulle tracce di Dante, Petrarca e Boccaccio",
+"cat": "visite",
+"start": "2026-12-13",
+"url": "https://venetosegreto.com/evento/la-treviso-del-trecento-sulle-tracce-di-dante-petrarca-e-boccaccio/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/66484673205c698033eb44ad36e9577d.webp",
+"price": "15€",
+"id": "a92ed30c0d"
+},
+{
 "title": "Padova dall’alto: la Torre degli Anziani e il cuore medievale della città",
 "cat": "visite",
 "start": "2026-12-13",
@@ -1480,6 +1321,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/c56aa9ac657e8fa6ba867595e8a88518.webp",
 "price": "18€",
 "id": "9ff2b06a6a"
+},
+{
+"title": "UN VIAGGIO NELLA PRIMA DISTILLERIA D'ITALIA",
+"cat": "visite",
+"start": "2026-12-13",
+"url": "https://venetosegreto.com/evento/un-viaggio-nella-prima-distilleria-d-italia/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/218913d9d92dada033648ef4d6b04c44.webp",
+"price": "19€",
+"id": "01023974c1"
 },
 {
 "title": "VILLA EMO CAPODILISTA",
@@ -2019,6 +1872,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2021/01/1.jpg",
 "id": "610645590c"
+},
+{
+"title": "Escursione invernale verso confine: Passo della Digola con visita a Cima Sappada",
+"cat": "visite",
+"start": "2027-01-02",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/escursione-invernale-verso-confine-passo-della-digola-con-visita-a-cima-sappada?day=2027-01-02",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Sappada",
+"town": "Comelico Superiore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/escursione-invernale-verso-confine-passo-della-digola-con-visita-a-cima-sappada-1e2a9e96-ebf2-4b65-9582-f481f6ce2cc3/124319/image-thumb__124319__thumb500/images-trn-1-20d3bd9e-9829-4037-bdba-c82b325a41c8-99-image.jpg",
+"id": "580de4b31a"
 },
 {
 "title": "Concerto Coro Val di Zoldo bambini e giovani",
