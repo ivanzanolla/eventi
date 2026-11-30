@@ -1,35 +1,35 @@
 {
-"generated": "2026-11-29T14:27+01:00",
+"generated": "2026-11-30T16:30+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 36
+"count": 44
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 14
+"count": 13
 },
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 60
+"count": 62
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 76
+"count": 64
 },
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 96
+"count": 95
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -47,7 +47,7 @@
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
 "ok": true,
-"count": 11
+"count": 14
 },
 {
 "name": "Mart Rovereto",
@@ -215,19 +215,6 @@
 "id": "b1b76a5e24"
 },
 {
-"title": "Arte Laguna Prize – 240 artisti internazionali",
-"cat": "mostre",
-"start": "2026-11-06",
-"url": "https://iltaccodibacco.it/veneto/eventi/332905.html",
-"src": "il Tacco di Bacco",
-"end": "2026-11-29",
-"venue": "Arsenale Nord Venezia",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/332905_20261009_075301.jpg",
-"id": "d195444e21"
-},
-{
 "title": "Man Ray. Il maestro del Surrealismo",
 "cat": "mostre",
 "start": "2026-11-13",
@@ -267,32 +254,6 @@
 "id": "c9b7bebdca"
 },
 {
-"title": "IO ESISTO/. Il racconto degli orfani e delle orfane di femminicidio – Stefania Prandi",
-"cat": "mostre",
-"start": "2026-11-18",
-"url": "https://iltaccodibacco.it/veneto/eventi/336842.html",
-"src": "il Tacco di Bacco",
-"end": "2026-11-29",
-"venue": "M9 - Museo del ’900",
-"town": "Mestre",
-"prov": "VE",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/336842_20261116_163714.jpg",
-"id": "adc51d563c"
-},
-{
-"title": "La Bohème di Giacomo Puccini con Gianna Fratta",
-"cat": "classica",
-"start": "2026-11-22",
-"url": "https://iltaccodibacco.it/veneto/eventi/337070.html",
-"src": "il Tacco di Bacco",
-"end": "2026-11-29",
-"venue": "Teatro Filarmonico",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/337070_20261119_073816.jpg",
-"id": "f1aed46e50"
-},
-{
 "title": "FRIDA e MARILYN. Destini incrociati. Amori, Passioni e Tormenti tra fotografia e arte",
 "cat": "mostre",
 "start": "2026-11-28",
@@ -319,62 +280,6 @@
 "id": "ce12e596f8"
 },
 {
-"title": "37^ Rassegna di Musica Sacra \"Don Sergio Manfroi\"",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/37-rassegna-di-musica-sacra-don-sergio-manfroi-1?day=2026-11-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa Santa Maria Assunta",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/37-rassegna-di-musica-sacra-don-sergio-manfroi-71bc2083-c36f-443b-85a4-e20769b826d6/123251/image-thumb__123251__thumb500/images-trn-1-db9c85ae-15c5-4621-999d-fe11d1da0a2c-99-image.jpg",
-"id": "07f9652dd1"
-},
-{
-"title": "Aperitivo in musica al Caffè Tiziano",
-"cat": "concerti",
-"start": "2026-11-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/aperitivo-in-musica-al-caffe-tiziano?day=2026-11-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Caffè Tiziano",
-"town": "Pieve di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/aperitivo-in-musica-al-caff-tiziano-9c6c1550-c518-4b6b-a633-6109689bc9a1/124143/image-thumb__124143__thumb500/images-trn-1-d5767fe6-4fa1-4479-ac0c-a8ea5b94ab68-99-image.jpg",
-"id": "68645a923f"
-},
-{
-"title": "Aperture 2026 e visita guidata al Mulino di Santa Libera",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/aperture-2026-e-visita-guidata-al-mulino-di-santa-libera?day=2026-11-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Salzan- Santa Giustina",
-"town": "Santa Giustina",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/aperture-2026-e-visita-guidata-al-mulino-di-santa-libera-5d1f798f-093f-47a0-8f25-7d2ed547edc2/112771/image-thumb__112771__thumb500/images-trn-1-c5ff2492-ed5c-43bc-af6f-c1e92652a2ab-99-image.jpg",
-"id": "0ab58dcd2b"
-},
-{
-"title": "Concerto per violino e cembalo",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/concerto-per-violino-e-cembalo",
-"src": "Turismo FVG",
-"town": "Udine",
-"prov": "UD",
-"id": "bfdadff036"
-},
-{
-"title": "Evaristo Cian - Di segni e di Temi",
-"cat": "mostre",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/evaristo-cian-di-segni-e-di-temi",
-"src": "Turismo FVG",
-"town": "Gorizia",
-"prov": "GO",
-"id": "185a4a78c6"
-},
-{
 "title": "Human Atlas – Due secoli di fotografia dalla collezione Mario Trevisan",
 "cat": "mostre",
 "start": "2026-11-29",
@@ -386,158 +291,6 @@
 "prov": "TV",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/338165_20261126_133331.jpg",
 "id": "580469eaac"
-},
-{
-"title": "Il Primo Ecomuseo Agricolo Verticale d’Europa",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/il-primo-ecomuseo-agricolo-verticale-d-europa/",
-"src": "Veneto Segreto",
-"venue": "Natura e parchi",
-"prov": "RO",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/a9100801b09098d108fe909f5d592728.webp",
-"price": "15€",
-"id": "824ede77dd"
-},
-{
-"title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/il-magico-castello-di-zumelle-in-valbelluna-speciale-natale/",
-"src": "Veneto Segreto",
-"venue": "Castelli",
-"prov": "BL",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/fcb64923ed0a5e98214574fcc0d0046c.webp",
-"price": "17€",
-"more": 1,
-"id": "f48fb603ff"
-},
-{
-"title": "La splendida Villa Ca' Erizzo Luca a Bassano del Grappa",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/la-splendida-villa-ca-erizzo-luca-a-bassano-del-grappa/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/0f9b4a54f333d20c5f76693d01666b8b.webp",
-"price": "15€",
-"more": 1,
-"id": "3a7b34a055"
-},
-{
-"title": "Mozart - Il divino ribelle",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/mozart-il-divino-ribelle",
-"src": "Turismo FVG",
-"town": "Udine",
-"prov": "UD",
-"id": "7c01f7f0b8"
-},
-{
-"title": "Rocking roots – Coro del Rojale Story",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/rocking-roots-coro-del-rojale-story",
-"src": "Turismo FVG",
-"town": "Reana del Rojale",
-"prov": "FVG",
-"id": "c582153438"
-},
-{
-"title": "Società dei Concerti - Vivaldi. Concerto dell'Avvento",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/societa-dei-concerti-vivaldi-concerto-dell-avvento",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "ae3fb4de04"
-},
-{
-"title": "Teatro Miela - Progetto Beethoven: in principio era l'azione",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/teatro-miela-progetto-beethoven-in-principio-era-l-azione",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "26be06658f"
-},
-{
-"title": "Verona sotterranea: viaggio nella città segreta",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/verona-sotterranea-viaggio-nella-citt-segreta/",
-"src": "Veneto Segreto",
-"venue": "Archeologia",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/91b306a875b2fe3109979a451bc20a20.webp",
-"price": "16€",
-"more": 1,
-"id": "12aa10d528"
-},
-{
-"title": "Viaggiamo nel mondo con Laura Loiotile",
-"cat": "mostre",
-"start": "2026-11-29",
-"url": "https://www.turismofvg.it/eventi/viaggiamo-nel-mondo-con-laura-loiotile",
-"src": "Turismo FVG",
-"town": "Aquileia",
-"prov": "UD",
-"id": "031f7af816"
-},
-{
-"title": "Villa Cordellina: Tiepolo experience",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/villa-cordellina-tiepolo-experience/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/6c25db48c79c63fa5bdcd09d5594639b.webp",
-"price": "14€",
-"id": "ad827148d2"
-},
-{
-"title": "Visita guidata alla Cappella degli Scrovegni e Museo degli Eremitani",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/visita-guidata-alla-cappella-degli-scrovegni-e-museo-degli-eremitani/",
-"src": "Veneto Segreto",
-"venue": "Chiese ed abbazie",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/81ca78afa23abfd23765d4a42426aaa3.webp",
-"price": "24€",
-"more": 2,
-"id": "9ab3e2d5d2"
-},
-{
-"title": "🗝️SECRET TOUR®: Visita guidata a Villa Selvatico con apertura straordinaria",
-"cat": "visite",
-"start": "2026-11-29",
-"url": "https://venetosegreto.com/evento/secret-tour-visita-guidata-a-villa-selvatico-con-apertura-straordinaria/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/c00a6f98da4e441edbc5fdc24b0277ec.webp",
-"price": "15€",
-"more": 1,
-"id": "a55e0eff18"
-},
-{
-"title": "Concerto diretto da Riccardo Frizza",
-"cat": "classica",
-"start": "2026-11-29",
-"url": "https://www.teatrolafenice.it/event/concertoriccardofrizzasinopoliperosi/",
-"src": "Teatro La Fenice",
-"time": "Orario: 17:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-09-28-alle-12.42.09-scaled.png",
-"id": "423333ded1"
 },
 {
 "title": "Musica d'autunno – concerto degli studenti e dei docenti",
@@ -608,6 +361,16 @@
 "id": "aff93d426c"
 },
 {
+"title": "Mostra \"La torre delle donne\", eventi collaterali: incontro \"Arte e salute\"",
+"cat": "mostre",
+"start": "2026-12-03",
+"url": "https://www.turismofvg.it/events20/details/383669",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "d83b4dc12a"
+},
+{
 "title": "Musica d'autunno – concerto degli studenti e dei docenti",
 "cat": "classica",
 "start": "2026-12-03",
@@ -642,6 +405,16 @@
 "id": "eccd654051"
 },
 {
+"title": "La Magia del Natale: Natale a Pordenone 2026 - A Christmas Duo",
+"cat": "classica",
+"start": "2026-12-04",
+"url": "https://www.turismofvg.it/eventi/la-magia-del-natale-natale-a-pordenone-2026-a-christmas-duo",
+"src": "Turismo FVG",
+"town": "Pordenone",
+"prov": "PN",
+"id": "0cd0651135"
+},
+{
 "title": "Luigi Groto. Il cieco di Adria – L’uomo dell’impossibile",
 "cat": "mostre",
 "start": "2026-12-04",
@@ -653,6 +426,16 @@
 "prov": "RO",
 "img": "https://iltaccodibacco.it/img_eventi/2026/12/330947_20260921_161430.jpg",
 "id": "d498f7025e"
+},
+{
+"title": "Requiem di W. A. Mozart",
+"cat": "classica",
+"start": "2026-12-04",
+"url": "https://www.turismofvg.it/eventi/requiem-di-w-a-mozart",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "87d8960786"
 },
 {
 "title": "Concerto diretto da Alevtina Ioffe",
@@ -680,6 +463,36 @@
 "img": "https://belcircolo.org/wp-content/uploads/2025/07/Trio_Mythos-BN-600x400.jpg",
 "price": "Interi € 20; Soci € 15; Studenti € 5.",
 "id": "5b3a75a6a8"
+},
+{
+"title": "1976-2026 La forza di un territorio nella voce dei suoi cori",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/1976-2026-la-forza-di-un-territorio-nella-voce-dei-suoi-cori-509500",
+"src": "Turismo FVG",
+"town": "Campoformido",
+"prov": "FVG",
+"id": "f685cf154d"
+},
+{
+"title": "Andrea Lucchesini - Musiche di Franz Liszt e Fryderyk Chopin",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/andrea-lucchesini-musiche-di-franz-liszt-e-fryderyk-chopin",
+"src": "Turismo FVG",
+"town": "Udine",
+"prov": "UD",
+"id": "1f46072874"
+},
+{
+"title": "Associazione Chamber Music - Coro Vikra",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/associazione-chamber-music-coro-vikra",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "e4a884db48"
 },
 {
 "title": "Baby Alpaca Experience",
@@ -743,6 +556,16 @@
 "id": "eb58e51a9d"
 },
 {
+"title": "Natale in coro",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/natale-in-coro",
+"src": "Turismo FVG",
+"town": "Trivignano Udinese",
+"prov": "UD",
+"id": "828b623b24"
+},
+{
 "title": "PALAZZO MONTANARI E LE COLLINE DELLA VALPOLICELLA",
 "cat": "visite",
 "start": "2026-12-05",
@@ -753,6 +576,26 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/8b361b33c68459bc209689826cdcf396.webp",
 "price": "15€",
 "id": "4556ac75c0"
+},
+{
+"title": "Requiem KV 626 di W. A. Mozart",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/requiem-kv-626-di-w-a-mozart",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "652902ec5c"
+},
+{
+"title": "Requiem di Mozart",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/requiem-di-mozart",
+"src": "Turismo FVG",
+"town": "Monfalcone",
+"prov": "GO",
+"id": "b707589938"
 },
 {
 "title": "Rising Stars: il violino di Sebastiano Menardi a Calalzo di Cadore",
@@ -955,6 +798,7 @@
 "prov": "RO",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/0c9970c8601db87fb3006bec91fc0d8d.webp",
 "price": "18€",
+"more": 1,
 "id": "80da9ddc46"
 },
 {
@@ -968,6 +812,16 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5ec273cf6510e16592987971650935d7.webp",
 "price": "15€",
 "id": "4b3087ddbe"
+},
+{
+"title": "Sinfonietta Movie Ensemble",
+"cat": "classica",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/sinfonietta-movie-ensemble",
+"src": "Turismo FVG",
+"town": "Tavagnacco",
+"prov": "FVG",
+"id": "35ca43fdd9"
 },
 {
 "title": "Villa Giovanelli Colonna: architettura, storia e rinascita",
@@ -1031,6 +885,18 @@
 "id": "1028cae13a"
 },
 {
+"title": "Coro Vocal Waves",
+"cat": "classica",
+"start": "2026-12-07",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/coro-vocal-waves?day=2026-12-07",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza dei Martiri",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/coro-vocal-waves-a3c7df34-3fd6-41cc-9951-71eaa5065651/124443/image-thumb__124443__thumb500/images-trn-1-a549cce2-3b5a-418f-9e16-b9f5a75f6e4c-99-image.jpg",
+"id": "c6e8289ba9"
+},
+{
 "title": "Concerto del coro Serena...mente",
 "cat": "classica",
 "start": "2026-12-08",
@@ -1041,6 +907,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-serena-mente-6b1f08a7-6cd8-4f04-947c-946794d8ae65/124345/image-thumb__124345__thumb500/images-trn-1-21424dbe-a696-449a-ad04-b892f97ee1b2-99-image.jpg",
 "id": "8c1c9f269e"
+},
+{
+"title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
+"cat": "visite",
+"start": "2026-12-08",
+"url": "https://venetosegreto.com/evento/il-magico-castello-di-zumelle-in-valbelluna-speciale-natale/",
+"src": "Veneto Segreto",
+"venue": "Castelli",
+"prov": "BL",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/316d3bb6e5d172f7d920e8a43cf22cca.webp",
+"price": "17€",
+"id": "6e2c124a11"
 },
 {
 "title": "SECRET TOUR: VILLA TIEPOLO PASSI",
@@ -1066,6 +944,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/b9d79d546e16ca399b174273d5a74495.webp",
 "price": "19€",
 "id": "2f096758d6"
+},
+{
+"title": "Villa Venier Contarini sulla Riviera del Brenta (VE)",
+"cat": "visite",
+"start": "2026-12-08",
+"url": "https://venetosegreto.com/evento/villa-venier-contarini-sulla-riviera-del-brenta-ve/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VE",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/63f0c65d2ecd5339766350f944581477.webp",
+"price": "16€",
+"id": "24af48544a"
 },
 {
 "title": "Concerto di Natale",
@@ -1164,6 +1054,18 @@
 "prov": "VI",
 "img": "https://www.museibassano.it/pixportfolio/1791874058_1496acdd40a276dd_cover.jpg",
 "id": "e87873c226"
+},
+{
+"title": "Musica con Mille6",
+"cat": "concerti",
+"start": "2026-12-12",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-mille6-1?day=2026-12-12",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-mille6-10ceece3-b03c-48f9-9f3f-cb8f5888e637/124361/image-thumb__124361__thumb500/images-trn-1-f2913869-86be-4ddc-b5d7-947ba122472f-99-image.jpg",
+"id": "1817ef0c31"
 },
 {
 "title": "NATALY MAIER. L'immagine possibile",
@@ -1360,6 +1262,18 @@
 "id": "d87e6ef940"
 },
 {
+"title": "Verona sotterranea: viaggio nella città segreta",
+"cat": "visite",
+"start": "2026-12-13",
+"url": "https://venetosegreto.com/evento/verona-sotterranea-viaggio-nella-citt-segreta/",
+"src": "Veneto Segreto",
+"venue": "Archeologia",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/f8f66ad797211c0fbf63842661b5b919.webp",
+"price": "16€",
+"id": "aeabad3c4c"
+},
+{
 "title": "Visita guidata allo splendido Palazzo Malmignati a Lendinara",
 "cat": "visite",
 "start": "2026-12-13",
@@ -1370,6 +1284,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/42453bae7f66c2224026b81dfcf7e509.webp",
 "price": "14€",
 "id": "d53e1864ab"
+},
+{
+"title": "🗝️SECRET TOUR®: Visita guidata a Villa Selvatico con apertura straordinaria",
+"cat": "visite",
+"start": "2026-12-13",
+"url": "https://venetosegreto.com/evento/secret-tour-visita-guidata-a-villa-selvatico-con-apertura-straordinaria/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/79949085e3f208b46971f5e92728b33c.webp",
+"price": "15€",
+"id": "b3695bc8c4"
 },
 {
 "title": "Il ritorno degli aiutanti di Babbo Natale - per le famiglie",
@@ -1467,6 +1393,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/d7e21b06186fa3e3e74c20dee6962a8e.webp",
 "price": "16€",
 "id": "b7bf876d54"
+},
+{
+"title": "Tradizionale appuntamento musicale dedicato alle festività natalizie",
+"cat": "classica",
+"start": "2026-12-18",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/tradizionale-appuntamento-musicale-dedicato-alle-festivita-natalizie?day=2026-12-18",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Concattedrale",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/tradizionale-appuntamento-musicale-dedicato-alle-festivit-natalizie-08fadb37-3fd5-4b21-a203-5c1368c91485/124351/image-thumb__124351__thumb500/images-trn-1-7628b233-a48f-4d68-a4c7-f3428d96f341-99-image.jpg",
+"id": "2f61b3da6c"
 },
 {
 "title": "Concerto diretto da Stanislav Kochanovsky",
@@ -1603,6 +1541,18 @@
 "id": "45ce158ff9"
 },
 {
+"title": "Musica Versione Acustica",
+"cat": "concerti",
+"start": "2026-12-19",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-versione-acustica?day=2026-12-19",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-versione-acustica-fc1a6aa3-67ca-49f6-bd4b-b4db0f72fe5a/124363/image-thumb__124363__thumb500/images-trn-1-4515987a-d729-4e86-b1f8-f9dc67e7a695-99-image.png",
+"id": "a92173bfcf"
+},
+{
 "title": "Treviso e i suoi scorci veneziani",
 "cat": "visite",
 "start": "2026-12-19",
@@ -1637,6 +1587,30 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/527c84a8e009a4e6fd815e0d1c16feca.webp",
 "price": "15€",
 "id": "dbaeb3890b"
+},
+{
+"title": "La splendida Villa Ca' Erizzo Luca a Bassano del Grappa",
+"cat": "visite",
+"start": "2026-12-20",
+"url": "https://venetosegreto.com/evento/la-splendida-villa-ca-erizzo-luca-a-bassano-del-grappa/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/de8abe3d22bb9f69fc963dcab798e811.webp",
+"price": "15€",
+"id": "d013fdb6af"
+},
+{
+"title": "Musica con Wild Cats",
+"cat": "concerti",
+"start": "2026-12-20",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-wild-cats?day=2026-12-20",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-wild-cats-8ca39a32-0c99-4f75-bf78-00317501ba75/124355/image-thumb__124355__thumb500/images-trn-1-4311e8ff-8217-4eca-b301-a7a73bae1d7e-99-image.jpg",
+"id": "69d27dda41"
 },
 {
 "title": "Palazzo della Ragione e le sue piazze",
@@ -1700,6 +1674,18 @@
 "id": "d74d321b75"
 },
 {
+"title": "Concerto del coro SoleNote",
+"cat": "classica",
+"start": "2026-12-26",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-del-coro-solenote?day=2026-12-26",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-solenote-92e98b61-9b0a-458b-b05a-02f13d053acc/124376/image-thumb__124376__thumb500/images-trn-1-c47d26a0-653c-4982-a527-10749ffe09f7-99-image.png",
+"id": "97ecfe6bcc"
+},
+{
 "title": "Concerto di Nicole Lorenzet",
 "cat": "concerti",
 "start": "2026-12-26",
@@ -1750,6 +1736,18 @@
 "id": "bd18fcb07d"
 },
 {
+"title": "Musica con Hanky Panky",
+"cat": "concerti",
+"start": "2026-12-27",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-hanky-panky?day=2026-12-27",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-hanky-panky-cb09aa8b-4c80-4dd1-8d25-76a0b79f3f72/124441/image-thumb__124441__thumb500/images-trn-1-85ddf788-e17e-4673-bafd-9173e474b16d-99-image.jpg",
+"id": "38f1641a5c"
+},
+{
 "title": "Villa Barbarigo a Noventa Vicentina: il potere della Serenissima",
 "cat": "visite",
 "start": "2026-12-27",
@@ -1760,6 +1758,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/4883f504b2b2a3e26fec57ef3be09194.webp",
 "price": "16€",
 "id": "d540b79459"
+},
+{
+"title": "Visita guidata alla Cappella degli Scrovegni e Museo degli Eremitani",
+"cat": "visite",
+"start": "2026-12-27",
+"url": "https://venetosegreto.com/evento/visita-guidata-alla-cappella-degli-scrovegni-e-museo-degli-eremitani/",
+"src": "Veneto Segreto",
+"venue": "Chiese ed abbazie",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/8ee5dba3ae2450007ec8bdcf77d0567f.webp",
+"price": "24€",
+"more": 1,
+"id": "5b8c3a54d1"
 },
 {
 "title": "🗝️SECRET TOUR®: CASTELBRANDO, TRA LE COLLINE DEL PROSECCO",
@@ -1823,6 +1834,18 @@
 "id": "4a915a46ad"
 },
 {
+"title": "Musica con Mely & the Moodies",
+"cat": "concerti",
+"start": "2026-12-30",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-mely-the-moodies?day=2026-12-30",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-mely-the-moodies-e00e59c1-ded7-4f79-b4ca-b6e36af4d08a/124431/image-thumb__124431__thumb500/images-trn-1-da03964c-c21e-44a7-b13f-50d94c53510b-99-image.jpg",
+"id": "308c348a42"
+},
+{
 "title": "Concerto di Capodanno 2027",
 "cat": "classica",
 "start": "2026-12-30",
@@ -1847,6 +1870,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2021/01/1.jpg",
 "id": "09d1961777"
+},
+{
+"title": "Musica con Alter Ego",
+"cat": "concerti",
+"start": "2027-01-01",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-alter-ego?day=2027-01-01",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-alter-ego-9308f4cf-4793-40ee-ab17-3eebf8e68ec1/124400/image-thumb__124400__thumb500/images-trn-1-e40796a7-ea83-4ede-860c-90876fc9c5fa-99-image.jpg",
+"id": "66f972f414"
 },
 {
 "title": "“Note di rinascita della piccola Fenice”",
@@ -1884,6 +1919,30 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/escursione-invernale-verso-confine-passo-della-digola-con-visita-a-cima-sappada-1e2a9e96-ebf2-4b65-9582-f481f6ce2cc3/124319/image-thumb__124319__thumb500/images-trn-1-20d3bd9e-9829-4037-bdba-c82b325a41c8-99-image.jpg",
 "id": "580de4b31a"
+},
+{
+"title": "Musica con Black Slivers",
+"cat": "concerti",
+"start": "2027-01-02",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-black-slivers?day=2027-01-02",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-black-slivers-1c546246-3957-40e2-b249-68aa19a7bd30/124435/image-thumb__124435__thumb500/images-trn-1-c7ec92ba-bb7f-4e62-9b40-a4a018ae3d3a-99-image.jpg",
+"id": "88e9f33889"
+},
+{
+"title": "Musica con Gnuco Alpen Sgnapa Band",
+"cat": "concerti",
+"start": "2027-01-03",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-gnuco-alpen-sgnapa-band?day=2027-01-03",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Piazza Santa Giustina",
+"town": "Auronzo di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-gnuco-alpen-sgnapa-band-baae1f29-d0d7-4498-b9f6-0dff35faf081/124402/image-thumb__124402__thumb500/images-trn-1-965afea6-679b-44c7-9504-76c091be1e04-99-image.jpg",
+"id": "c994d21442"
 },
 {
 "title": "Concerto Coro Val di Zoldo bambini e giovani",
@@ -2027,6 +2086,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2025/06/AZu7sJxc8dAugpnmz4ERpQ-AZu7sJxcKZkbU_FjIJz1VA.jpg",
 "id": "a866d673c3"
+},
+{
+"title": "EVENTO SOCI: Alla Scoperta del DAR - Dainese Archivio",
+"cat": "visite",
+"start": "2027-01-23",
+"url": "https://venetosegreto.com/evento/evento-soci-alla-scoperta-del-dar-dainese-archivio/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/b75b799b4702f5e9557c28554cbfe700.webp",
+"price": "gratis",
+"id": "becc404c1b"
 },
 {
 "title": "Piccolo Orso e la Montagna di ghiaccio",
@@ -2359,16 +2430,16 @@
 "id": "eaf16ac82e"
 },
 {
-"title": "VISITA AL GRANDIOSO PALAZZO GUALDO, NEL CUORE DI VICENZA",
+"title": "EVENTO SOCI: VISITA AL GRANDIOSO PALAZZO GUALDO, NEL CUORE DI VICENZA",
 "cat": "visite",
 "start": "2027-03-07",
-"url": "https://venetosegreto.com/evento/visita-al-grandioso-palazzo-gualdo-nel-cuore-di-vicenza/",
+"url": "https://venetosegreto.com/evento/evento-soci-visita-al-grandioso-palazzo-gualdo-nel-cuore-di-vicenza/",
 "src": "Veneto Segreto",
 "venue": "Ville venete",
 "prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/03dc1dc2109c46b97f8183239bfe2836.webp",
-"price": "17€",
-"id": "008804a835"
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/484cf903803b61c0a2961a505cf4766e.webp",
+"price": "gratis",
+"id": "4b10b615c1"
 },
 {
 "title": "Giornata internazionale dei diritti delle donne",
@@ -2630,6 +2701,18 @@
 "id": "61a52ded9a"
 },
 {
+"title": "EVENTO PER SOCI: Alla scoperta del Mercatino storico \"Non ho l'età\"",
+"cat": "visite",
+"start": "2027-04-11",
+"url": "https://venetosegreto.com/evento/evento-per-soci-alla-scoperta-del-mercatino-storico-non-ho-l-et/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/f839fc2f273d2302a92776674c536d72.webp",
+"price": "gratis",
+"id": "b5e2e1c911"
+},
+{
 "title": "Concerto diretto da Robert Trevino",
 "cat": "classica",
 "start": "2027-04-11",
@@ -2795,6 +2878,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-06-04-alle-15.58.28-scaled.png",
 "id": "f2b83d6c20"
+},
+{
+"title": "EVENTO SOCI: Visita guidata alla Grapperia Nardini con assaggio speciale di gelato",
+"cat": "visite",
+"start": "2027-05-15",
+"url": "https://venetosegreto.com/evento/evento-soci-visita-guidata-alla-grapperia-nardini-con-assaggio-speciale-di-gelato/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/ecf2494f49ad6daf25ba361ad3680d9c.webp",
+"price": "gratis",
+"id": "ad7cdd421e"
 },
 {
 "title": "Concerto diretto da Finnegan Downie Dear",
