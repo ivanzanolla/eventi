@@ -1,11 +1,11 @@
 {
-"generated": "2026-11-30T16:30+01:00",
+"generated": "2026-12-01T23:42+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 44
+"count": 46
 },
 {
 "name": "Dolomiti Prealpi",
@@ -17,7 +17,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 62
+"count": 64
 },
 {
 "name": "il Tacco di Bacco",
@@ -29,7 +29,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 95
+"count": 96
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -47,7 +47,7 @@
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
 "ok": true,
-"count": 14
+"count": 15
 },
 {
 "name": "Mart Rovereto",
@@ -364,7 +364,7 @@
 "title": "Mostra \"La torre delle donne\", eventi collaterali: incontro \"Arte e salute\"",
 "cat": "mostre",
 "start": "2026-12-03",
-"url": "https://www.turismofvg.it/events20/details/383669",
+"url": "https://www.turismofvg.it/eventi/mostra-la-torre-delle-donne-eventi-collaterali-incontro-arte-e-salute",
 "src": "Turismo FVG",
 "town": "Trieste",
 "prov": "TS",
@@ -517,6 +517,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-4b6572ae-bf95-456a-a78d-1ef92ceec5c7/123184/image-thumb__123184__thumb500/images-trn-1-c7d8dead-6869-4a88-ba9e-a98ad3193152-99-image.jpg",
 "id": "66f9514405"
+},
+{
+"title": "Concerto di Natale nella Pedemontana",
+"cat": "concerti",
+"start": "2026-12-05",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-nella-pedemontana?day=2026-12-05",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa dell'Annunciazione",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-nella-pedemontana-d971930b-81d5-4c8a-80b1-965c582b67d5/124467/image-thumb__124467__thumb500/images-trn-1-1b1ae601-0c8b-4af9-bfca-57d5f990ced4-99-image.jpg",
+"id": "2b294f36cd"
 },
 {
 "title": "LA STORIA DEI CARRARESI CON VISITA A PALAZZO PAPAFAVA",
@@ -684,6 +696,16 @@
 "id": "b81eefc72d"
 },
 {
+"title": "“Sul bordo della braida”",
+"cat": "mostre",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/sul-bordo-della-braida",
+"src": "Turismo FVG",
+"town": "Gorizia",
+"prov": "GO",
+"id": "c9da789c6b"
+},
+{
 "title": "Concerto diretto da Alevtina Ioffe",
 "cat": "classica",
 "start": "2026-12-05",
@@ -755,6 +777,16 @@
 "id": "6c33871233"
 },
 {
+"title": "Mostra mercato e show cooking",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/mostra-mercato-e-show-cooking",
+"src": "Turismo FVG",
+"town": "Forni di Sopra",
+"prov": "FVG",
+"id": "d39ccc6a80"
+},
+{
 "title": "Natale a Villa Ca’ Conti: visita guidata, spettacolo e mercatini di Natale (PD)",
 "cat": "visite",
 "start": "2026-12-06",
@@ -798,7 +830,6 @@
 "prov": "RO",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/0c9970c8601db87fb3006bec91fc0d8d.webp",
 "price": "18€",
-"more": 1,
 "id": "80da9ddc46"
 },
 {
@@ -812,16 +843,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5ec273cf6510e16592987971650935d7.webp",
 "price": "15€",
 "id": "4b3087ddbe"
-},
-{
-"title": "Sinfonietta Movie Ensemble",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/sinfonietta-movie-ensemble",
-"src": "Turismo FVG",
-"town": "Tavagnacco",
-"prov": "FVG",
-"id": "35ca43fdd9"
 },
 {
 "title": "Villa Giovanelli Colonna: architettura, storia e rinascita",
@@ -907,6 +928,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-serena-mente-6b1f08a7-6cd8-4f04-947c-946794d8ae65/124345/image-thumb__124345__thumb500/images-trn-1-21424dbe-a696-449a-ad04-b892f97ee1b2-99-image.jpg",
 "id": "8c1c9f269e"
+},
+{
+"title": "Concerto di Natale",
+"cat": "concerti",
+"start": "2026-12-08",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-6?day=2026-12-08",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di San Nicolò",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-ec3e424e-0c21-44fd-8df6-6e3d54c0261d/124476/image-thumb__124476__thumb500/images-trn-1-f23906e0-8387-4ca8-bf29-0bb952d9f956-99-image.jpg",
+"id": "ff75db5bc9"
 },
 {
 "title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
@@ -1418,6 +1451,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-06-04-alle-12.42.24-scaled.png",
 "id": "d37cb5b550"
+},
+{
+"title": "Concerto di Natale al Duomo di Mestre",
+"cat": "classica",
+"start": "2026-12-18",
+"url": "https://www.teatrolafenice.it/event/concerto-di-natale-duomo-di-mestre/",
+"src": "Teatro La Fenice",
+"time": "Orario: 21:00",
+"venue": "Duomo di Mestre",
+"town": "Venezia",
+"prov": "VE",
+"id": "5a67f547ef"
 },
 {
 "title": "Apertura straordinaria di PALAZZO NANI BERNARDO sul CANAL GRANDE",
@@ -2417,6 +2462,18 @@
 "id": "7392b62a33"
 },
 {
+"title": "EVENTO SOCI: VISITA GUIDATA ALLA STORICA CANTINA IL PIANZIO",
+"cat": "visite",
+"start": "2027-02-27",
+"url": "https://venetosegreto.com/evento/evento-soci-visita-guidata-alla-storica-cantina-il-pianzio/",
+"src": "Veneto Segreto",
+"venue": "Evento per i soci",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/38ede734d99fdc4a6b4307b5bad9c4d2.webp",
+"price": "gratis",
+"id": "2aa4d42b8c"
+},
+{
 "title": "Hänsel und Gretel",
 "cat": "classica",
 "start": "2027-02-27",
@@ -2582,6 +2639,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/arca-di-Noè-scaled-e1780661065359.jpg",
 "id": "dc4efede7f"
+},
+{
+"title": "EVENTO SOCI: Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
+"cat": "visite",
+"start": "2027-03-21",
+"url": "https://venetosegreto.com/evento/evento-soci-scopriamo-un-antico-mestiere-alla-vetreria-tomanin-bottega-d-arte/",
+"src": "Veneto Segreto",
+"venue": "Evento per i soci",
+"prov": "RO",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/3fc869452bc2cca21a3a0041efc2c2bd.webp",
+"price": "gratis",
+"id": "e3d6c25370"
 },
 {
 "title": "Concerto diretto da Andriy Yurkevych",
