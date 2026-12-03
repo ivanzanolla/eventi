@@ -1,11 +1,11 @@
 {
-"generated": "2026-12-01T23:42+01:00",
+"generated": "2026-12-03T04:53+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 46
+"count": 52
 },
 {
 "name": "Dolomiti Prealpi",
@@ -17,13 +17,13 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 64
+"count": 66
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 64
+"count": 63
 },
 {
 "name": "Teatro La Fenice",
@@ -47,7 +47,7 @@
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
 "ok": true,
-"count": 15
+"count": 14
 },
 {
 "name": "Mart Rovereto",
@@ -293,60 +293,15 @@
 "id": "580469eaac"
 },
 {
-"title": "Musica d'autunno – concerto degli studenti e dei docenti",
+"title": "Orchestra Mozart",
 "cat": "classica",
-"start": "2026-12-01",
-"url": "https://iltaccodibacco.it/veneto/eventi/336559.html",
-"src": "il Tacco di Bacco",
-"venue": "Auditorium Nuovo Montemezzi",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
-"id": "48d790fe6d"
-},
-{
-"title": "Concerto in favore di AIL",
-"cat": "classica",
-"start": "2026-12-01",
-"url": "https://www.teatrolafenice.it/event/2026-concerto-in-favore-di-ail/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Sale Apollinee",
-"town": "Venezia",
-"prov": "VE",
-"id": "38a23578db"
-},
-{
-"title": "Concerto di Natale - Coro di Santa Cecilia Caneva",
-"cat": "classica",
-"start": "2026-12-02",
-"url": "https://www.turismofvg.it/eventi/concerto-di-natale-coro-di-santa-cecilia-caneva",
+"start": "2026-12-03",
+"url": "https://www.turismofvg.it/eventi/orchestra-mozart-494858",
 "src": "Turismo FVG",
-"town": "Caneva",
-"prov": "PN",
-"id": "29d6915bcd"
-},
-{
-"title": "Conservatorio Trieste - Concerto di inaugurazione dell’anno accademico 2026-2027",
-"cat": "classica",
-"start": "2026-12-02",
-"url": "https://www.turismofvg.it/eventi/conservatorio-trieste-concerto-di-inaugurazione-dell-anno-accademico-2026-2027",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "c2c48167f4"
-},
-{
-"title": "Saverio Tasca Vibes Trio",
-"cat": "concerti",
-"start": "2026-12-02",
-"url": "https://www.teatrolafenice.it/event/saverio-tasca-vibes-trio/",
-"src": "Teatro La Fenice",
-"time": "Orario: 19:00",
-"venue": "Sale Apollinee",
-"town": "Venezia",
-"prov": "VE",
-"id": "7c70e7fcc7"
+"time": "20:30",
+"town": "Udine",
+"prov": "UD",
+"id": "2db1573ead"
 },
 {
 "title": "Concerto Omaggio a Dino Buzzati",
@@ -381,16 +336,6 @@
 "prov": "VR",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
 "id": "b770e3393e"
-},
-{
-"title": "Orchestra Mozart",
-"cat": "classica",
-"start": "2026-12-03",
-"url": "https://www.turismofvg.it/eventi/orchestra-mozart-494858",
-"src": "Turismo FVG",
-"town": "Udine",
-"prov": "UD",
-"id": "2db1573ead"
 },
 {
 "title": "György Kurtág compie 100 anni!",
@@ -529,6 +474,16 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-nella-pedemontana-d971930b-81d5-4c8a-80b1-965c582b67d5/124467/image-thumb__124467__thumb500/images-trn-1-1b1ae601-0c8b-4af9-bfca-57d5f990ced4-99-image.jpg",
 "id": "2b294f36cd"
+},
+{
+"title": "Italian Opera Concert - L’Esperienza Lirica Italiana",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.turismofvg.it/eventi/italian-opera-concert-l-esperienza-lirica-italiana",
+"src": "Turismo FVG",
+"town": "Palmanova",
+"prov": "UD",
+"id": "9c48db1f3d"
 },
 {
 "title": "LA STORIA DEI CARRARESI CON VISITA A PALAZZO PAPAFAVA",
@@ -774,6 +729,7 @@
 "prov": "PD",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/0f1eac7e81e80f69baf9a1f788b9bfcb.webp",
 "price": "16€",
+"more": 1,
 "id": "6c33871233"
 },
 {
@@ -951,6 +907,7 @@
 "prov": "BL",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/316d3bb6e5d172f7d920e8a43cf22cca.webp",
 "price": "17€",
+"more": 1,
 "id": "6e2c124a11"
 },
 {
@@ -977,6 +934,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/b9d79d546e16ca399b174273d5a74495.webp",
 "price": "19€",
 "id": "2f096758d6"
+},
+{
+"title": "Vendita di Biscotti Natalizi - Coro Femminile a Pieve di Livinallongo",
+"cat": "classica",
+"start": "2026-12-08",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/vendita-di-biscotti-natalizi-coro-femminile-a-pieve-di-livinallongo?day=2026-12-08",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Pieve di Livinallogo",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/vendita-di-biscotti-natalizi-coro-femminile-a-pieve-di-livinallongo-c1869e60-ae40-4f58-81db-49f08f9ba6ac/124546/image-thumb__124546__thumb500/images-trn-1-c5e6b76b-86e3-4e14-ab04-c4d0693e07d7-99-image.jpg",
+"id": "582ceebe1d"
 },
 {
 "title": "Villa Venier Contarini sulla Riviera del Brenta (VE)",
@@ -1416,6 +1385,19 @@
 "id": "7e57b94b34"
 },
 {
+"title": "Vinicio Capossela e Pierpaolo Capovilla",
+"cat": "classica",
+"start": "2026-12-17",
+"url": "https://www.teatrolafenice.it/event/vinicio-capossela-e-pierpaolo-capovilla/",
+"src": "Teatro La Fenice",
+"time": "Orario: 21:00",
+"venue": "Teatro Malibran",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/6-1200.jpeg",
+"id": "33504e2d6c"
+},
+{
 "title": "Le stanze segrete del Caffé Pedrocchi",
 "cat": "visite",
 "start": "2026-12-18",
@@ -1586,6 +1568,18 @@
 "id": "45ce158ff9"
 },
 {
+"title": "Messa Solenne di Messa Di Rorate - Coro Parrocchiale San Giacomo",
+"cat": "classica",
+"start": "2026-12-19",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-di-messa-di-rorate-coro-parrocchiale-san-giacomo?day=2026-12-19",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Pieve di Livinallongo BL",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-di-messa-di-rorate-coro-parrocchiale-san-giacomo-9db10c6b-9e8b-4a94-a354-0de4d7ac15c2/122942/image-thumb__122942__thumb500/images-trn-1-4c28399d-0a70-4b2a-b1f2-db998d8b2450-99-image.jpg",
+"id": "a747dda1be"
+},
+{
 "title": "Musica Versione Acustica",
 "cat": "concerti",
 "start": "2026-12-19",
@@ -1694,6 +1688,19 @@
 "id": "95ffd25fbf"
 },
 {
+"title": "Visita al Castello di Andraz - Nicola Cusano",
+"cat": "visite",
+"start": "2026-12-20",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/visita-al-castello-di-andraz-nicola-cusano",
+"src": "Visit Dolomiti Bellunesi",
+"end": "2027-01-10",
+"venue": "Castello di Andraz",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visita-al-castello-di-andraz-nicola-cusano-5740ac67-2116-4959-b4b3-15a854542ab7/124528/image-thumb__124528__thumb500/images-trn-1-613eda7e-e187-462c-8d5f-123cc73e64b5-99-image.jpg",
+"id": "26aaaad765"
+},
+{
 "title": "“Note di rinascita della piccola Fenice”",
 "cat": "classica",
 "start": "2026-12-22",
@@ -1717,6 +1724,30 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/dicembre-al-museo-5bf4e5aa-006e-4e3a-b925-b090b1e7ca6e/123720/image-thumb__123720__thumb500/images-trn-1-29c1caed-d46e-491f-97a1-0635d2f2918d-99-image.jpg",
 "id": "d74d321b75"
+},
+{
+"title": "Messa Solenne di Maitin - Vendita di beneficenza Panettone e Vin brulè",
+"cat": "classica",
+"start": "2026-12-24",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-di-maitin-vendita-di-beneficenza-panettone-e-vin-brule?day=2026-12-24",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Pieve di Livinallongo",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-di-maitin-vendita-di-beneficenza-panettone-e-vin-brul-78b24775-b714-4e80-81bb-49b902b6f573/124530/image-thumb__124530__thumb500/images-trn-1-3d084c2b-6b70-43d8-b28d-3470cc9b63f1-99-image.png",
+"id": "6c694bedad"
+},
+{
+"title": "Concerto di Natale - Coro Femminile",
+"cat": "classica",
+"start": "2026-12-25",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-coro-femminile?day=2026-12-25",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Pieve di Livinallongo",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-coro-femminile-e923cbf8-7be1-4fa9-a4b5-0f5c9b5ca508/124525/image-thumb__124525__thumb500/images-trn-1-e623d6a9-c653-4b47-aeed-da2240a1d0a8-99-image.jpg",
+"id": "a8f8ec1717"
 },
 {
 "title": "Concerto del coro SoleNote",
@@ -1756,6 +1787,18 @@
 "id": "b91f7a7dd5"
 },
 {
+"title": "Visita a Villa Roberti (PD) con calice di vino",
+"cat": "visite",
+"start": "2026-12-26",
+"url": "https://venetosegreto.com/evento/visita-a-villa-roberti-pd-con-calice-di-vino/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/720e53781f31c26e6654417d70235a47.webp",
+"price": "15€",
+"id": "5263a3e11f"
+},
+{
 "title": "Concerti di Natale Coro Cadore",
 "cat": "classica",
 "start": "2026-12-27",
@@ -1791,6 +1834,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-hanky-panky-cb09aa8b-4c80-4dd1-8d25-76a0b79f3f72/124441/image-thumb__124441__thumb500/images-trn-1-85ddf788-e17e-4673-bafd-9173e474b16d-99-image.jpg",
 "id": "38f1641a5c"
+},
+{
+"title": "SECRET TOUR®: VILLA GODI MALINVERNI, PRIMO CAPOLAVORO DEL PALLADIO",
+"cat": "visite",
+"start": "2026-12-27",
+"url": "https://venetosegreto.com/evento/secret-tour-villa-godi-malinverni-primo-capolavoro-del-palladio/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/278f17956fd34979b066006a4c517293.webp",
+"price": "16€",
+"id": "75b15233e2"
 },
 {
 "title": "Villa Barbarigo a Noventa Vicentina: il potere della Serenissima",
@@ -1904,6 +1959,18 @@
 "id": "0984449464"
 },
 {
+"title": "Messa Solenne Canto Te Deum - Fine Anno",
+"cat": "classica",
+"start": "2026-12-31",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-canto-te-deum-fine-anno?day=2026-12-31",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Pieve di Livinallongo",
+"town": "Livinallongo del Col di Lana",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-canto-te-deum-fine-anno-fc64c433-c2fe-45ca-aa53-8cbe635daeff/124542/image-thumb__124542__thumb500/images-trn-1-a4661793-2221-4047-9251-aae58171b368-99-image.png",
+"id": "beb8a6a1ec"
+},
+{
 "title": "Concerto di Capodanno 2027",
 "cat": "classica",
 "start": "2026-12-31",
@@ -1990,6 +2057,19 @@
 "id": "c994d21442"
 },
 {
+"title": "Capolavori dell'Ottocento",
+"cat": "classica",
+"start": "2027-01-03",
+"url": "https://www.teatrolafenice.it/event/capolavori-dellottocento/",
+"src": "Teatro La Fenice",
+"time": "Orario: 17:00",
+"venue": "Teatro La Fenice",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/locandina_senza_scritte-e1796223041165.jpg",
+"id": "739cad78df"
+},
+{
 "title": "Concerto Coro Val di Zoldo bambini e giovani",
 "cat": "classica",
 "start": "2027-01-04",
@@ -2014,7 +2094,7 @@
 "id": "11c308c3ab"
 },
 {
-"title": "Danzando per la vita – Gala Internazionale di Danza",
+"title": "Danzando per la vita - Gala Internazionale di Danza",
 "cat": "classica",
 "start": "2027-01-08",
 "url": "https://www.teatrolafenice.it/event/gala-internazionale-di-danza/",
@@ -2024,10 +2104,10 @@
 "town": "Venezia",
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2024/01/Capodanno-2024_Ufficio-Stampa-Teatro-La-Fenice-e1788957850850.png",
-"id": "1c4479a4ac"
+"id": "9005822dff"
 },
 {
-"title": "Concerto del Coro del Teatro La Fenice",
+"title": "Concerto del Coro diretto da Elena Pierini",
 "cat": "classica",
 "start": "2027-01-09",
 "url": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",
@@ -2036,8 +2116,8 @@
 "venue": "Teatro Malibran",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-06-04-alle-12.59.26-scaled.png",
-"id": "d0f71c592d"
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/IMG_4013-scaled-e1796212757956.jpeg",
+"id": "dd22eac6f9"
 },
 {
 "title": "LEONARDO MABILIA pianoforte",
@@ -2054,7 +2134,7 @@
 "id": "dddb491b9c"
 },
 {
-"title": "Concerto del Coro del Teatro La Fenice",
+"title": "Concerto del Coro diretto da Elena Pierini",
 "cat": "classica",
 "start": "2027-01-10",
 "url": "https://www.teatrolafenice.it/event/coroalmalibranpetitemessesolennelle/",
@@ -2063,8 +2143,8 @@
 "venue": "Teatro Malibran",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-06-04-alle-12.59.26-scaled.png",
-"id": "892ab232a5"
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/IMG_4013-scaled-e1796212757956.jpeg",
+"id": "44046beb70"
 },
 {
 "title": "Domenico NORDIO Roberto PLANO",
