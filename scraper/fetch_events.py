@@ -94,7 +94,8 @@ def infer_year(day: int, month: int, ref: date) -> date:
     return d
 
 
-RETRIES = 3
+RETRIES = 4
+RETRY_STATUS = {403, 429}  # WAF dei siti: bloccano a tratti gli IP dei runner GitHub
 
 
 class Http:
@@ -107,8 +108,8 @@ class Http:
         # a tratti non rispondono ai runner GitHub (ConnectTimeout).
         for attempt in range(RETRIES):
             try:
-                r = self.s.get(url, timeout=(10, 30), **kw)
-                if r.status_code >= 500 and attempt < RETRIES - 1:
+                r = self.s.get(url, timeout=(20, 30), **kw)
+                if (r.status_code >= 500 or r.status_code in RETRY_STATUS) and attempt < RETRIES - 1:
                     raise requests.HTTPError(f"{r.status_code}", response=r)
                 break
             except (requests.ConnectionError, requests.Timeout, requests.HTTPError):
@@ -251,7 +252,9 @@ def fetch_venetosegreto(http: Http, ref: date) -> list[Event]:
     api = "https://venetosegreto.com/wp-json/vs/v1/events"
     out, page, pages = [], 1, 1
     while page <= min(pages, 15):
-        j = http.get(api, params={"pagina": page}).json()
+        j = http.get(api, params={"pagina": page},
+                     headers={"Referer": "https://venetosegreto.com/eventi/",
+                              "Accept": "application/json, text/plain, */*"}).json()
         out += parse_venetosegreto(j.get("html", ""), ref)
         pages = int(j.get("pages") or 1)
         page += 1
