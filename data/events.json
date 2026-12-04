@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-04T06:17+01:00",
+"generated": "2026-12-04T14:45+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -16,10 +16,8 @@
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
-"ok": false,
-"count": 0,
-"error": "HTTPError: 403 Client Error: Forbidden for url: https://venetosegreto.com/wp-json/vs/v1/events?pagina=1",
-"stale": 66
+"ok": true,
+"count": 69
 },
 {
 "name": "il Tacco di Bacco",
@@ -31,15 +29,13 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 96
+"count": 97
 },
 {
 "name": "Circolo Culturale Bellunese",
 "url": "https://belcircolo.org/programma/",
-"ok": false,
-"count": 0,
-"error": "ConnectTimeout: HTTPSConnectionPool(host='belcircolo.org', port=443): Max retries exceeded with url: /category/classica/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='b",
-"stale": 3
+"ok": true,
+"count": 3
 },
 {
 "name": "Musei di Bassano",
@@ -50,8 +46,10 @@
 {
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
-"ok": true,
-"count": 16
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismofvg.it', port=443): Max retries exceeded with url: /eventi/musica (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
+"stale": 16
 },
 {
 "name": "Mart Rovereto",
@@ -397,18 +395,6 @@
 "id": "e4a884db48"
 },
 {
-"title": "Baby Alpaca Experience",
-"cat": "visite",
-"start": "2026-12-05",
-"url": "https://venetosegreto.com/evento/baby-alpaca-experience/",
-"src": "Veneto Segreto",
-"venue": "Natura e parchi",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/8148f15511b9f8f469732f995aea9507.webp",
-"price": "17€",
-"id": "76d50a438f"
-},
-{
 "title": "Concerto di Natale",
 "cat": "concerti",
 "start": "2026-12-05",
@@ -464,6 +450,7 @@
 "prov": "VE",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/bd0005013cb43f92f8b21a30211b94ab.webp",
 "price": "17€",
+"more": 1,
 "id": "c4ec79142a"
 },
 {
@@ -544,18 +531,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/ceaa8d2501884ac9b301f0a35496cf50.webp",
 "price": "15€",
 "id": "e509a09091"
-},
-{
-"title": "Trio Mythos",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/trio-mythos-1?day=2026-12-05",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Auditorium Comunale",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/trio-mythos-1a1fe0b2-30e7-4449-8037-2ba1414e307f/123322/image-thumb__123322__thumb500/images-trn-1-548bcd55-852f-4b29-bd6c-a458a55da750-99-image.jpg",
-"id": "fe03964931"
 },
 {
 "title": "VILLA BEATRICE D’ESTE: VIAGGIO ALLA SCOPERTA DEI COLLI EUGANEI (PD)",
@@ -1226,6 +1201,18 @@
 "id": "9ff2b06a6a"
 },
 {
+"title": "San Zeno: la meraviglia romanica di Verona",
+"cat": "visite",
+"start": "2026-12-13",
+"url": "https://venetosegreto.com/evento/san-zeno-la-meraviglia-romanica-di-verona/",
+"src": "Veneto Segreto",
+"venue": "Chiese ed abbazie",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/771c75b7278a311bbd713397216ccbd1.webp",
+"price": "15€",
+"id": "c0a90f8d53"
+},
+{
 "title": "UN VIAGGIO NELLA PRIMA DISTILLERIA D'ITALIA",
 "cat": "visite",
 "start": "2026-12-13",
@@ -1393,7 +1380,7 @@
 "venue": "Teatro Malibran",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/6-1200.jpeg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/E-morte-non-avra-dominio_ph_Andrea-Morgillo®-01734-copia-scaled-e1796370431155.jpg",
 "id": "33504e2d6c"
 },
 {
@@ -1659,7 +1646,7 @@
 "venue": "Musei",
 "prov": "PD",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/1b8ed7744a94a19d831b251b7a8a1e19.webp",
-"price": "17€",
+"price": "15€",
 "id": "7613fd89f2"
 },
 {
@@ -1698,6 +1685,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/visita-al-castello-di-andraz-nicola-cusano-5740ac67-2116-4959-b4b3-15a854542ab7/124528/image-thumb__124528__thumb500/images-trn-1-613eda7e-e187-462c-8d5f-123cc73e64b5-99-image.jpg",
 "id": "26aaaad765"
+},
+{
+"title": "Tomorrow’s Jazz Night",
+"cat": "concerti",
+"start": "2026-12-20",
+"url": "https://www.teatrolafenice.it/event/tomorrows-jazz-night/",
+"src": "Teatro La Fenice",
+"time": "Orario: 19:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "bdf7571ca4"
 },
 {
 "title": "L'Angelo... VOLA SULLE ALI della Pace",
@@ -2859,6 +2858,18 @@
 "id": "bce6800ad1"
 },
 {
+"title": "EVENTO PER SOCI: NUOVA APERTURA DEL CASTELLO DI VALEGGIO sul MINCIO",
+"cat": "visite",
+"start": "2027-04-04",
+"url": "https://venetosegreto.com/evento/evento-per-soci-nuova-apertura-del-castello-di-valeggio-sul-mincio/",
+"src": "Veneto Segreto",
+"venue": "Castelli",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/95a770b3ed3d70f06fe5cf94d3f44c9d.webp",
+"price": "gratis",
+"id": "2728c94cab"
+},
+{
 "title": "Concerto diretto da Robert Trevino",
 "cat": "classica",
 "start": "2027-04-09",
@@ -3102,6 +3113,18 @@
 "id": "63aed4eba7"
 },
 {
+"title": "EVENTO SOCI: Alla scoperta de I Trombini di San Bartolomeo",
+"cat": "visite",
+"start": "2027-05-23",
+"url": "https://venetosegreto.com/evento/evento-soci-alla-scoperta-de-i-trombini-di-san-bartolomeo/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/0bf663df908e57cabaddc1a6aef6f108.webp",
+"price": "gratis",
+"id": "ce35fb99b3"
+},
+{
 "title": "Il Barbiere di Siviglia",
 "cat": "classica",
 "start": "2027-05-25",
@@ -3191,6 +3214,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2019/01/Barbiere-1920x1100-e1780476803638.jpg",
 "id": "ac124aeb07"
+},
+{
+"title": "EVENTO SOCI: Visita guidata a Villa Da Porto Barbaran",
+"cat": "visite",
+"start": "2027-06-06",
+"url": "https://venetosegreto.com/evento/evento-soci-visita-guidata-a-villa-da-porto-barbaran/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c64923a922315db2a3e8b58632df8ad9.webp",
+"price": "gratis",
+"id": "0ed6214be4"
 },
 {
 "title": "Nozze Istriane",
