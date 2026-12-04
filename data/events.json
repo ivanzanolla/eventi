@@ -1,23 +1,25 @@
 {
-"generated": "2026-12-03T04:53+01:00",
+"generated": "2026-12-04T06:17+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 52
+"count": 53
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 13
+"count": 12
 },
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
-"ok": true,
-"count": 66
+"ok": false,
+"count": 0,
+"error": "HTTPError: 403 Client Error: Forbidden for url: https://venetosegreto.com/wp-json/vs/v1/events?pagina=1",
+"stale": 66
 },
 {
 "name": "il Tacco di Bacco",
@@ -34,8 +36,10 @@
 {
 "name": "Circolo Culturale Bellunese",
 "url": "https://belcircolo.org/programma/",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='belcircolo.org', port=443): Max retries exceeded with url: /category/classica/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='b",
+"stale": 3
 },
 {
 "name": "Musei di Bassano",
@@ -47,7 +51,7 @@
 "name": "Turismo FVG",
 "url": "https://www.turismofvg.it/eventi/musica",
 "ok": true,
-"count": 14
+"count": 16
 },
 {
 "name": "Mart Rovereto",
@@ -293,61 +297,14 @@
 "id": "580469eaac"
 },
 {
-"title": "Orchestra Mozart",
-"cat": "classica",
-"start": "2026-12-03",
-"url": "https://www.turismofvg.it/eventi/orchestra-mozart-494858",
-"src": "Turismo FVG",
-"time": "20:30",
-"town": "Udine",
-"prov": "UD",
-"id": "2db1573ead"
-},
-{
-"title": "Concerto Omaggio a Dino Buzzati",
-"cat": "classica",
-"start": "2026-12-03",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-omaggio-a-dino-buzzati?day=2026-12-03",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Teatro Comunale Dino Buzzati",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-omaggio-a-dino-buzzati-e141af1b-e309-4111-a96d-a0f6e0347545/123035/image-thumb__123035__thumb500/images-trn-1-4748b60f-79bf-4a82-882e-1f8b03087aa3-99-image.jpg",
-"id": "aff93d426c"
-},
-{
-"title": "Mostra \"La torre delle donne\", eventi collaterali: incontro \"Arte e salute\"",
+"title": "ART EXPO 2026 – Il grande incontro con l'arte",
 "cat": "mostre",
-"start": "2026-12-03",
-"url": "https://www.turismofvg.it/eventi/mostra-la-torre-delle-donne-eventi-collaterali-incontro-arte-e-salute",
+"start": "2026-12-04",
+"url": "https://www.turismofvg.it/eventi/art-expo-2026-il-grande-incontro-con-l-arte",
 "src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "d83b4dc12a"
-},
-{
-"title": "Musica d'autunno – concerto degli studenti e dei docenti",
-"cat": "classica",
-"start": "2026-12-03",
-"url": "https://iltaccodibacco.it/veneto/eventi/336560.html",
-"src": "il Tacco di Bacco",
-"venue": "Auditorium Nuovo Montemezzi",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
-"id": "b770e3393e"
-},
-{
-"title": "György Kurtág compie 100 anni!",
-"cat": "classica",
-"start": "2026-12-03",
-"url": "https://www.teatrolafenice.it/event/gyorgy-kurtag-compie-100-anni/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Sale Apollinee",
-"town": "Venezia",
-"prov": "VE",
-"id": "eccd654051"
+"town": "Martignacco",
+"prov": "FVG",
+"id": "5636359a46"
 },
 {
 "title": "La Magia del Natale: Natale a Pordenone 2026 - A Christmas Duo",
@@ -589,6 +546,18 @@
 "id": "e509a09091"
 },
 {
+"title": "Trio Mythos",
+"cat": "classica",
+"start": "2026-12-05",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/trio-mythos-1?day=2026-12-05",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Auditorium Comunale",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/trio-mythos-1a1fe0b2-30e7-4449-8037-2ba1414e307f/123322/image-thumb__123322__thumb500/images-trn-1-548bcd55-852f-4b29-bd6c-a458a55da750-99-image.jpg",
+"id": "fe03964931"
+},
+{
 "title": "VILLA BEATRICE D’ESTE: VIAGGIO ALLA SCOPERTA DEI COLLI EUGANEI (PD)",
 "cat": "visite",
 "start": "2026-12-05",
@@ -684,6 +653,16 @@
 "id": "c65ecd0d8e"
 },
 {
+"title": "50 anni dalla scomparsa di Benjamin Britten (1913-1976), la sua presenza a Trieste",
+"cat": "classica",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/50-anni-dalla-scomparsa-di-benjamin-britten-1913-1976-la-sua-presenza-a-trieste",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "969105076a"
+},
+{
 "title": "Ca' Marcello: un tuffo nella storia, tra affreschi e giardini segreti in un'esperienza unica",
 "cat": "visite",
 "start": "2026-12-06",
@@ -731,6 +710,16 @@
 "price": "16€",
 "more": 1,
 "id": "6c33871233"
+},
+{
+"title": "Mattinate Musicali - Capolavori Cameristici",
+"cat": "classica",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/mattinate-musicali-capolavori-cameristici-511244",
+"src": "Turismo FVG",
+"town": "Trieste",
+"prov": "TS",
+"id": "ed2a6c66eb"
 },
 {
 "title": "Mostra mercato e show cooking",
@@ -799,6 +788,16 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5ec273cf6510e16592987971650935d7.webp",
 "price": "15€",
 "id": "4b3087ddbe"
+},
+{
+"title": "Sinfonietta Movie Ensemble",
+"cat": "classica",
+"start": "2026-12-06",
+"url": "https://www.turismofvg.it/eventi/sinfonietta-movie-ensemble",
+"src": "Turismo FVG",
+"town": "Tavagnacco",
+"prov": "FVG",
+"id": "35ca43fdd9"
 },
 {
 "title": "Villa Giovanelli Colonna: architettura, storia e rinascita",
@@ -1701,6 +1700,18 @@
 "id": "26aaaad765"
 },
 {
+"title": "L'Angelo... VOLA SULLE ALI della Pace",
+"cat": "classica",
+"start": "2026-12-21",
+"url": "https://www.teatrolafenice.it/event/langelo-vola-sulle-ali-della-pace/",
+"src": "Teatro La Fenice",
+"time": "Orario: 16:00",
+"venue": "Mestre, Ospedale dell'Angelo",
+"town": "Venezia",
+"prov": "VE",
+"id": "7b7913c318"
+},
+{
 "title": "“Note di rinascita della piccola Fenice”",
 "cat": "classica",
 "start": "2026-12-22",
@@ -1760,6 +1771,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-solenote-92e98b61-9b0a-458b-b05a-02f13d053acc/124376/image-thumb__124376__thumb500/images-trn-1-c47d26a0-653c-4982-a527-10749ffe09f7-99-image.png",
 "id": "97ecfe6bcc"
+},
+{
+"title": "Concerto di Natale - Coro Agordo",
+"cat": "classica",
+"start": "2026-12-26",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-coro-agordo?day=2026-12-26",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di Agordo",
+"town": "Agordo",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-coro-agordo-603f36cc-be3d-457d-aeee-749818957891/124560/image-thumb__124560__thumb500/images-trn-1-9bdcac0f-007d-44d4-9dab-f852106b728b-99-image.jpg",
+"id": "24e7792da0"
 },
 {
 "title": "Concerto di Nicole Lorenzet",
@@ -2080,6 +2103,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-coro-val-di-zoldo-bambini-e-giovani-25f641e6-11d5-466f-9a25-96bb5f197ea3/123337/image-thumb__123337__thumb500/images-trn-1-191a687f-6119-419f-8ec0-1406583a6ec5-99-image.jpg",
 "id": "e10093e691"
+},
+{
+"title": "Concerto di Inizio Anno",
+"cat": "concerti",
+"start": "2027-01-04",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-inizio-anno?day=2027-01-04",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Sala comunale \"El Teaz\"",
+"town": "Rocca Pietore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-inizio-anno-5463bb8e-f09d-4f76-b905-192bee90360a/124618/image-thumb__124618__thumb500/images-trn-1-10da4ffb-a218-4bfd-8746-a03cf48577bf-99-image.jpg",
+"id": "94cd109cd3"
 },
 {
 "title": "Gran concerto dell’Epifania",
