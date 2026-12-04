@@ -12,12 +12,12 @@
 :root{
   --bg:#f6f3ee; --card:#fffdf9; --ink:#1d1b17; --muted:#6f685c; --line:#e4ddd0;
   --accent:#8a3b12; --accent-soft:#f3e2d6; --hl:#b8860b; --hl-soft:#fbf1d3;
-  --c-classica:#7a2e5a; --c-mostre:#1f5f8b; --c-visite:#3d6b2f; --c-concerti:#6f685c;
+  --c-classica:#7a2e5a; --c-mostre:#1f5f8b; --c-visite:#3d6b2f; --c-concerti:#6f685c; --c-personali:#b4541a;
 }
 @media (prefers-color-scheme: dark){:root{
   --bg:#16140f; --card:#211e18; --ink:#efe9de; --muted:#a49b8b; --line:#36312a;
   --accent:#e08a5a; --accent-soft:#3a2619; --hl:#e6b84a; --hl-soft:#3a3018;
-  --c-classica:#d58fb7; --c-mostre:#7fb6de; --c-visite:#9ccc85; --c-concerti:#a49b8b;
+  --c-classica:#d58fb7; --c-mostre:#7fb6de; --c-visite:#9ccc85; --c-concerti:#a49b8b; --c-personali:#e8955c;
 }}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -102,6 +102,7 @@ const CATS = [
   ["mostre","Mostre","--c-mostre"],
   ["visite","Visite guidate","--c-visite"],
   ["concerti","Altri concerti","--c-concerti"],
+  ["personali","Miei eventi","--c-personali"],
 ];
 const PROVS = [
   ["BL","Belluno"],["TV","Treviso"],["VE","Venezia"],["PN","Pordenone"],
@@ -144,8 +145,9 @@ function chips(el, items, key){
 }
 
 function match(e, today){
-  if(!st.cats.includes(e.cat) && !e.hl) return false;
-  if(!st.provs.includes(provGroup(e.prov)) && !e.hl) return false;
+  const mine = e.hl || e.cat==="personali";   // sempre visibili
+  if(!st.cats.includes(e.cat) && !mine) return false;
+  if(!st.provs.includes(provGroup(e.prov)) && !mine) return false;
   if(st.q){
     const hay = `${e.title} ${e.venue||""} ${e.town||""} ${e.src}`.toLowerCase();
     if(!st.q.toLowerCase().split(/\s+/).every(w => hay.includes(w))) return false;

@@ -593,6 +593,19 @@ def dedupe(events: list[Event]) -> list[Event]:
     return list(best.values())
 
 
+def load_manual(path: Path, ref: date) -> list[Event]:
+    """Eventi inseriti a mano in data/manual.json (iscrizioni personali): non
+    passano da dedup/orizzonte, e la pagina li mostra sempre, a prescindere dai filtri."""
+    if not path.exists():
+        return []
+    out = []
+    for r in json.loads(path.read_text(encoding="utf-8")):
+        e = Event(cat="personali", src="Personale", **r)
+        if (e.end or e.start) >= ref.isoformat():
+            out.append(e.finalize())
+    return out
+
+
 def run(out_path: Path) -> dict:
     ref = today()
     http = Http()
@@ -613,6 +626,7 @@ def run(out_path: Path) -> dict:
 
     limit = (ref + timedelta(days=HORIZON_DAYS)).isoformat()
     events = [e.finalize() for e in dedupe(all_events) if e.cat and e.start <= limit]
+    events += load_manual(out_path.parent / "manual.json", ref)
     events.sort(key=lambda e: (e.start, e.time or "99", e.title))
     events_json = [{k: v for k, v in asdict(e).items() if v not in (None, "", 0, False)} for e in events]
 
