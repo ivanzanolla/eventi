@@ -136,6 +136,26 @@ def test_mart():
     assert all(e.cat == MOSTRE and e.url.startswith("https://www.mart.tn.it/mostre/") for e in evs)
 
 
+def test_adorable():
+    items = json.loads((FX / "adorable.json").read_text())["items"]
+    evs = fe.parse_adorable(items, {}, date(2026, 12, 5))
+    by = {e.title: e for e in evs}
+    assert set(by) == {"Concerto di Santa Barbara", "Lux ex multis",
+                       "Cappelli, berretti, corone, veli e cappucci"}, set(by)  # niente "Natale a Belluno"
+    sb = by["Concerto di Santa Barbara"]
+    assert (sb.start, sb.time, sb.town, sb.prov, sb.hl, sb.cat) == ("2026-12-06", "17:30", "Sospirolo", "BL", True, CLASSICA)
+    assert sb.url == "https://adorable.belluno.it/calendar/#/eventi/TRN/0cedf3c4-a0e8-41f9-9e78-771474164358/concerto-di-santa-barbara"
+    assert sb.img.startswith("https://resc.deskline.net/")
+    assert by["Lux ex multis"].cat == CLASSICA and by["Cappelli, berretti, corone, veli e cappucci"].cat == VISITE
+    # più date: una voce per data (≤4), un periodo oltre
+    occ = {"0cedf3c4-a0e8-41f9-9e78-771474164358": [{"date": f"2026-12-{d:02d}T00:00:00", "startTime": "17:30"} for d in (6, 13, 20)]}
+    multi = fe.parse_adorable(items[:1], occ, date(2026, 12, 5))
+    assert [e.start for e in multi] == ["2026-12-06", "2026-12-13", "2026-12-20"] and multi[0].more == 2
+    occ = {"0cedf3c4-a0e8-41f9-9e78-771474164358": [{"date": f"2026-12-{d:02d}T00:00:00", "startTime": None} for d in range(6, 12)]}
+    per = fe.parse_adorable(items[:1], occ, date(2026, 12, 5))
+    assert len(per) == 1 and (per[0].start, per[0].end) == ("2026-12-06", "2026-12-11")
+
+
 def test_dedupe_merges_highlight():
     a = fe.Event(title="A Ceremony of Carols", cat=CLASSICA, start="2026-12-21", url="u1", src="VDB",
                  town="Belluno", venue="Chiesa di Sargnano")

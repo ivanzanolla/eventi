@@ -23,7 +23,7 @@ _CLASSICA_RE = re.compile(
     r"|chitarra\s+classica|recital|conservatorio|cameristic|concerto\s+di\s+santa\s+cecilia"
     r"|gran\s+concerto|concerto\s+dell.epifania|ceremony\s+of\s+carols|\bcarols?\b"
     r"|\bbach\b|mozart|beethoven|vivaldi|haydn|brahms|schubert|h[aä]e?ndel|puccini|rossini|monteverdi"
-    r"|chopin|[cč]iajkovskij|tchaikovsky|ciaikovski|mahler|dvo[rř][aá]k|palestrina|pergolesi|britten",
+    r"|chopin|[cč]a?iajkovskij|[cč]ajkovskij|tchaikovsky|ciaikovski|mahler|dvo[rř][aá]k|palestrina|pergolesi|britten",
     re.I,
 )
 

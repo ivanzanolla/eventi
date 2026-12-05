@@ -1,0 +1,19 @@
+{"items": [
+ {"id": "0cedf3c4-a0e8-41f9-9e78-771474164358", "name": "Concerto di Santa Barbara", "dbCode": "TRN", "date": "2026-12-06T17:30:00", "hasMoreDates": false,
+  "location": {"place": "Centro Civico", "town": "Sospirolo"},
+  "plainDescriptions": [{"description": "Il Centro civico di Sospirolo accoglierà il tradizionale Concerto di S.Barbara dedicato ai collaboratori della Pro Loco.", "type": 32}, {"description": "Concerto in ricordo dei collaboratori della Pro Loco. ", "type": 33}],
+  "dateStartTimes": ["17:30"], "urlFriendlyName": "concerto-di-santa-barbara",
+  "images": [{"urls": ["//resc.deskline.net/images/TRN/1/ef11e5cc-e7ed-47d1-b554-0b72adf18888/54/Crystal_Tears.jpg"]}]},
+ {"id": "aaaa", "name": "Lux ex multis", "dbCode": "TRN", "date": "2026-12-05T19:00:00", "hasMoreDates": false,
+  "location": {"place": "Chiesa di Santa Maria Annunziata", "town": "Borgo Valbelluna"},
+  "plainDescriptions": [{"description": "Mel si accende con Lux ex multis: tre cori, un'unica voce per dare inizio al Natale. Un concerto per soli, coro e orchestra", "type": 32}],
+  "dateStartTimes": ["19:00"], "urlFriendlyName": "lux-ex-multis", "images": []},
+ {"id": "bbbb", "name": "Cappelli, berretti, corone, veli e cappucci", "dbCode": "TRN", "date": "2026-12-19T15:00:00", "hasMoreDates": false,
+  "location": {"place": "Belluno", "town": "Belluno"},
+  "plainDescriptions": [{"description": "La Guida Turistica propone una visita guidata dal titolo, alla scoperta di personaggi con il copricapo tra le vie di Belluno.", "type": 32}],
+  "dateStartTimes": ["15:00"], "urlFriendlyName": "cappelli", "images": []},
+ {"id": "cccc", "name": "Natale a Belluno", "dbCode": "TRN", "date": "2026-12-05T10:00:00", "hasMoreDates": true,
+  "location": {"place": "Piazza dei Martiri", "town": "Belluno"},
+  "plainDescriptions": [{"description": "Vivi la magia del Natale nel cuore di Belluno!", "type": 33}],
+  "dateStartTimes": ["10:00"], "urlFriendlyName": "natale-a-belluno", "images": []}
+]}
