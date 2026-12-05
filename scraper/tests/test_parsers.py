@@ -138,7 +138,9 @@ def test_mart():
 
 def test_adorable():
     items = json.loads((FX / "adorable.json").read_text())["items"]
-    evs = fe.parse_adorable(items, {}, date(2026, 12, 5))
+    excl: list = []
+    evs = fe.parse_adorable(items, {}, date(2026, 12, 5), excl)
+    assert [x["title"] for x in excl] == ["Natale a Belluno"] and excl[0]["reason"] == "nessuna categoria"
     by = {e.title: e for e in evs}
     assert set(by) == {"Concerto di Santa Barbara", "Lux ex multis",
                        "Cappelli, berretti, corone, veli e cappucci"}, set(by)  # niente "Natale a Belluno"

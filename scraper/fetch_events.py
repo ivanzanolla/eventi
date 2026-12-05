@@ -558,7 +558,8 @@ def _adorable_cat(title: str, descs: str, blob: str) -> str | None:
     return classify(title, blob) or classify(f"{title}. {descs[:300]}")
 
 
-def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: date) -> list[Event]:
+def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: date,
+                   excluded: list[dict] | None = None) -> list[Event]:
     """items: righe della lista Deskline (una per evento, con la prossima data).
     occurrences: id -> date complete (nextOccurrences) per gli eventi con più date."""
     out = []
@@ -569,9 +570,13 @@ def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: d
         # Il nome del file immagine tradisce a volte l'organizzatore (es. Crystal_Tears.jpg)
         blob = f"{descs} {img_url.rsplit('/', 1)[-1].replace('_', ' ')}"
         cat = _adorable_cat(title, descs, blob)
-        if not cat:
-            continue
         loc = d.get("location") or {}
+        if not cat:
+            if excluded is not None:
+                excluded.append({"title": title, "date": d.get("date"), "town": clean(loc.get("town")),
+                                 "place": clean(loc.get("place")), "reason": "nessuna categoria",
+                                 "desc": descs[:200]})
+            continue
         town = clean(loc.get("town")) or None
         place = clean(loc.get("place"))
         occ = occurrences.get(d["id"]) or []
@@ -581,6 +586,9 @@ def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: d
             if day >= ref.isoformat():
                 days.setdefault(day, o.get("startTime"))
         if not days:
+            if excluded is not None:
+                excluded.append({"title": title, "date": d.get("date"), "town": town or "", "place": place,
+                                 "reason": "nessuna data futura", "desc": descs[:200]})
             continue
         ordered = sorted(days)
         base = "https://adorable.belluno.it/calendar/#/eventi/%s/%s/%s" % (
@@ -596,6 +604,10 @@ def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: d
                 out.append(Event(start=day, time=days[day], more=len(ordered) - 1 if i == 0 else 0,
                                  url=base, **common))
     return out
+
+
+# Eventi Adorable scartati nell'ultimo run, con il motivo: run() li scrive in data/adorable_esclusi.json
+ADORABLE_EXCLUDED: list[dict] = []
 
 
 def fetch_adorable(http: Http, ref: date) -> list[Event]:
@@ -627,7 +639,8 @@ def fetch_adorable(http: Http, ref: date) -> list[Event]:
         fields = 'nextOccurrences(fromDate:"%s",count:60){items{date,startTime}}' % ref.isoformat()
         rr = http.get(f"{ADORABLE_API}/{d.get('dbCode') or 'TRN'}/{d['id']}?fields={up.quote(fields, safe='')}", headers=hdr)
         occ[d["id"]] = ((rr.json().get("nextOccurrences") or {}).get("items")) or []
-    return parse_adorable(list(items.values()), occ, ref)
+    ADORABLE_EXCLUDED.clear()
+    return parse_adorable(list(items.values()), occ, ref, ADORABLE_EXCLUDED)
 
 
 def fetch_mart(http: Http, ref: date) -> list[Event]:
@@ -726,6 +739,11 @@ def run(out_path: Path) -> dict:
         "links": [{"name": n, "url": u} for n, u in LINKS],
         "events": events_json,
     }
+    if ADORABLE_EXCLUDED:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        (out_path.parent / "adorable_esclusi.json").write_text(
+            json.dumps(sorted(ADORABLE_EXCLUDED, key=lambda x: x["date"] or ""), ensure_ascii=False, indent=1),
+            encoding="utf-8")
     # Se TUTTE le fonti falliscono, non sovrascrivere i dati buoni del giorno prima
     if not any(s["ok"] for s in status) and out_path.exists():
         print("Tutte le fonti in errore: mantengo il file precedente", file=sys.stderr)
