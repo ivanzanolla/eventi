@@ -13,6 +13,7 @@ Gruppo Vocale **Crystal Tears** sono sempre in cima, qualunque filtro sia attivo
 | Fonte | Cosa dà | Come |
 |---|---|---|
 | Visit Dolomiti Bellunesi | tutta la provincia di Belluno | JSON della pagina calendario |
+| Adorable Belluno | calendario eventi del Comune di Belluno e della provincia (include eventi che Visit Dolomiti non ha) | API Deskline `webapi.deskline.net` (header `DW-Source`) |
 | Dolomiti Prealpi | descrizioni (per trovare Crystal Tears e i concerti classici) | API REST The Events Calendar |
 | Veneto Segreto | visite guidate in tutto il Veneto | API REST del sito |
 | il Tacco di Bacco | classica/lirica e mostre (Veneto, Venezia, Treviso, Belluno, Pordenone) | dati strutturati schema.org |
@@ -23,7 +24,7 @@ Gruppo Vocale **Crystal Tears** sono sempre in cima, qualunque filtro sia attivo
 | Mart Rovereto | mostre del Mart (Rovereto e sedi di Trento): unica fonte fuori da Veneto/FVG, chip "Trentino (Mart)" | HTML di `/mostre-eventi` |
 
 Fonti senza dati scaricabili, linkate in fondo alla pagina: TrevisoToday (blocca i client automatici),
-Adorable Belluno (stessi dati di Visit Dolomiti Bellunesi), Instagram di Crystal Tears (richiede login).
+Instagram di Crystal Tears (richiede login).
 
 ## Ritocchi frequenti
 

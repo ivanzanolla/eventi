@@ -541,12 +541,102 @@ def parse_mart(page_html: str, ref: date) -> list[Event]:
     return out
 
 
+def _adorable_headers() -> dict:
+    # L'API di Deskline (usata dal calendario di Adorable) rifiuta le richieste senza questi header
+    return {"DW-Source": "desklineweb", "DW-SessionId": "eventi-scraper", "Accept": "application/json"}
+
+
+ADORABLE_API = "https://webapi.deskline.net/dolbelluno/it/events"
+ADORABLE_LIST_FIELDS = ("id,name,dbCode,date,hasMoreDates,location{place,town},"
+                        "plainDescriptions(len:300){description,type},dateStartTimes,urlFriendlyName,"
+                        "images(count:1,sizes:[54]){urls}")
+
+
+def _adorable_cat(title: str, descs: str, blob: str) -> str | None:
+    """Su Adorable i titoli sono spesso opachi ("Lux ex multis", "Natale InCantica"):
+    se il solo titolo non basta, ripassa con l'inizio della descrizione."""
+    return classify(title, blob) or classify(f"{title}. {descs[:300]}")
+
+
+def parse_adorable(items: list[dict], occurrences: dict[str, list[dict]], ref: date) -> list[Event]:
+    """items: righe della lista Deskline (una per evento, con la prossima data).
+    occurrences: id -> date complete (nextOccurrences) per gli eventi con più date."""
+    out = []
+    for d in items:
+        title = clean(d.get("name"))
+        descs = " ".join(clean(x.get("description")) for x in d.get("plainDescriptions") or [])
+        img_url = next((u for im in d.get("images") or [] for u in im.get("urls") or []), "")
+        # Il nome del file immagine tradisce a volte l'organizzatore (es. Crystal_Tears.jpg)
+        blob = f"{descs} {img_url.rsplit('/', 1)[-1].replace('_', ' ')}"
+        cat = _adorable_cat(title, descs, blob)
+        if not cat:
+            continue
+        loc = d.get("location") or {}
+        town = clean(loc.get("town")) or None
+        place = clean(loc.get("place"))
+        occ = occurrences.get(d["id"]) or []
+        days: dict[str, str | None] = {}
+        for o in occ or [{"date": d["date"], "startTime": (d.get("dateStartTimes") or [None])[0]}]:
+            day = o["date"][:10]
+            if day >= ref.isoformat():
+                days.setdefault(day, o.get("startTime"))
+        if not days:
+            continue
+        ordered = sorted(days)
+        base = "https://adorable.belluno.it/calendar/#/eventi/%s/%s/%s" % (
+            d.get("dbCode") or "TRN", d["id"], d.get("urlFriendlyName") or "")
+        common = dict(title=title, cat=cat, src="Adorable Belluno",
+                      venue=place or None, town=town, prov=province_of(town, "BL"),
+                      img=("https:" + img_url) if img_url.startswith("//") else (img_url or None),
+                      hl=is_highlight(title, blob))
+        if cat == MOSTRE or len(ordered) > 4:
+            out.append(Event(start=ordered[0], end=ordered[-1], url=base, **common))
+        else:
+            for i, day in enumerate(ordered):
+                out.append(Event(start=day, time=days[day], more=len(ordered) - 1 if i == 0 else 0,
+                                 url=base, **common))
+    return out
+
+
+def fetch_adorable(http: Http, ref: date) -> list[Event]:
+    import urllib.parse as up
+    hdr = _adorable_headers()
+    items: dict[str, dict] = {}
+    page, total = 1, None
+    while True:  # pageNo parte da 1 (lo 0 ripete la pagina 1)
+        r = http.get(f"{ADORABLE_API}?filterId=&fields={up.quote(ADORABLE_LIST_FIELDS, safe='')}"
+                     f"&sortingFields=date,-topEvent,time&pageNo={page}&pageSize=100", headers=hdr)
+        j = r.json()
+        for d in j.get("data") or []:
+            items.setdefault(d["id"], d)
+        paging = j.get("paging") or {}
+        total = paging.get("totalRecordCount", total)
+        if page >= (paging.get("pageCount") or 1) or not j.get("data"):
+            break
+        page += 1
+    if total is not None and len(items) < total:
+        raise RuntimeError(f"Adorable: letti {len(items)} eventi su {total}")
+    # Date complete solo per gli eventi che ci interessano e hanno più di una data
+    occ: dict[str, list[dict]] = {}
+    for d in items.values():
+        if not d.get("hasMoreDates"):
+            continue
+        descs = " ".join(clean(x.get("description")) for x in d.get("plainDescriptions") or [])
+        if not _adorable_cat(clean(d.get("name")), descs, descs):
+            continue
+        fields = 'nextOccurrences(fromDate:"%s",count:60){items{date,startTime}}' % ref.isoformat()
+        rr = http.get(f"{ADORABLE_API}/{d.get('dbCode') or 'TRN'}/{d['id']}?fields={up.quote(fields, safe='')}", headers=hdr)
+        occ[d["id"]] = ((rr.json().get("nextOccurrences") or {}).get("items")) or []
+    return parse_adorable(list(items.values()), occ, ref)
+
+
 def fetch_mart(http: Http, ref: date) -> list[Event]:
     return parse_mart(http.get("https://www.mart.tn.it/mostre-eventi/mostre-ed-eventi-118152").text, ref)
 
 
 SOURCES = [
     ("Visit Dolomiti Bellunesi", "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi", fetch_visitdolomitibellunesi),
+    ("Adorable Belluno", "https://adorable.belluno.it/calendar/#/eventi", fetch_adorable),
     ("Dolomiti Prealpi", "https://www.dolomitiprealpi.it/eventi/", fetch_dolomitiprealpi),
     ("Veneto Segreto", "https://venetosegreto.com/eventi/", fetch_venetosegreto),
     ("il Tacco di Bacco", "https://iltaccodibacco.it/veneto/", fetch_tacco),
@@ -560,7 +650,6 @@ SOURCES = [
 # Fonti utili senza dati scaricabili: compaiono come link nella pagina
 LINKS = [
     ("TrevisoToday – eventi", "https://www.trevisotoday.it/eventi/"),
-    ("Adorable Belluno – calendario", "https://adorable.belluno.it/calendar/#/eventi"),
     ("Crystal Tears – ricerca", "https://www.google.com/search?q=%22Crystal+Tears%22+coro+concerto"),
 ]
 
