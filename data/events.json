@@ -1,11 +1,11 @@
 {
-"generated": "2026-12-04T14:49+01:00",
+"generated": "2026-12-05T14:25+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 53
+"count": 55
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,13 +23,13 @@
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 63
+"count": 62
 },
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 97
+"count": 96
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -49,7 +49,7 @@
 "ok": false,
 "count": 0,
 "error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismofvg.it', port=443): Max retries exceeded with url: /eventi/musica (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
-"stale": 16
+"stale": 13
 },
 {
 "name": "Mart Rovereto",
@@ -295,26 +295,6 @@
 "id": "580469eaac"
 },
 {
-"title": "ART EXPO 2026 – Il grande incontro con l'arte",
-"cat": "mostre",
-"start": "2026-12-04",
-"url": "https://www.turismofvg.it/eventi/art-expo-2026-il-grande-incontro-con-l-arte",
-"src": "Turismo FVG",
-"town": "Martignacco",
-"prov": "FVG",
-"id": "5636359a46"
-},
-{
-"title": "La Magia del Natale: Natale a Pordenone 2026 - A Christmas Duo",
-"cat": "classica",
-"start": "2026-12-04",
-"url": "https://www.turismofvg.it/eventi/la-magia-del-natale-natale-a-pordenone-2026-a-christmas-duo",
-"src": "Turismo FVG",
-"town": "Pordenone",
-"prov": "PN",
-"id": "0cd0651135"
-},
-{
 "title": "Luigi Groto. Il cieco di Adria – L’uomo dell’impossibile",
 "cat": "mostre",
 "start": "2026-12-04",
@@ -326,29 +306,6 @@
 "prov": "RO",
 "img": "https://iltaccodibacco.it/img_eventi/2026/12/330947_20260921_161430.jpg",
 "id": "d498f7025e"
-},
-{
-"title": "Requiem di W. A. Mozart",
-"cat": "classica",
-"start": "2026-12-04",
-"url": "https://www.turismofvg.it/eventi/requiem-di-w-a-mozart",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "87d8960786"
-},
-{
-"title": "Concerto diretto da Alevtina Ioffe",
-"cat": "classica",
-"start": "2026-12-04",
-"url": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/05/Screenshot-2026-06-04-alle-11.46.59-scaled.png",
-"id": "b0392e4589"
 },
 {
 "title": "Trio Mythos",
@@ -994,6 +951,18 @@
 "id": "0b1c7906aa"
 },
 {
+"title": "Concerto di Natale a Venas \"Gaudete\"",
+"cat": "concerti",
+"start": "2026-12-12",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-a-venas-gaudete?day=2026-12-12",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di San Marco Venas",
+"town": "Valle di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-a-venas-gaudete-a3267128-80e9-46d0-b5d4-08078cc39a3b/124644/image-thumb__124644__thumb500/images-trn-1-32c8d54c-fc72-497a-a453-668cb9de46ac-99-image.jpg",
+"id": "b25dd777ed"
+},
+{
 "title": "Dicembre al museo",
 "cat": "visite",
 "start": "2026-12-12",
@@ -1576,6 +1545,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-versione-acustica-fc1a6aa3-67ca-49f6-bd4b-b4db0f72fe5a/124363/image-thumb__124363__thumb500/images-trn-1-4515987a-d729-4e86-b1f8-f9dc67e7a695-99-image.png",
 "id": "a92173bfcf"
+},
+{
+"title": "Tradizionale Concerto di Natale",
+"cat": "concerti",
+"start": "2026-12-19",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/tradizionale-concerto-di-natale?day=2026-12-19",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di Codissago",
+"town": "Longarone",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/tradizionale-concerto-di-natale-6c31365b-d46d-4a5e-9364-27e32b7316d0/124717/image-thumb__124717__thumb500/images-trn-1-b37ba9c8-220d-43b9-abff-2f3365767127-99-image.jpg",
+"id": "9d9af47115"
 },
 {
 "title": "Treviso e i suoi scorci veneziani",
