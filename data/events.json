@@ -1,47 +1,47 @@
 {
-"generated": "2026-12-05T22:11+01:00",
+"generated": "2026-12-06T14:35+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 59
+"count": 54
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 55
+"count": 49
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 12
+"count": 11
 },
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 67
+"count": 65
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 62
+"count": 61
 },
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 96
+"count": 95
 },
 {
 "name": "Circolo Culturale Bellunese",
 "url": "https://belcircolo.org/programma/",
 "ok": true,
-"count": 3
+"count": 2
 },
 {
 "name": "Musei di Bassano",
@@ -55,7 +55,7 @@
 "ok": false,
 "count": 0,
 "error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismofvg.it', port=443): Max retries exceeded with url: /eventi/musica (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
-"stale": 13
+"stale": 5
 },
 {
 "name": "Mart Rovereto",
@@ -310,138 +310,6 @@
 "id": "d498f7025e"
 },
 {
-"title": "Trio Mythos",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://belcircolo.org/trio-mythos-3/",
-"src": "Circolo Culturale Bellunese",
-"time": "17:30",
-"venue": "Auditorium Comunale",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://belcircolo.org/wp-content/uploads/2025/07/Trio_Mythos-BN-600x400.jpg",
-"price": "Interi € 20; Soci € 15; Studenti € 5.",
-"id": "5b3a75a6a8"
-},
-{
-"title": "Vertical Smile",
-"cat": "concerti",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/ca39d98b-f040-4ace-83ba-eff7735506b3/vertical-smile",
-"src": "Adorable Belluno",
-"time": "18:00",
-"venue": "Piazza dei Martiri",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/3db90ca9-92e7-4a27-bfd4-a5d46cf41716/54/Musica_dal_vivo.jpg",
-"id": "9ae279cb12"
-},
-{
-"title": "Lux ex multis",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/d178449e-507f-405b-b4a3-fdcf50cc813e/lux-ex-multis",
-"src": "Adorable Belluno",
-"time": "19:00",
-"venue": "Chiesa parrocchiale",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/9e1e65ae-385f-47fd-817f-2e7749332680/54/sacro_cuore.jpg",
-"id": "adfc2a5844"
-},
-{
-"title": "Concerto di Natale nella Pedemontana",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/d971930b-81d5-4c8a-80b1-965c582b67d5/concerto-di-natale-nella-pedemontana",
-"src": "Adorable Belluno",
-"time": "20:30",
-"venue": "Chiesa dell'Annunciazione",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/1b1ae601-0c8b-4af9-bfca-57d5f990ced4/54/Concerto.jpg",
-"id": "2385ab1e90"
-},
-{
-"title": "Concerto di Natale",
-"cat": "concerti",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4b6572ae-bf95-456a-a78d-1ef92ceec5c7/concerto-di-natale",
-"src": "Adorable Belluno",
-"time": "21:00",
-"venue": "Auditorium Canossiane",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c7d8dead-6869-4a88-ba9e-a98ad3193152/54/Gruppo_musicale_del_Banco_mutuo_soccorso.jpg",
-"id": "a592c34ee2"
-},
-{
-"title": "1976-2026 La forza di un territorio nella voce dei suoi cori",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/1976-2026-la-forza-di-un-territorio-nella-voce-dei-suoi-cori-509500",
-"src": "Turismo FVG",
-"town": "Campoformido",
-"prov": "FVG",
-"id": "f685cf154d"
-},
-{
-"title": "Andrea Lucchesini - Musiche di Franz Liszt e Fryderyk Chopin",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/andrea-lucchesini-musiche-di-franz-liszt-e-fryderyk-chopin",
-"src": "Turismo FVG",
-"town": "Udine",
-"prov": "UD",
-"id": "1f46072874"
-},
-{
-"title": "Associazione Chamber Music - Coro Vikra",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/associazione-chamber-music-coro-vikra",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "e4a884db48"
-},
-{
-"title": "Autunno al museo 2026",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1573d2c8-4f19-4f22-beb7-45357d27c998/autunno-al-museo-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-19",
-"venue": "Museo Eugenio Secco",
-"town": "Seren del Grappa",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/643d7d86-d367-422b-83d1-2fbb51725d9b/54/Elmetto_militare.jpg",
-"id": "a7cf81d2e5"
-},
-{
-"title": "Equilibri & montagne",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "Palazzo delle Contesse",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
-"id": "6a87ebba77"
-},
-{
-"title": "Italian Opera Concert - L’Esperienza Lirica Italiana",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/italian-opera-concert-l-esperienza-lirica-italiana",
-"src": "Turismo FVG",
-"town": "Palmanova",
-"prov": "UD",
-"id": "9c48db1f3d"
-},
-{
 "title": "Marta Spagnoli. Fotofinish",
 "cat": "mostre",
 "start": "2026-12-05",
@@ -455,161 +323,6 @@
 "id": "eb58e51a9d"
 },
 {
-"title": "Mostra mercato invernale",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2026-12-19",
-"venue": "Scuola Paolo Mosca",
-"town": "Voltago Agordino",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
-"id": "abaffaf948"
-},
-{
-"title": "Natale in coro",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/natale-in-coro",
-"src": "Turismo FVG",
-"town": "Trivignano Udinese",
-"prov": "UD",
-"id": "828b623b24"
-},
-{
-"title": "PALAZZO MONTANARI E LE COLLINE DELLA VALPOLICELLA",
-"cat": "visite",
-"start": "2026-12-05",
-"url": "https://venetosegreto.com/evento/palazzo-montanari-e-le-colline-della-valpolicella/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/8b361b33c68459bc209689826cdcf396.webp",
-"price": "15€",
-"id": "4556ac75c0"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "bcd7339ed6"
-},
-{
-"title": "Requiem KV 626 di W. A. Mozart",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/requiem-kv-626-di-w-a-mozart",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "652902ec5c"
-},
-{
-"title": "Requiem di Mozart",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/requiem-di-mozart",
-"src": "Turismo FVG",
-"town": "Monfalcone",
-"prov": "GO",
-"id": "b707589938"
-},
-{
-"title": "Rising Stars: il violino di Sebastiano Menardi a Calalzo di Cadore",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/rising-stars-il-violino-di-sebastiano-menardi-a-calalzo-di-cadore?day=2026-12-05",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Sala Consiliare Norma Cossetto",
-"town": "Calalzo di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/rising-stars-il-violino-di-sebastiano-menardi-a-calalzo-di-cadore-1e9fad5b-1158-4de9-a621-3571b010d9de/124286/image-thumb__124286__thumb500/images-trn-1-8409c049-80c1-4004-a472-fb6e3153c2a1-99-image.jpg",
-"id": "ebe04c1eb4"
-},
-{
-"title": "Sette Secoli di Bellezza: la Pinacoteca dell’Accademia dei Concordi",
-"cat": "visite",
-"start": "2026-12-05",
-"url": "https://venetosegreto.com/evento/sette-secoli-di-bellezza-la-pinacoteca-dell-accademia-dei-concordi/",
-"src": "Veneto Segreto",
-"venue": "Musei",
-"prov": "RO",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/ceaa8d2501884ac9b301f0a35496cf50.webp",
-"price": "15€",
-"id": "e509a09091"
-},
-{
-"title": "Un viaggio fotografico nelle Dolomiti",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
-"src": "Adorable Belluno",
-"end": "2026-12-20",
-"venue": "Fondaco delle Biade",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
-"id": "82d8c6ab40"
-},
-{
-"title": "Vespri in Cattedrale con Vita Gombač, Michele Donatoni e Schola Gregoriana",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://iltaccodibacco.it/veneto/eventi/337339.html",
-"src": "il Tacco di Bacco",
-"venue": "Cattedrale di Santa Maria Assunta – Duomo di Verona Verona",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/337337_20261120_164858.jpg",
-"id": "8d4784fd5d"
-},
-{
-"title": "Violin In The Night",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/violin-in-the-night?day=2026-12-05",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Ville Venete Lounge",
-"town": "Cortina d'Ampezzo",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/violin-in-the-night-d5fdf36d-be9b-481d-9816-6a61a3b6be65/123696/image-thumb__123696__thumb500/images-trn-1-1a330b02-16f6-4b13-a8fe-0ffde5166430-99-image.jpg",
-"id": "5cff9e92af"
-},
-{
-"title": "Visite guidate Ex Villaggio Eni",
-"cat": "visite",
-"start": "2026-12-05",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/visite-guidate-ex-villaggio-eni",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2027-03-06",
-"venue": "Ex Villaggio Eni",
-"town": "Borca di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visite-guidate-ex-villaggio-eni-1eab5eb9-48f8-4ea7-9ba8-d1f30eacdc1f/124136/image-thumb__124136__thumb500/images-trn-1-4cd2cacd-ebfb-404a-a1a1-cca9039bc2c0-99-image.jpg",
-"id": "4fb6b9a534"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "94bb86e860"
-},
-{
 "title": "Walter Moroder. Presënza",
 "cat": "mostre",
 "start": "2026-12-05",
@@ -621,55 +334,6 @@
 "prov": "TN",
 "img": "https://media.mart.tn.it/media/jhidid10/fra_hq-gdg-waltermoroderondes-tiberio-sorvillob0052772.jpg",
 "id": "b81eefc72d"
-},
-{
-"title": "“Sul bordo della braida”",
-"cat": "mostre",
-"start": "2026-12-05",
-"url": "https://www.turismofvg.it/eventi/sul-bordo-della-braida",
-"src": "Turismo FVG",
-"town": "Gorizia",
-"prov": "GO",
-"id": "c9da789c6b"
-},
-{
-"title": "Concerto diretto da Alevtina Ioffe",
-"cat": "classica",
-"start": "2026-12-05",
-"url": "https://www.teatrolafenice.it/event/alevtinaioffeunder35/",
-"src": "Teatro La Fenice",
-"time": "Orario: 17:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/20260211_alevtina_ioffe15a-c-victor_goriachev_-og-1200x628-e1793003836267.jpg",
-"id": "fae162f86f"
-},
-{
-"title": "Boschi a Natale - Praloran",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/7953482b-cc82-44f6-a015-79e5c780df7a/boschi-a-natale---praloran",
-"src": "Adorable Belluno",
-"time": "10:00",
-"venue": "VIA RUGGERO FIABANE 3/BIS- C/O BIBLIOTECA COMUNALE",
-"town": "Limana",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ff7d1637-1fe5-4242-8448-8fc4ac89de8a/54/Boschi_a_Natale.jpg",
-"id": "dde1fc4656"
-},
-{
-"title": "Boschi a Natale: Salzen e dintorni",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3b775d3b-12ac-41ac-a108-4f9a8da65589/boschi-a-natale--salzen-e-dintorni",
-"src": "Adorable Belluno",
-"time": "10:00",
-"venue": "Salzen",
-"town": "Sovramonte",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/aaaaf16d-9cb8-44fb-bec8-0177fec3ebfb/54/Boschi_a_Natale.jpg",
-"id": "11c3389f6c"
 },
 {
 "title": "Concerto Corale",
@@ -769,6 +433,19 @@
 "id": "a14c3befd2"
 },
 {
+"title": "Equilibri & montagne",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "Palazzo delle Contesse",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
+"id": "b86cf51ddd"
+},
+{
 "title": "Il castello di Valbona in un'atmosfera medievale",
 "cat": "visite",
 "start": "2026-12-06",
@@ -815,6 +492,19 @@
 "id": "d39ccc6a80"
 },
 {
+"title": "Mostra mercato invernale",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
+"src": "Visit Dolomiti Bellunesi",
+"end": "2026-12-19",
+"venue": "Scuola Paolo Mosca",
+"town": "Voltago Agordino",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
+"id": "9ec35da11b"
+},
+{
 "title": "Natale a Villa Ca’ Conti: visita guidata, spettacolo e mercatini di Natale (PD)",
 "cat": "visite",
 "start": "2026-12-06",
@@ -849,6 +539,19 @@
 "id": "ce91bae57d"
 },
 {
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "c2650209dd"
+},
+{
 "title": "Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
 "cat": "visite",
 "start": "2026-12-06",
@@ -881,6 +584,19 @@
 "town": "Tavagnacco",
 "prov": "FVG",
 "id": "35ca43fdd9"
+},
+{
+"title": "Un viaggio fotografico nelle Dolomiti",
+"cat": "mostre",
+"start": "2026-12-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
+"src": "Adorable Belluno",
+"end": "2026-12-20",
+"venue": "Fondaco delle Biade",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
+"id": "b236a9a076"
 },
 {
 "title": "Villa Giovanelli Colonna: architettura, storia e rinascita",
@@ -955,6 +671,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/a549cce2-3b5a-418f-9e16-b9f5a75f6e4c/54/Coro.jpg",
 "id": "24b035e9d4"
+},
+{
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-07",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "45ed411421"
 },
 {
 "title": "Accensione dell'albero a Fonzaso",
@@ -1044,6 +773,19 @@
 "price": "17€",
 "more": 1,
 "id": "6e2c124a11"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "ba55f19700"
 },
 {
 "title": "SECRET TOUR: VILLA TIEPOLO PASSI",
@@ -1779,6 +1521,18 @@
 "id": "0492980954"
 },
 {
+"title": "Autunno al museo 2026",
+"cat": "mostre",
+"start": "2026-12-19",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1573d2c8-4f19-4f22-beb7-45357d27c998/autunno-al-museo-2026",
+"src": "Adorable Belluno",
+"venue": "Museo Eugenio Secco",
+"town": "Seren del Grappa",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/643d7d86-d367-422b-83d1-2fbb51725d9b/54/Elmetto_militare.jpg",
+"id": "d49a7b522f"
+},
+{
 "title": "Baby Alpaca Experience - Speciale Natale",
 "cat": "visite",
 "start": "2026-12-19",
@@ -1921,6 +1675,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/527c84a8e009a4e6fd815e0d1c16feca.webp",
 "price": "15€",
 "id": "dbaeb3890b"
+},
+{
+"title": "Visite guidate Ex Villaggio Eni",
+"cat": "visite",
+"start": "2026-12-19",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/visite-guidate-ex-villaggio-eni",
+"src": "Visit Dolomiti Bellunesi",
+"end": "2027-03-06",
+"venue": "Ex Villaggio Eni",
+"town": "Borca di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visite-guidate-ex-villaggio-eni-1eab5eb9-48f8-4ea7-9ba8-d1f30eacdc1f/124136/image-thumb__124136__thumb500/images-trn-1-4cd2cacd-ebfb-404a-a1a1-cca9039bc2c0-99-image.jpg",
+"id": "722c414ded"
 },
 {
 "title": "La splendida Villa Ca' Erizzo Luca a Bassano del Grappa",
