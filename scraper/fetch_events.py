@@ -36,8 +36,7 @@ PAUSE = 0.8  # secondi tra richieste alla stessa fonte
 
 MESI = {m: i for i, m in enumerate(
     "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
-MESI_ABBR = {"GEN": 1, "FEB": 2, "MAR": 3, "APR": 4, "MAG": 5, "GIU": 6,
-             "LUG": 7, "AGO": 8, "SET": 9, "OTT": 10, "NOV": 11, "DIC": 12}
+
 
 
 @dataclass
@@ -84,14 +83,6 @@ def parse_it_date(text: str) -> date | None:
     if not m or m.group(2) not in MESI:
         return None
     return date(int(m.group(3)), MESI[m.group(2)], int(m.group(1)))
-
-
-def infer_year(day: int, month: int, ref: date) -> date:
-    """Per le card con solo giorno/mese: anno corrente o prossimo."""
-    d = date(ref.year, month, day)
-    if d < ref - timedelta(days=60):
-        d = date(ref.year + 1, month, day)
-    return d
 
 
 RETRIES = 4
@@ -347,57 +338,6 @@ def parse_fenice(page_html: str, ref: date) -> list[Event]:
 
 def fetch_fenice(http: Http, ref: date) -> list[Event]:
     return parse_fenice(http.get("https://www.teatrolafenice.it/calendario/").text, ref)
-
-
-def parse_turismofvg(page_html: str, want: str, ref: date) -> list[Event]:
-    """want: 'Musica' o 'Mostre' (categoria scritta nella card)."""
-    soup = BeautifulSoup(page_html, "html.parser")
-    out = []
-    for a in soup.select("a.c-eventsResults__item"):
-        cat_el = a.select_one(".info_category .col2")
-        cat_name = clean(cat_el.get_text()) if cat_el else ""
-        icon = a.select_one(".info_date .col3")
-        if not cat_name and icon is not None:
-            cat_name = icon.get("title", "")
-        if want.lower() not in cat_name.lower():
-            continue
-        title_el = a.select_one(".item_title .title")
-        if not title_el:
-            continue
-        title = clean(title_el.get_text())
-        full = a.select_one(".item_title p")
-        d = parse_it_date(full.get_text(" ")) if full else None
-        if not d:
-            dd, mm = a.select_one(".info_date .col1 strong"), a.select_one(".info_date .col1 p")
-            if not dd or not mm or clean(mm.get_text()).upper()[:3] not in MESI_ABBR:
-                continue
-            d = infer_year(int(clean(dd.get_text())), MESI_ABBR[clean(mm.get_text()).upper()[:3]], ref)
-        if d < ref:
-            continue
-        town_el = a.select_one(".info_location .col2") or a.select_one(".info_date .col2")
-        town = clean(town_el.get_text()) if town_el else None
-        hour = a.select_one(".info_hour .col2")
-        if want == "Musica":
-            cat = classify(title, "", "musica")
-            if cat != CLASSICA:
-                continue
-        else:
-            cat = MOSTRE
-        out.append(Event(title=title, cat=cat, start=d.isoformat(),
-                         time=clean(hour.get_text()) if hour else None, town=town,
-                         prov=province_of(town, "FVG"), url="https://www.turismofvg.it" + a["href"],
-                         src="Turismo FVG", hl=is_highlight(title)))
-    return out
-
-
-def fetch_turismofvg(http: Http, ref: date) -> list[Event]:
-    out = []
-    for slug, want, pages in (("musica", "Musica", 8), ("mostre", "Mostre", 4)):
-        for p in range(pages):
-            url = f"https://www.turismofvg.it/eventi/{slug}" + (f"?page={p}" if p else "")
-            batch = parse_turismofvg(http.get(url).text, want, ref)
-            out += batch
-    return out
 
 
 BELCIRCOLO_CATS = ("classica", "matinee-musicali", "luglio-al-borgo")
@@ -656,7 +596,6 @@ SOURCES = [
     ("Teatro La Fenice", "https://www.teatrolafenice.it/calendario/", fetch_fenice),
     ("Circolo Culturale Bellunese", "https://belcircolo.org/programma/", fetch_belcircolo),
     ("Musei di Bassano", "https://www.museibassano.it/it/mostre/in_corso", fetch_museibassano),
-    ("Turismo FVG", "https://www.turismofvg.it/eventi/musica", fetch_turismofvg),
     ("Mart Rovereto", "https://www.mart.tn.it/mostre-eventi", fetch_mart),  # fuori regione (Trentino), richiesta esplicita
 ]
 

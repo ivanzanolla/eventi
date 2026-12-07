@@ -50,14 +50,6 @@
 "count": 3
 },
 {
-"name": "Turismo FVG",
-"url": "https://www.turismofvg.it/eventi/musica",
-"ok": false,
-"count": 0,
-"error": "ConnectTimeout: HTTPSConnectionPool(host='www.turismofvg.it', port=443): Max retries exceeded with url: /eventi/musica (Caused by ConnectTimeoutError(<HTTPSConnection(host='www",
-"stale": 5
-},
-{
 "name": "Mart Rovereto",
 "url": "https://www.mart.tn.it/mostre-eventi",
 "ok": true,
@@ -399,16 +391,6 @@
 "id": "c65ecd0d8e"
 },
 {
-"title": "50 anni dalla scomparsa di Benjamin Britten (1913-1976), la sua presenza a Trieste",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/50-anni-dalla-scomparsa-di-benjamin-britten-1913-1976-la-sua-presenza-a-trieste",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "969105076a"
-},
-{
 "title": "Ca' Marcello: un tuffo nella storia, tra affreschi e giardini segreti in un'esperienza unica",
 "cat": "visite",
 "start": "2026-12-06",
@@ -472,26 +454,6 @@
 "id": "83e78ac24b"
 },
 {
-"title": "Mattinate Musicali - Capolavori Cameristici",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/mattinate-musicali-capolavori-cameristici-511244",
-"src": "Turismo FVG",
-"town": "Trieste",
-"prov": "TS",
-"id": "ed2a6c66eb"
-},
-{
-"title": "Mostra mercato e show cooking",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/mostra-mercato-e-show-cooking",
-"src": "Turismo FVG",
-"town": "Forni di Sopra",
-"prov": "FVG",
-"id": "d39ccc6a80"
-},
-{
 "title": "Mostra mercato invernale",
 "cat": "mostre",
 "start": "2026-12-06",
@@ -529,16 +491,6 @@
 "id": "e358c821a0"
 },
 {
-"title": "Non nego niente di me di Cristian Di Blas",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/non-nego-niente-di-me-di-cristian-di-blas",
-"src": "Turismo FVG",
-"town": "Camino al Tagliamento",
-"prov": "FVG",
-"id": "ce91bae57d"
-},
-{
 "title": "Radici in libertà",
 "cat": "mostre",
 "start": "2026-12-06",
@@ -574,16 +526,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5ec273cf6510e16592987971650935d7.webp",
 "price": "15€",
 "id": "4b3087ddbe"
-},
-{
-"title": "Sinfonietta Movie Ensemble",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.turismofvg.it/eventi/sinfonietta-movie-ensemble",
-"src": "Turismo FVG",
-"town": "Tavagnacco",
-"prov": "FVG",
-"id": "35ca43fdd9"
 },
 {
 "title": "Un viaggio fotografico nelle Dolomiti",
