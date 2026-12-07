@@ -1,41 +1,41 @@
 {
-"generated": "2026-12-06T14:35+01:00",
+"generated": "2026-12-07T10:53+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 54
+"count": 53
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 49
+"count": 46
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 11
+"count": 9
 },
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 65
+"count": 55
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 61
+"count": 65
 },
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 95
+"count": 94
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -328,280 +328,6 @@
 "id": "b81eefc72d"
 },
 {
-"title": "Concerto Corale",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/38139933-6641-477a-bb81-99587a521303/concerto-corale",
-"src": "Adorable Belluno",
-"time": "17:00",
-"venue": "Chiesa parrocchiale Sacro Cuore di Gesù",
-"town": "Lamon",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c33480c1-b526-4113-aa8b-00610343b056/54/Chiesa_Sacro_Cuore_di_Ges%c3%b9_Lamon.jpg",
-"id": "4c142a8242"
-},
-{
-"title": "Concerto di Santa Barbara",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0cedf3c4-a0e8-41f9-9e78-771474164358/concerto-di-santa-barbara",
-"src": "Adorable Belluno",
-"time": "17:30",
-"venue": "Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ef11e5cc-e7ed-47d1-b554-0b72adf18888/54/Crystal_Tears.jpg",
-"hl": true,
-"id": "7924a617e7"
-},
-{
-"title": "Danzando con il cuore",
-"cat": "concerti",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/b686eb8c-a3d3-4657-ad60-6bc18190a671/danzando-con-il-cuore",
-"src": "Adorable Belluno",
-"time": "18:00",
-"venue": "Teatro Comunale Dino Buzzati",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/becbbe40-63ef-4752-8750-76e6e7a3b388/54/Danzando_con_il_cuore.jpg",
-"id": "ef89d06e33"
-},
-{
-"title": "Hanky Panky",
-"cat": "concerti",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/25cc1467-6d8a-45ba-ba5f-f7d69dd4d0ab/hanky-panky",
-"src": "Adorable Belluno",
-"time": "18:00",
-"venue": "Piazza dei Martiri",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c87a2f56-9528-489c-9f58-0e8c5630dadd/54/Musica_dal_vivo.jpg",
-"id": "9502813dce"
-},
-{
-"title": "37^ Rassegna di Musica Sacra “Don Sergio Manfroi”",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.dolomitiprealpi.it/event/37-rassegna-di-musica-sacra-don-sergio-manfroi-3/",
-"src": "Dolomiti Prealpi",
-"town": "Belluno",
-"prov": "BL",
-"id": "c65ecd0d8e"
-},
-{
-"title": "Ca' Marcello: un tuffo nella storia, tra affreschi e giardini segreti in un'esperienza unica",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/ca-marcello-un-tuffo-nella-storia-tra-affreschi-e-giardini-segreti-in-un-esperienza-unica/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/3a0ee43eaca2ccdb1e40e13c80b13647.webp",
-"price": "16€",
-"id": "455c4d3259"
-},
-{
-"title": "Castelvecchio: alla scoperta del cuore medievale di Verona",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/castelvecchio-alla-scoperta-del-cuore-medievale-di-verona/",
-"src": "Veneto Segreto",
-"venue": "Castelli",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/2a1d656a6e13c84c8f18d97221d9f794.webp",
-"price": "15€",
-"id": "a14c3befd2"
-},
-{
-"title": "Equilibri & montagne",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "Palazzo delle Contesse",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
-"id": "b86cf51ddd"
-},
-{
-"title": "Il castello di Valbona in un'atmosfera medievale",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/il-castello-di-valbona-in-un-atmosfera-medievale/",
-"src": "Veneto Segreto",
-"venue": "Castelli",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/0f1eac7e81e80f69baf9a1f788b9bfcb.webp",
-"price": "16€",
-"more": 1,
-"id": "6c33871233"
-},
-{
-"title": "Luci di Natale a Limana",
-"cat": "concerti",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale-a-limana",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Location varie di Limana",
-"town": "Limana",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
-"id": "83e78ac24b"
-},
-{
-"title": "Mostra mercato invernale",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2026-12-19",
-"venue": "Scuola Paolo Mosca",
-"town": "Voltago Agordino",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
-"id": "9ec35da11b"
-},
-{
-"title": "Natale a Villa Ca’ Conti: visita guidata, spettacolo e mercatini di Natale (PD)",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/natale-a-villa-ca-conti-visita-guidata-spettacolo-e-mercatini-di-natale-pd/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/ea9ccb0c6c9edb56080e4ecea531c82a.webp",
-"price": "15€",
-"id": "561a1153f1"
-},
-{
-"title": "Natura e storia tra Piave e Montello (TV)",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/natura-e-storia-tra-piave-e-montello-tv/",
-"src": "Veneto Segreto",
-"venue": "Prodotti tipici",
-"prov": "TV",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/427612e2ae2f938e9f4b8751c9e2ea45.webp",
-"price": "15€",
-"id": "e358c821a0"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "c2650209dd"
-},
-{
-"title": "Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/scopriamo-un-antico-mestiere-alla-vetreria-tomanin-bottega-d-arte/",
-"src": "Veneto Segreto",
-"venue": "Prodotti tipici",
-"prov": "RO",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/0c9970c8601db87fb3006bec91fc0d8d.webp",
-"price": "18€",
-"id": "80da9ddc46"
-},
-{
-"title": "Segreti e storie dell'Armistizio: un viaggio nel cuore di Villa Giusti",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/segreti-e-storie-dell-armistizio-un-viaggio-nel-cuore-di-villa-giusti/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/5ec273cf6510e16592987971650935d7.webp",
-"price": "15€",
-"id": "4b3087ddbe"
-},
-{
-"title": "Un viaggio fotografico nelle Dolomiti",
-"cat": "mostre",
-"start": "2026-12-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
-"src": "Adorable Belluno",
-"end": "2026-12-20",
-"venue": "Fondaco delle Biade",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
-"id": "b236a9a076"
-},
-{
-"title": "Villa Giovanelli Colonna: architettura, storia e rinascita",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/villa-giovanelli-colonna-architettura-storia-e-rinascita/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/653f13b4884b9243995e7a4a7683288a.webp",
-"price": "18€",
-"id": "ad189dbc94"
-},
-{
-"title": "Villa Rezzonico: capolavoro del '700 nel cuore di Bassano del Grappa",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/villa-rezzonico-capolavoro-del-700-nel-cuore-di-bassano-del-grappa/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/dc1dbad2e07a8a748c86c8e814d39879.webp",
-"price": "16€",
-"id": "f33d523064"
-},
-{
-"title": "Visita guidata a Villa Priuli Crisanti",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/visita-guidata-a-villa-priuli-crisanti/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/fc0c6c1640f447fc0f1fa5465c87fae7.webp",
-"price": "15€",
-"id": "466ad95e07"
-},
-{
-"title": "Visita guidata alla scoperta della Venezia geologica (VE)",
-"cat": "visite",
-"start": "2026-12-06",
-"url": "https://venetosegreto.com/evento/visita-guidata-alla-scoperta-della-venezia-geologica-ve/",
-"src": "Veneto Segreto",
-"venue": "Città e borghi",
-"prov": "VE",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/76118772af6b7c23710def9afcc42b08.webp",
-"price": "17€",
-"id": "28e530e5c9"
-},
-{
-"title": "Concerto diretto da Alevtina Ioffe",
-"cat": "classica",
-"start": "2026-12-06",
-"url": "https://www.teatrolafenice.it/event/alevtinaiofferachmaninovtchaikovsky/",
-"src": "Teatro La Fenice",
-"time": "Orario: 17:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/05/Screenshot-2026-06-04-alle-11.46.59-scaled.png",
-"id": "1028cae13a"
-},
-{
 "title": "Coro Vocal Waves",
 "cat": "classica",
 "start": "2026-12-07",
@@ -613,6 +339,58 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/a549cce2-3b5a-418f-9e16-b9f5a75f6e4c/54/Coro.jpg",
 "id": "24b035e9d4"
+},
+{
+"title": "Luci di Natale a Limana",
+"cat": "concerti",
+"start": "2026-12-07",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale-a-limana",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "a1aa99a4e1"
+},
+{
+"title": "Mostra mercato invernale",
+"cat": "mostre",
+"start": "2026-12-07",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
+"src": "Visit Dolomiti Bellunesi",
+"end": "2026-12-19",
+"venue": "Scuola Paolo Mosca",
+"town": "Voltago Agordino",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
+"id": "00674e5540"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-07",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "0420938c19"
+},
+{
+"title": "Un viaggio fotografico nelle Dolomiti",
+"cat": "mostre",
+"start": "2026-12-07",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
+"src": "Adorable Belluno",
+"end": "2026-12-20",
+"venue": "Fondaco delle Biade",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
+"id": "bc4fc91c14"
 },
 {
 "title": "Vita de malga co le bestie",
@@ -702,6 +480,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
 "id": "b442deb007"
+},
+{
+"title": "Equilibri & montagne",
+"cat": "mostre",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "Palazzo delle Contesse",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
+"id": "249a0dd077"
 },
 {
 "title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
@@ -815,6 +606,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/6b308859-b4eb-42db-bb6f-71a2e5526c58/54/Colonne_sonore_dei_film.jpg",
 "id": "0d8b94ec5b"
+},
+{
+"title": "Custodi dell’Anima Russa Antiche icone in bronzo",
+"cat": "mostre",
+"start": "2026-12-11",
+"url": "https://iltaccodibacco.it/veneto/eventi/339723.html",
+"src": "il Tacco di Bacco",
+"end": "2027-01-31",
+"venue": "Artenetwork Orler",
+"town": "Marcon",
+"prov": "VE",
+"img": "https://iltaccodibacco.it/img_eventi/2026/12/339723_20261206_174037.jpg",
+"id": "e463e12158"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
@@ -943,6 +747,18 @@
 "id": "e87873c226"
 },
 {
+"title": "Il castello di Valbona in un'atmosfera medievale",
+"cat": "visite",
+"start": "2026-12-12",
+"url": "https://venetosegreto.com/evento/il-castello-di-valbona-in-un-atmosfera-medievale/",
+"src": "Veneto Segreto",
+"venue": "Castelli",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/3ad975ba9e492e939017320daf8d59ea.webp",
+"price": "16€",
+"id": "e231c82cc2"
+},
+{
 "title": "Musica con Mille6",
 "cat": "concerti",
 "start": "2026-12-12",
@@ -1064,6 +880,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/3f1d9b72-2578-4b82-928c-e50311f05983/54/gambe_di_Babbo_Natale_e__elfi.jpg",
 "id": "70da23c9ba"
+},
+{
+"title": "Concerto d'Avvento",
+"cat": "classica",
+"start": "2026-12-13",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9513d4a4-50aa-4a06-93be-9825137e5fbf/concerto-d-avvento",
+"src": "Adorable Belluno",
+"time": "16:00",
+"venue": "Chiesa di San Giovanni Bosco",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/9813487e-423c-464f-8838-95e47bfe0d44/54/Concerto_dAvvento.jpg",
+"id": "abb1492769"
 },
 {
 "title": "Concerto corale",

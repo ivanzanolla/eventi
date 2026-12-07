@@ -1,99 +1,11 @@
 [
  {
-  "title": "Natale a Feltre",
-  "date": "2026-12-06T00:00:00",
-  "town": "Feltre",
-  "place": "vie del centro",
-  "reason": "nessuna categoria",
-  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
- },
- {
-  "title": "Boschi a Natale in Valbelluna",
-  "date": "2026-12-06T00:00:00",
-  "town": "Limana",
-  "place": "Location varie",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 5 e domenica 6 dicembre torna Boschi a Natale, l’iniziativa promossa da UNPLI Veneto che invita a scoprire i paesaggi naturali della regione attraverso escursioni guidate tra boschi, sentieri e"
- },
- {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-06T00:00:00",
+  "date": "2026-12-07T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Natale nel Borgo",
-  "date": "2026-12-06T00:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Piazza Papa Luciani 3 - Mel",
-  "reason": "nessuna categoria",
-  "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
- },
- {
-  "title": "Il villaggio che accende il Natale",
-  "date": "2026-12-06T00:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "loc. Colderù",
-  "reason": "nessuna categoria",
-  "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
- },
- {
-  "title": "Boschi a Natale: Seren del Grappa",
-  "date": "2026-12-06T09:00:00",
-  "town": "Seren del Grappa",
-  "place": "Piazzale Chiesa",
-  "reason": "nessuna categoria",
-  "desc": "Attraversamento del Monte Cimetta tra curati castagneti e selvatici boschi di latifoglie con vista sulla vallata feltrina e sulle vette. Discesa verso “acqua della salute”, Val Carbonaia e rientro. Ri"
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2026-12-06T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Mercatino di Natale",
-  "date": "2026-12-06T09:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Oratorio Parrocchiale di Mel",
-  "reason": "nessuna categoria",
-  "desc": "Torna il Mercatino di Natale in favore della Parrocchia di Mel e della Missione salesiana San Carlos in Bolivia, aperto: domenica 6 dicembre dalle 9:30 alle 18:30 lunedì 7 dicembre dalle 9:30 alle 12:"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-06T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Mercatini di Natale a Pedavena",
-  "date": "2026-12-06T10:00:00",
-  "town": "Pedavena",
-  "place": "Birreria Pedavena",
-  "reason": "nessuna categoria",
-  "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-06T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Voilà Natale",
-  "date": "2026-12-06T15:00:00",
-  "town": "Feltre",
-  "place": "Casel di Villabruna",
-  "reason": "nessuna categoria",
-  "desc": "Le proposte animative per bambine e bambini promosse dall’Assessorato alla Cultura e alle Politiche giovanili per il periodo natalizio quest’anno si arricchiscono di una splendida novità: un evento es"
  },
  {
   "title": "Borghi in Val d'Ardo tra Gioz, Betis, Vial e il Pont de la Mortis",
@@ -102,6 +14,22 @@
   "place": "Parchepiazzale stazione",
   "reason": "nessuna categoria",
   "desc": "BORGHI IN VAL DELL’ARDO TRA GIOZ, BETIS, VIAL E IL PONT DE LA MORTIS – escursione al mattino Programma Al Parco Nazionale Dolomiti Bellunesi con mamma e papà 2026 Ai piedi della Schiara, una valle ric"
+ },
+ {
+  "title": "Mercatino di Natale",
+  "date": "2026-12-07T09:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Oratorio Parrocchiale di Mel",
+  "reason": "nessuna categoria",
+  "desc": "Torna il Mercatino di Natale in favore della Parrocchia di Mel e della Missione salesiana San Carlos in Bolivia, aperto: domenica 6 dicembre dalle 9:30 alle 18:30 lunedì 7 dicembre dalle 9:30 alle 12:"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-07T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
@@ -128,12 +56,28 @@
   "desc": "Presentazione del volume su Toni Piccolotto, il \"pittore della neve\" Interverranno Paola Brunello, curatrice dei testi e autrice della biografia di Toni Piccolotto, e Lucio Vigilio Piccolotto, figlio "
  },
  {
+  "title": "Natale a Feltre",
+  "date": "2026-12-08T00:00:00",
+  "town": "Feltre",
+  "place": "vie del centro",
+  "reason": "nessuna categoria",
+  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
+ },
+ {
   "title": "Eventi 2026 della Pro loco di Fonzaso",
   "date": "2026-12-08T00:00:00",
   "town": "Fonzaso",
   "place": "Centro di Fonzaso",
   "reason": "nessuna categoria",
   "desc": " Calendario ricchissimo con la Pro Loco Fonzaso APS"
+ },
+ {
+  "title": "Natale nel Borgo",
+  "date": "2026-12-08T00:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Piazza Papa Luciani 3 - Mel",
+  "reason": "nessuna categoria",
+  "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
  },
  {
   "title": "In cammino con Giò",
@@ -150,6 +94,14 @@
   "place": "Parcheggio Ristorante La Casera",
   "reason": "nessuna categoria",
   "desc": "LA PRIMA CIASPOLATA SI FA IN NEVEGAL! – ciaspolata al mattino La prima ciaspolata Mazarol della stagione nel balcone panoramico più bello del mondo: il Nevegal! Si salirà verso il punto panoramico con"
+ },
+ {
+  "title": "Mercatini di Natale a Pedavena",
+  "date": "2026-12-08T10:00:00",
+  "town": "Pedavena",
+  "place": "Birreria Pedavena",
+  "reason": "nessuna categoria",
+  "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
@@ -198,6 +150,14 @@
   "place": "Piazzale Nevegal",
   "reason": "nessuna categoria",
   "desc": "Martedì 8 dicembre alle ore 17:00 in Nevegal verrà accesa la panchina natalizia per dare il via al periodo festivo!Tutta la cittadinanza è invitata. Accensione della panchina"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-09T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
  },
  {
   "title": "Ritrovarsi con l'Auser",
@@ -280,6 +240,14 @@
   "desc": "L'OLT DE VAL D'ARC – escursione al mattino Escursione ad anello davvero speciale nelle Prealpi della Sinistra Piave Bellunese, con panorami aperti su Valbelluna e Dolomiti e l'immersione in boschi di "
  },
  {
+  "title": "Dalle viscere della Terra.",
+  "date": "2026-12-11T09:00:00",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
+  "reason": "nessuna categoria",
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
+ },
+ {
   "title": "Attenti al libro!",
   "date": "2026-12-11T17:00:00",
   "town": "Belluno",
@@ -334,6 +302,14 @@
   "place": "loc. Schievenin",
   "reason": "nessuna categoria",
   "desc": "Schievenin si illumina per le feste di Natale. Il 12 e il 13 dicembre mercatini di Natale con prodotti artigianali, idee regalo e delizie da gustare. Le bellissime decorazioni faranno da cornice all'e"
+ },
+ {
+  "title": "Ciaspe a Malga Garda",
+  "date": "2026-12-12T14:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Ristorante da Baiocco",
+  "reason": "nessuna categoria",
+  "desc": "CIASPE A MALGA GARDA – ciaspolata al pomeriggio Ciaspolata Mazarol tra le dolci colline imbiancate sopra Lentiai, dove a maggio fioriscono i bellissimi narcisi. Un pomeriggio emozionante prima col sol"
  },
  {
   "title": "Aspettando il Natale",
@@ -448,20 +424,20 @@
   "desc": "Compagnia Ditta Gioco Fiaba (Milano) uno spettacolo interattivo condotto da due attori spettacolo per bambini 3 - 10 anni con Emiliano Brioschi e Annalisa Esposito durata 50 minuti c.ca Impacchettare "
  },
  {
-  "title": "Il lupo e la capra in una notte di temporale",
-  "date": "2026-12-13T17:00:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
- },
- {
   "title": "Fradeo Sol, Comare Luna",
   "date": "2026-12-13T17:00:00",
   "town": "Alpago",
   "place": "Casa Della Gioventù",
   "reason": "nessuna categoria",
   "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
+ },
+ {
+  "title": "Il lupo e la capra in una notte di temporale",
+  "date": "2026-12-13T17:00:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
  },
  {
   "title": "Krampus",
@@ -480,14 +456,6 @@
   "desc": " Maschere, corna e catene... il fascino di un'antica tradizione alpina vi aspetta"
  },
  {
-  "title": "Mondovisioni. I documentari di Internazionale",
-  "date": "2026-12-17T18:30:00",
-  "town": "Fonzaso",
-  "place": "sala visioni dolomiti Hub",
-  "reason": "nessuna categoria",
-  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
- },
- {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
   "date": "2026-12-17T18:30:00",
   "town": "Borgo Valbelluna",
@@ -496,12 +464,28 @@
   "desc": " "
  },
  {
+  "title": "Mondovisioni. I documentari di Internazionale",
+  "date": "2026-12-17T18:30:00",
+  "town": "Fonzaso",
+  "place": "sala visioni dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
+ },
+ {
   "title": "Non è amore se ti fa stare male",
   "date": "2026-12-18T18:00:00",
   "town": "Fonzaso",
   "place": "Dolomiti Hub",
   "reason": "nessuna categoria",
   "desc": "Presentazione della guida alle relazioni sane della Fondazione Cecchettin con la Dott.ssaBenedetta Bonato.Un incontro dedicato alla prevenzione, alla consapevolezza e alla costruzione di rapportiaffet"
+ },
+ {
+  "title": "Il villaggio che accende il Natale",
+  "date": "2026-12-19T00:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "loc. Colderù",
+  "reason": "nessuna categoria",
+  "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
  },
  {
   "title": "Pasticci natalizi",
@@ -656,20 +640,20 @@
   "desc": "Giovedì 21 gennaio alle ore 21:00 si terrà lo spettacolo \"Lettere dall'Aldilà\", presso il Teatro Comunale Dino Buzzati. Quanto spazio occupa quello che non c’è più? Elio non sa piangere, non ci riesce"
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
- },
- {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
   "place": "Auditorium Canossiano",
   "reason": "nessuna categoria",
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
+ },
+ {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
  },
  {
   "title": "Luna e Zenzero",
