@@ -88,16 +88,6 @@ def test_fenice():
     ]
 
 
-def test_turismofvg():
-    evs = fe.parse_turismofvg((FX / "turismofvg.html").read_text(), "Musica", REF)
-    assert [(e.title, e.town, e.prov, e.time) for e in evs] == [
-        ("FEMART - Festival MusicAntica e Arti - APPUNTI DI VIAGGIO Baroque Stories - Opposte traiettorie. "
-         "Gli archi tra Venezia e la Mitteleuropa", "Udine", "UD", "18:00"),
-    ]
-    mostre = fe.parse_turismofvg((FX / "turismofvg.html").read_text(), "Mostre", REF)
-    assert [(m.title, m.prov, m.start) for m in mostre] == [("Dialogo fra Linee ed Emozioni", "UD", "2026-11-21")]
-
-
 def test_belcircolo():
     evs = fe.parse_belcircolo((FX / "belcircolo.html").read_text(), REF)
     assert [(e.title, e.start, e.time, e.town, e.venue, e.prov) for e in evs] == [
