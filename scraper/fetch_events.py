@@ -36,8 +36,7 @@ PAUSE = 0.8  # secondi tra richieste alla stessa fonte
 
 MESI = {m: i for i, m in enumerate(
     "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre".split(), 1)}
-MESI_ABBR = {"GEN": 1, "FEB": 2, "MAR": 3, "APR": 4, "MAG": 5, "GIU": 6,
-             "LUG": 7, "AGO": 8, "SET": 9, "OTT": 10, "NOV": 11, "DIC": 12}
+
 
 
 @dataclass
@@ -84,14 +83,6 @@ def parse_it_date(text: str) -> date | None:
     if not m or m.group(2) not in MESI:
         return None
     return date(int(m.group(3)), MESI[m.group(2)], int(m.group(1)))
-
-
-def infer_year(day: int, month: int, ref: date) -> date:
-    """Per le card con solo giorno/mese: anno corrente o prossimo."""
-    d = date(ref.year, month, day)
-    if d < ref - timedelta(days=60):
-        d = date(ref.year + 1, month, day)
-    return d
 
 
 RETRIES = 4
