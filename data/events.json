@@ -1,17 +1,17 @@
 {
-"generated": "2026-12-07T10:53+01:00",
+"generated": "2026-12-07T16:26+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 53
+"count": 59
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 46
+"count": 54
 },
 {
 "name": "Dolomiti Prealpi",
@@ -648,6 +648,32 @@
 "id": "496cfeb809"
 },
 {
+"title": "Music Area Academy",
+"cat": "concerti",
+"start": "2026-12-12",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/5dfeaa52-5090-4f12-925d-8a29da795fc5/music-area-academy",
+"src": "Adorable Belluno",
+"time": "16:00",
+"venue": "Piazza dei Martiri",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/7588c0fb-7c7b-4be7-b60c-55c663866547/54/Musica_dal_vivo.jpg",
+"id": "a4d2c1e7ed"
+},
+{
+"title": "Aspettando il Natale",
+"cat": "classica",
+"start": "2026-12-12",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/166fe51c-63e0-4683-8ea0-06105b915f8a/aspettando-il-natale",
+"src": "Adorable Belluno",
+"time": "18:00",
+"venue": "Chiesa di Visome",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/8eb838ef-0b99-4848-961f-7950de9c1479/54/Concerto.jpg",
+"id": "620c7dbfe9"
+},
+{
 "title": "Mely and the Moodies",
 "cat": "concerti",
 "start": "2026-12-12",
@@ -672,6 +698,18 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/43cf131e-c12b-4f4b-a2a5-7f7e31904860/54/Concerto.jpg",
 "id": "3757ccc08e"
+},
+{
+"title": "\"Gaudete\" Concerto di Natale",
+"cat": "concerti",
+"start": "2026-12-12",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/gaudete-concerto-di-natale?day=2026-12-12",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa Parrocchiale di Venas",
+"town": "Valle di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/-gaudete-concerto-di-natale-315053b2-23a8-450a-a839-b1b33025525b/124863/image-thumb__124863__thumb500/images-trn-1-2abf55b6-1aa1-48ff-8d84-449fa37ba717-99-image.jpg",
+"id": "fb9a84c16c"
 },
 {
 "title": "Caorle, borgo storico marinaro e gioiello del Veneto",
@@ -895,6 +933,19 @@
 "id": "abb1492769"
 },
 {
+"title": "Aspettando il Natale",
+"cat": "classica",
+"start": "2026-12-13",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/75e3db7a-cd16-4087-ba8f-e6235ec4799f/aspettando-il-natale",
+"src": "Adorable Belluno",
+"time": "17:00",
+"venue": "Chiesa di Piandelmonte",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/bfd385a2-dcca-4f29-95a5-995815be2513/54/Concerto.jpg",
+"id": "d387f45baf"
+},
+{
 "title": "Concerto corale",
 "cat": "classica",
 "start": "2026-12-13",
@@ -931,6 +982,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5e799f186541d5da7fa4badeeeb18835.webp",
 "price": "15€",
 "id": "a898b096b0"
+},
+{
+"title": "La Magia del Natale, in Concerto",
+"cat": "concerti",
+"start": "2026-12-13",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/la-magia-del-natale-in-concerto?day=2026-12-13",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa della Difesa",
+"town": "Cortina d'Ampezzo",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/la-magia-del-natale-in-concerto-7ddc775f-01dd-479c-b471-91b9d9ca5f7e/124790/image-thumb__124790__thumb500/images-trn-1-66c89fff-4457-486e-bdbd-ca7b28d8b702-99-image.jpg",
+"id": "319e0b2f6c"
 },
 {
 "title": "La Treviso del Trecento: Sulle tracce di Dante, Petrarca e Boccaccio",
@@ -1214,6 +1277,19 @@
 "id": "5a67f547ef"
 },
 {
+"title": "Chi ha rapito Babbo Natale?",
+"cat": "visite",
+"start": "2026-12-19",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/179d5c84-fbf5-48cf-a3f5-d46364edbb79/chi-ha-rapito-babbo-natale-",
+"src": "Adorable Belluno",
+"time": "10:00",
+"venue": "Piazza dei Martiri",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1e78332c-0f6f-4843-8650-093a5aecbd2a/54/Babbo_Natale.jpg",
+"id": "2bda7f093c"
+},
+{
 "title": "Cappelli, berretti, corone, veli e cappucci",
 "cat": "visite",
 "start": "2026-12-19",
@@ -1238,6 +1314,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/29c1caed-d46e-491f-97a1-0635d2f2918d/54/museo_civico_archeologico.jpg",
 "id": "94723751be"
+},
+{
+"title": "Wild Cats",
+"cat": "concerti",
+"start": "2026-12-19",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/30af74c9-4531-4d66-9453-2436d9f09a8a/wild-cats",
+"src": "Adorable Belluno",
+"time": "18:00",
+"venue": "Piazza dei Martiri",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/4b960592-4239-417e-a673-a29fd4dd463c/54/Musica_dal_vivo.jpg",
+"id": "e933ec9413"
 },
 {
 "title": "Concerto di Natale",
@@ -1461,6 +1550,32 @@
 "id": "722c414ded"
 },
 {
+"title": "Concerto di Natale",
+"cat": "classica",
+"start": "2026-12-20",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0fc2a71a-707d-46fa-9c20-25a7a3777ce9/concerto-di-natale",
+"src": "Adorable Belluno",
+"time": "17:30",
+"venue": "Auditorium Comunale",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/701fa2ca-c81e-40c4-99dd-409fe7a2c99d/54/Coro_Minimo_Bellunese.jpg",
+"id": "ede2fb1dd4"
+},
+{
+"title": "Trio Virginia Pasini",
+"cat": "classica",
+"start": "2026-12-20",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/fe5d30f0-7560-4d2c-ac56-1091ac217b3d/trio-virginia-pasini",
+"src": "Adorable Belluno",
+"time": "18:00",
+"venue": "Piazza dei Martiri",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/e234b6e4-06de-49bb-a596-5ec508852a51/54/Musica_dal_vivo.jpg",
+"id": "6a0f1366ff"
+},
+{
 "title": "La splendida Villa Ca' Erizzo Luca a Bassano del Grappa",
 "cat": "visite",
 "start": "2026-12-20",
@@ -1642,7 +1757,7 @@
 "venue": "Chiesa di Agordo",
 "town": "Agordo",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-coro-agordo-603f36cc-be3d-457d-aeee-749818957891/124560/image-thumb__124560__thumb500/images-trn-1-9bdcac0f-007d-44d4-9dab-f852106b728b-99-image.jpg",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-coro-agordo-603f36cc-be3d-457d-aeee-749818957891/124797/image-thumb__124797__thumb500/images-trn-1-9bdcac0f-007d-44d4-9dab-f852106b728b-99-image.png",
 "id": "24e7792da0"
 },
 {
@@ -1693,18 +1808,6 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerti-di-natale-coro-cadore-19696955-f6ad-44e6-b77e-e5631226a8eb/123952/image-thumb__123952__thumb500/images-trn-1-e3a54977-3cad-4767-addb-24171f31a3e4-99-image.jpg",
 "id": "21c6c8c39a"
-},
-{
-"title": "Concerto di Natale - Banda da Fodom",
-"cat": "concerti",
-"start": "2026-12-27",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-banda-da-fodom?day=2026-12-27",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Pieve di Livinallongo",
-"town": "Livinallongo del Col di Lana",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-banda-da-fodom-86ed6e80-9dad-4429-bcd4-dcdb57885293/124735/image-thumb__124735__thumb500/images-trn-1-ef389e1b-e8e6-41fa-8c17-676ebf8d0216-99-image.jpg",
-"id": "042d9bc7ab"
 },
 {
 "title": "Il sentiero dei presepi a Campodalbero tra i boschi di Crespadoro (VI)",
@@ -1797,12 +1900,12 @@
 "title": "Concerto di Natale",
 "cat": "concerti",
 "start": "2026-12-28",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-1?day=2026-12-28",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-natale-8?day=2026-12-28",
 "src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa parrocchiale",
+"venue": "Costalissoio",
 "town": "Santo Stefano di Cadore",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-2ad86a58-0582-42ed-a783-744baa0ae14b/123174/image-thumb__123174__thumb500/images-trn-1-cace818a-a04b-4c03-8e4e-763dabd2ba4f-99-image.jpg",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-natale-12335b0d-0b11-4c04-9e55-ff76f6a2c077/124776/image-thumb__124776__thumb500/images-trn-1-17a4b55a-5a3f-4b43-a1d6-388db3ee6a12-99-image.jpg",
 "id": "3e4719f0ea"
 },
 {
@@ -1880,6 +1983,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/29c1caed-d46e-491f-97a1-0635d2f2918d/54/museo_civico_archeologico.jpg",
 "id": "66d507bf2f"
+},
+{
+"title": "Concerto di Natale a Sargnano",
+"cat": "classica",
+"start": "2026-12-30",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/878286e5-794f-453a-ab4f-6f7574b405eb/concerto-di-natale-a-sargnano",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "Chiesa di Sargnano",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ca153893-ec09-4bdd-9a6a-97bfd7026d7d/54/Coro.jpg",
+"id": "ac3f23751a"
 },
 {
 "title": "Musica con Mely & the Moodies",

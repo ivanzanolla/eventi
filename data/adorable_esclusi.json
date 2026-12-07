@@ -272,12 +272,28 @@
   "desc": "Federico Soppelsa presenta \"Dalla via Claudia Augusta al futuro dell'Europa\". Duemila anni di strade, imperi e confini: come l'Europa ha cercato di restare libera e unita senza mai riuscirci veramente"
  },
  {
+  "title": "Pedali e altre storie",
+  "date": "2026-12-11T20:45:00",
+  "town": "Belluno",
+  "place": "Sala Bianchi",
+  "reason": "nessuna categoria",
+  "desc": "Ciclo di serate “Pedali e altre storie”, dedicato ai viaggi in bicicletta e al cicloturismo, organizzato dalla FIAB Belluno APS che si svolgeranno in Sala Bianchi alle ore 20:45. Venerdì 11 dicembre: "
+ },
+ {
   "title": "Attualità e priorità della Laudato Sì",
   "date": "2026-12-11T20:45:00",
   "town": "Pedavena",
   "place": "sala Guarnieri",
   "reason": "nessuna categoria",
   "desc": "Venerdì 11 dicembre 2026 ore 20,45 Centro culturale Silvio Guarnieri Pedavena – La cura della casa comune e le nuove sfide socio-ambientali. Intervengono Cesare Lasen, geobotanico, e Michele Cassol, d"
+ },
+ {
+  "title": "Puliamo il mondo",
+  "date": "2026-12-12T09:00:00",
+  "town": "Belluno",
+  "place": "Piazza Duomo",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 12 dicembre dalle 9 alle 12 torna l'iniziativa \"Puliamo il mondo\".Scegli il punto di ritrovo tra: Giardini di Piazza Santo Stefano, Area picnic Via Monte Grappa e Chiesa di San Nicolò di Borgo "
  },
  {
   "title": "Mercatino di Natale solidale",
@@ -376,6 +392,14 @@
   "desc": "Tra le molteplici rassegne che spaziano dai mercati delle pulci ai mercatini dell'antiquariato in Veneto, la Fiera dell’oggetto ritrovato che si svolge nel centro storico di Feltre la seconda domenica"
  },
  {
+  "title": "L'anello del Cimone",
+  "date": "2026-12-13T08:30:00",
+  "town": "Cesiomaggiore",
+  "place": "Bar Centrale",
+  "reason": "nessuna categoria",
+  "desc": "L'ANELLO DEL CIMONE– escursione giornaliera Per chi ha ancora voglia di camminare prima di calzare le ciaspe, andremo a conoscere le montagne di Cesiomaggiore, ricche di storia, tradizioni, ambienti e"
+ },
+ {
   "title": "Mercatini di Natale a Zorzoi",
   "date": "2026-12-13T09:00:00",
   "town": "Sovramonte",
@@ -390,6 +414,14 @@
   "place": "Centro culturale",
   "reason": "nessuna categoria",
   "desc": "Ebbene sì! La notizia che tanti aspettavano è finalmente arrivata: @3dmBRICKS torna con il SANTA GIUSTINA BRICKS EXPO 2026! Domenica 13.12.2026, Santa Giustina si trasformerà ancora una volta in un mo"
+ },
+ {
+  "title": "Escursione al mattino: Lago di Busche, la Piave e Cesana",
+  "date": "2026-12-13T09:00:00",
+  "town": "Cesiomaggiore",
+  "place": "Bar Bianco Lattebusche",
+  "reason": "nessuna categoria",
+  "desc": "– EVENTO organizzato da SEZIONE LIPU DI BELLUNO con le Guide Mazarol Il lago di Busche è una delle zone di svernamento di vari uccelli che dal nord Europa passano la fredda stagione nel Bellunese e su"
  },
  {
   "title": "Vivaio Letterario - Buone parole. Quelle libere e senza paura",
@@ -408,6 +440,14 @@
   "desc": "Per chi ama la pratica sportiva anche con le temperture invernali, Belluno propone la Winter Run dei Babbi Natale domenica 13 dicembre! Lungo un percorso di 3 o 9 chilometri, a snodarsi per le vie del"
  },
  {
+  "title": "White Christmas",
+  "date": "2026-12-13T10:00:00",
+  "town": "Belluno",
+  "place": "Piscina comunale di Belluno",
+  "reason": "nessuna categoria",
+  "desc": "Domenica 13 dicembre si terrà \"White Christmas\", la quarta manifestazione interregionale di nuoto artistico \"Obbligatori a Modo mio\", presso la Piscina di Belluno.Le gare avranno inizio alle ore 10.00"
+ },
+ {
   "title": "Mani in pasta... d'arte",
   "date": "2026-12-13T15:30:00",
   "town": "Feltre",
@@ -424,20 +464,20 @@
   "desc": "Compagnia Ditta Gioco Fiaba (Milano) uno spettacolo interattivo condotto da due attori spettacolo per bambini 3 - 10 anni con Emiliano Brioschi e Annalisa Esposito durata 50 minuti c.ca Impacchettare "
  },
  {
-  "title": "Fradeo Sol, Comare Luna",
-  "date": "2026-12-13T17:00:00",
-  "town": "Alpago",
-  "place": "Casa Della Gioventù",
-  "reason": "nessuna categoria",
-  "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
- },
- {
   "title": "Il lupo e la capra in una notte di temporale",
   "date": "2026-12-13T17:00:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
+ },
+ {
+  "title": "Fradeo Sol, Comare Luna",
+  "date": "2026-12-13T17:00:00",
+  "town": "Alpago",
+  "place": "Casa Della Gioventù",
+  "reason": "nessuna categoria",
+  "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
  },
  {
   "title": "Krampus",
@@ -456,6 +496,14 @@
   "desc": " Maschere, corna e catene... il fascino di un'antica tradizione alpina vi aspetta"
  },
  {
+  "title": "Mondovisioni. I documentari di Internazionale",
+  "date": "2026-12-17T18:30:00",
+  "town": "Fonzaso",
+  "place": "sala visioni dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
+ },
+ {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
   "date": "2026-12-17T18:30:00",
   "town": "Borgo Valbelluna",
@@ -464,12 +512,12 @@
   "desc": " "
  },
  {
-  "title": "Mondovisioni. I documentari di Internazionale",
-  "date": "2026-12-17T18:30:00",
-  "town": "Fonzaso",
-  "place": "sala visioni dolomiti Hub",
+  "title": "Alba al Pafagai",
+  "date": "2026-12-18T05:15:00",
+  "town": "Feltre",
+  "place": "Piazza Lamen",
   "reason": "nessuna categoria",
-  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
+  "desc": "ALBA AL PAFAGAI – escursione all’alba Escursione molto emozionante ad ammirare l’alba sul monte Pafagai! Panoramica camminata alle propaggini meridionali delle Vette Feltrine, nel Parco Nazionale Dolo"
  },
  {
   "title": "Non è amore se ti fa stare male",
@@ -488,12 +536,28 @@
   "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
  },
  {
+  "title": "Natale Solidale",
+  "date": "2026-12-19T09:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Il \"Natale solidale\" è l'appuntamento tradizionale del periodo che precede il Natale, per il sostegno e la promozione delle associazioni che operano sul territorio nell'ambito del volontariato e della"
+ },
+ {
   "title": "Pasticci natalizi",
   "date": "2026-12-19T09:30:00",
   "town": "Seren del Grappa",
   "place": "Casel di Seren",
   "reason": "nessuna categoria",
   "desc": "Giornata dedicata alla cucina e alle tradizioni natalizie! Insieme a Enrico, chef di LupoLuf, i bambini si divertiranno a preparare e decorare dolci di Natale, imparando nuove ricette e confezionando "
+ },
+ {
+  "title": "Dimostrazione di hockey su ghiaccio",
+  "date": "2026-12-19T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 19 dicembre alle ore 10, in Piazza dei Martiri, appuntamento alla pista di pattinaggio per una dimostrazione di hockey su ghiaccio.Tutti i bambini che sanno pattinare possono provare l’hockey s"
  },
  {
   "title": "Ho conosciuto Kurt Cobain",
@@ -520,6 +584,22 @@
   "desc": "Riconoscimento a livello provinciale che gli Alpini feltrini vogliono assegnare a singole persone, associazioni, istituzioni ed enti per azioni altamente meritorie Gli auguri di Natale con il gruppo S"
  },
  {
+  "title": "Ai piedi di Col Galina",
+  "date": "2026-12-20T09:00:00",
+  "town": "Limana",
+  "place": "Piazza a Caprile",
+  "reason": "nessuna categoria",
+  "desc": "AI PIEDI DEL COL GALINA – ciaspolata giornaliera Una bella ciaspolata tra boschi fatati dove la fauna, anche se inverno, è in piena attività. Un contesto geologico di unico fascino, tra storie di vulc"
+ },
+ {
+  "title": "Il Tempo del Silenzio sulle rive del lago di Cavazzo (UD)",
+  "date": "2026-12-20T09:50:00",
+  "town": "Limana",
+  "place": "Pizzeria alla Darsena di Alesso (UD)",
+  "reason": "nessuna categoria",
+  "desc": "IL TEMPO DEL SILENZIO: FOREST BATHING AL LAGO DI CAVAZZO – escursione al mattino Un'esperienza speciale di Forest Bathing sulle rive del Lago di Cavazzo, il più esteso lago naturale del Friuli Venezia"
+ },
+ {
   "title": "Natale a Celarda",
   "date": "2026-12-20T14:30:00",
   "town": "Feltre",
@@ -534,6 +614,14 @@
   "place": "Sala degli Affreschi",
   "reason": "nessuna categoria",
   "desc": "“Il canto di Natale” è uno spettacolo della Compagnia Carro Navalis. Tratto dal libro di Dickens e grazie al linguaggio che riprende la tradizione (anche veneta), grazie ai numerosi oggetti scenici e "
+ },
+ {
+  "title": "Giocoleria LED",
+  "date": "2026-12-20T17:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Domenica 20 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio "
  },
  {
   "title": "(S)parliamo di psicologia",
@@ -560,12 +648,20 @@
   "desc": "Mercoledì 23 dicembre dalle 17:00 alle 22:00 si terrà \"Connecting Beings\" presso il Museo d'Arte Contemporanea Burel. Nodi. Solidarietà e relazioni, coinvolgimenti. Intercambiabilità e interdipendenza"
  },
  {
-  "title": "Arriva Babbo Natale!",
+  "title": "Arriva Babbo Natale in Nevegal",
   "date": "2026-12-24T14:00:00",
   "town": "Belluno",
   "place": "Ristoro Campo Scuola",
   "reason": "nessuna categoria",
   "desc": "Giovedì 24 dicembre alle 14:00 arriva al Ristoro Campo Scuola del Nevegal...Babbo Natale! Babbo Natale scenderà con gli sci la Pista Campo Scuola e si fermerà al Ristoro per portarei doni ai bimbi. Un"
+ },
+ {
+  "title": "Arriva Babbo Natale",
+  "date": "2026-12-24T17:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Giovedì 24 dicembre alle ore 17, in Piazza dei Martiri, arriva lui, Babbo Natale! Babbo Natale farà il suo ingresso al Villaggio di Natale, pronto ad accogliere grandi e piccini con un sorriso, tanta "
  },
  {
   "title": "Voilà Natale",
@@ -582,6 +678,14 @@
   "place": "Centro storico",
   "reason": "nessuna categoria",
   "desc": "Un viaggio tra storia, tradizioni e antiche credenze legate al Natale. Durante il percorso, incontreremo un curioso contadino, alle prese con i bizzarri avvenimenti delle dodici notti magiche, dal 24 "
+ },
+ {
+  "title": "Grande festa di Capodanno",
+  "date": "2026-12-31T21:00:00",
+  "town": "Belluno",
+  "place": "Ristoro Campo Scuola Nevegal",
+  "reason": "nessuna categoria",
+  "desc": "Anche quest’anno… il Capodanno è al Ristoro Campo Scuola Nevegal! La serata, in programma dalle 21.00 alle 5.00, proporrà DJ set, musica, food no-stop per iniziare il nuovo anno con la giusta energia."
  },
  {
   "title": "Stagione teatrale 2026/27 - Sala Teatro Rasai",
@@ -640,20 +744,20 @@
   "desc": "Giovedì 21 gennaio alle ore 21:00 si terrà lo spettacolo \"Lettere dall'Aldilà\", presso il Teatro Comunale Dino Buzzati. Quanto spazio occupa quello che non c’è più? Elio non sa piangere, non ci riesce"
  },
  {
-  "title": "Tinnifoli ottobre 2026-febbraio 2027",
-  "date": "2027-01-23T20:45:00",
-  "town": "Feltre",
-  "place": "Auditorium Canossiano",
-  "reason": "nessuna categoria",
-  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
- },
- {
   "title": "Tape - La registrazione",
   "date": "2027-01-23T20:45:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
+  "title": "Tinnifoli ottobre 2026-febbraio 2027",
+  "date": "2027-01-23T20:45:00",
+  "town": "Feltre",
+  "place": "Auditorium Canossiano",
+  "reason": "nessuna categoria",
+  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
   "title": "Luna e Zenzero",
