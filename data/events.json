@@ -1,23 +1,23 @@
 {
-"generated": "2026-12-07T16:26+01:00",
+"generated": "2026-12-08T16:33+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 59
+"count": 58
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 54
+"count": 53
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 9
+"count": 8
 },
 {
 "name": "Veneto Segreto",
@@ -34,8 +34,10 @@
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
-"ok": true,
-"count": 94
+"ok": false,
+"count": 0,
+"error": "HTTPError: 502 Server Error: Bad Gateway for url: https://www.teatrolafenice.it/calendario/",
+"stale": 89
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -328,84 +330,6 @@
 "id": "b81eefc72d"
 },
 {
-"title": "Coro Vocal Waves",
-"cat": "classica",
-"start": "2026-12-07",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a3c7df34-3fd6-41cc-9951-71eaa5065651/coro-vocal-waves",
-"src": "Adorable Belluno",
-"time": "18:00",
-"venue": "Piazza dei Martiri",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/a549cce2-3b5a-418f-9e16-b9f5a75f6e4c/54/Coro.jpg",
-"id": "24b035e9d4"
-},
-{
-"title": "Luci di Natale a Limana",
-"cat": "concerti",
-"start": "2026-12-07",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale-a-limana",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Location varie di Limana",
-"town": "Limana",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
-"id": "a1aa99a4e1"
-},
-{
-"title": "Mostra mercato invernale",
-"cat": "mostre",
-"start": "2026-12-07",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2026-12-19",
-"venue": "Scuola Paolo Mosca",
-"town": "Voltago Agordino",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
-"id": "00674e5540"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-07",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "0420938c19"
-},
-{
-"title": "Un viaggio fotografico nelle Dolomiti",
-"cat": "mostre",
-"start": "2026-12-07",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
-"src": "Adorable Belluno",
-"end": "2026-12-20",
-"venue": "Fondaco delle Biade",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
-"id": "bc4fc91c14"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-07",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "45ed411421"
-},
-{
 "title": "Accensione dell'albero a Fonzaso",
 "cat": "concerti",
 "start": "2026-12-08",
@@ -508,6 +432,32 @@
 "id": "6e2c124a11"
 },
 {
+"title": "Luci di Natale a Limana",
+"cat": "concerti",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale-a-limana",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "fae823b68d"
+},
+{
+"title": "Mostra mercato invernale",
+"cat": "mostre",
+"start": "2026-12-08",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
+"src": "Visit Dolomiti Bellunesi",
+"end": "2026-12-19",
+"venue": "Scuola Paolo Mosca",
+"town": "Voltago Agordino",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-mercato-invernale-ec63db7d-80d2-42c4-8376-709c2a05a9fb/124754/image-thumb__124754__thumb500/images-trn-1-cff074f7-551c-41a2-8d70-3acf0fe8f1b2-99-image.jpg",
+"id": "d219cca30e"
+},
+{
 "title": "Natale nella valigia",
 "cat": "classica",
 "start": "2026-12-08",
@@ -519,6 +469,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
 "id": "ba55f19700"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "fba61b7a42"
 },
 {
 "title": "SECRET TOUR: VILLA TIEPOLO PASSI",
@@ -546,6 +509,19 @@
 "id": "2f096758d6"
 },
 {
+"title": "Un viaggio fotografico nelle Dolomiti",
+"cat": "mostre",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/295a9574-6eff-44f8-ab30-48ba03c90a9f/un-viaggio-fotografico-nelle-dolomiti",
+"src": "Adorable Belluno",
+"end": "2026-12-20",
+"venue": "Fondaco delle Biade",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
+"id": "5876fe7d2a"
+},
+{
 "title": "Villa Venier Contarini sulla Riviera del Brenta (VE)",
 "cat": "visite",
 "start": "2026-12-08",
@@ -556,6 +532,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/63f0c65d2ecd5339766350f944581477.webp",
 "price": "16€",
 "id": "24af48544a"
+},
+{
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-08",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "0cbc32ec4a"
 },
 {
 "title": "Concerto di Natale",
@@ -1648,19 +1637,6 @@
 "id": "95ffd25fbf"
 },
 {
-"title": "Visita al Castello di Andraz - Nicola Cusano",
-"cat": "visite",
-"start": "2026-12-20",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/visita-al-castello-di-andraz-nicola-cusano",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2027-01-10",
-"venue": "Castello di Andraz",
-"town": "Livinallongo del Col di Lana",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visita-al-castello-di-andraz-nicola-cusano-5740ac67-2116-4959-b4b3-15a854542ab7/124528/image-thumb__124528__thumb500/images-trn-1-613eda7e-e187-462c-8d5f-123cc73e64b5-99-image.jpg",
-"id": "26aaaad765"
-},
-{
 "title": "Tomorrow’s Jazz Night",
 "cat": "concerti",
 "start": "2026-12-20",
@@ -1909,6 +1885,18 @@
 "id": "3e4719f0ea"
 },
 {
+"title": "Musiche Natalizie 3A Edizione",
+"cat": "concerti",
+"start": "2026-12-28",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/musiche-natalizie-3a-edizione?day=2026-12-28",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Venas di Cadore",
+"town": "Valle di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musiche-natalizie-3a-edizione-9671fb88-5249-45ca-af22-9c6faf052fb9/124980/image-thumb__124980__thumb500/images-trn-1-7b75ef18-d4eb-418d-afe4-2e97dc0a7f5a-99-image.jpg",
+"id": "c4bbce7483"
+},
+{
 "title": "Raíces al viento",
 "cat": "concerti",
 "start": "2026-12-29",
@@ -2028,7 +2016,7 @@
 "start": "2026-12-31",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-canto-te-deum-fine-anno?day=2026-12-31",
 "src": "Visit Dolomiti Bellunesi",
-"venue": "Pieve di Livinallongo",
+"venue": "Arabba",
 "town": "Livinallongo del Col di Lana",
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-canto-te-deum-fine-anno-fc64c433-c2fe-45ca-aa53-8cbe635daeff/124542/image-thumb__124542__thumb500/images-trn-1-a4661793-2221-4047-9251-aae58171b368-99-image.png",

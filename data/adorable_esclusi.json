@@ -1,61 +1,5 @@
 [
  {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-07T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
-  "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Borghi in Val d'Ardo tra Gioz, Betis, Vial e il Pont de la Mortis",
-  "date": "2026-12-07T09:00:00",
-  "town": "Belluno",
-  "place": "Parchepiazzale stazione",
-  "reason": "nessuna categoria",
-  "desc": "BORGHI IN VAL DELL’ARDO TRA GIOZ, BETIS, VIAL E IL PONT DE LA MORTIS – escursione al mattino Programma Al Parco Nazionale Dolomiti Bellunesi con mamma e papà 2026 Ai piedi della Schiara, una valle ric"
- },
- {
-  "title": "Mercatino di Natale",
-  "date": "2026-12-07T09:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Oratorio Parrocchiale di Mel",
-  "reason": "nessuna categoria",
-  "desc": "Torna il Mercatino di Natale in favore della Parrocchia di Mel e della Missione salesiana San Carlos in Bolivia, aperto: domenica 6 dicembre dalle 9:30 alle 18:30 lunedì 7 dicembre dalle 9:30 alle 12:"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-07T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-07T15:00:00",
-  "town": "Belluno",
-  "place": "Urban Hub",
-  "reason": "nessuna categoria",
-  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Cena Potteriana",
-  "date": "2026-12-07T20:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Castello di Zumelle",
-  "reason": "nessuna categoria",
-  "desc": "Torna la cena-spettacolo più magica dell’anno.Le luci si spengono.Le candele si accendono e iniziano a fluttuare.Per una sola sera, la Sala Grande del Castello di Zumelle si trasformerà in un’autentic"
- },
- {
-  "title": "L'uomo che dipingeva la neve",
-  "date": "2026-12-07T20:30:00",
-  "town": "Pedavena",
-  "place": "Sala Guarnieri",
-  "reason": "nessuna categoria",
-  "desc": "Presentazione del volume su Toni Piccolotto, il \"pittore della neve\" Interverranno Paola Brunello, curatrice dei testi e autrice della biografia di Toni Piccolotto, e Lucio Vigilio Piccolotto, figlio "
- },
- {
   "title": "Natale a Feltre",
   "date": "2026-12-08T00:00:00",
   "town": "Feltre",
@@ -80,6 +24,14 @@
   "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
  },
  {
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-08T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
+  "reason": "nessuna categoria",
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
+ },
+ {
   "title": "In cammino con Giò",
   "date": "2026-12-08T08:00:00",
   "town": "Feltre",
@@ -96,12 +48,28 @@
   "desc": "LA PRIMA CIASPOLATA SI FA IN NEVEGAL! – ciaspolata al mattino La prima ciaspolata Mazarol della stagione nel balcone panoramico più bello del mondo: il Nevegal! Si salirà verso il punto panoramico con"
  },
  {
+  "title": "Mercatino di Natale",
+  "date": "2026-12-08T09:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Oratorio Parrocchiale di Mel",
+  "reason": "nessuna categoria",
+  "desc": "Torna il Mercatino di Natale in favore della Parrocchia di Mel e della Missione salesiana San Carlos in Bolivia, aperto: domenica 6 dicembre dalle 9:30 alle 18:30 lunedì 7 dicembre dalle 9:30 alle 12:"
+ },
+ {
   "title": "Mercatini di Natale a Pedavena",
   "date": "2026-12-08T10:00:00",
   "town": "Pedavena",
   "place": "Birreria Pedavena",
   "reason": "nessuna categoria",
   "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-08T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
@@ -118,14 +86,6 @@
   "place": "Piazza F.Lorenzi, Limana",
   "reason": "nessuna categoria",
   "desc": "Martedì 8 dicembre 2026, dalle 14.00, in piazza Florido Lorenzi a Limana (BL), i bambini dai 4 ai 10 anni potranno decorare il proprio bignè di Natale e personalizzarlo con un po’ di fantasia. Il labo"
- },
- {
-  "title": "Il Grinch ruba il Wi-Fi",
-  "date": "2026-12-08T15:30:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "Il Grinch è stufo del Natale digitale e ha deciso di rubare il Wi-Fi!Stanco di notifiche e schermi sempre accesi, ha escogitato un piano infallibile per mettere fine al Natale digitale e coinvolgerà b"
  },
  {
   "title": "Accensione dell'albero di Natale",
@@ -248,6 +208,14 @@
   "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
  },
  {
+  "title": "Casartigiani Belluno Dolomiti",
+  "date": "2026-12-11T10:00:00",
+  "town": "Belluno",
+  "place": "Urban Hub",
+  "reason": "nessuna categoria",
+  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
   "title": "Attenti al libro!",
   "date": "2026-12-11T17:00:00",
   "town": "Belluno",
@@ -272,20 +240,20 @@
   "desc": "Federico Soppelsa presenta \"Dalla via Claudia Augusta al futuro dell'Europa\". Duemila anni di strade, imperi e confini: come l'Europa ha cercato di restare libera e unita senza mai riuscirci veramente"
  },
  {
-  "title": "Pedali e altre storie",
-  "date": "2026-12-11T20:45:00",
-  "town": "Belluno",
-  "place": "Sala Bianchi",
-  "reason": "nessuna categoria",
-  "desc": "Ciclo di serate “Pedali e altre storie”, dedicato ai viaggi in bicicletta e al cicloturismo, organizzato dalla FIAB Belluno APS che si svolgeranno in Sala Bianchi alle ore 20:45. Venerdì 11 dicembre: "
- },
- {
   "title": "Attualità e priorità della Laudato Sì",
   "date": "2026-12-11T20:45:00",
   "town": "Pedavena",
   "place": "sala Guarnieri",
   "reason": "nessuna categoria",
   "desc": "Venerdì 11 dicembre 2026 ore 20,45 Centro culturale Silvio Guarnieri Pedavena – La cura della casa comune e le nuove sfide socio-ambientali. Intervengono Cesare Lasen, geobotanico, e Michele Cassol, d"
+ },
+ {
+  "title": "Pedali e altre storie",
+  "date": "2026-12-11T20:45:00",
+  "town": "Belluno",
+  "place": "Sala Bianchi",
+  "reason": "nessuna categoria",
+  "desc": "Ciclo di serate “Pedali e altre storie”, dedicato ai viaggi in bicicletta e al cicloturismo, organizzato dalla FIAB Belluno APS che si svolgeranno in Sala Bianchi alle ore 20:45. Venerdì 11 dicembre: "
  },
  {
   "title": "Puliamo il mondo",
@@ -464,20 +432,20 @@
   "desc": "Compagnia Ditta Gioco Fiaba (Milano) uno spettacolo interattivo condotto da due attori spettacolo per bambini 3 - 10 anni con Emiliano Brioschi e Annalisa Esposito durata 50 minuti c.ca Impacchettare "
  },
  {
-  "title": "Il lupo e la capra in una notte di temporale",
-  "date": "2026-12-13T17:00:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
- },
- {
   "title": "Fradeo Sol, Comare Luna",
   "date": "2026-12-13T17:00:00",
   "town": "Alpago",
   "place": "Casa Della Gioventù",
   "reason": "nessuna categoria",
   "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
+ },
+ {
+  "title": "Il lupo e la capra in una notte di temporale",
+  "date": "2026-12-13T17:00:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
  },
  {
   "title": "Krampus",
@@ -491,17 +459,9 @@
   "title": "Sfilata dei Krampus",
   "date": "2026-12-13T18:00:00",
   "town": "Santa Giustina",
-  "place": "Piazza Maggiore",
+  "place": "Via Cal de Formiga",
   "reason": "nessuna categoria",
   "desc": " Maschere, corna e catene... il fascino di un'antica tradizione alpina vi aspetta"
- },
- {
-  "title": "Mondovisioni. I documentari di Internazionale",
-  "date": "2026-12-17T18:30:00",
-  "town": "Fonzaso",
-  "place": "sala visioni dolomiti Hub",
-  "reason": "nessuna categoria",
-  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
  },
  {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
@@ -510,6 +470,14 @@
   "place": "Biblioteca Trichiana",
   "reason": "nessuna categoria",
   "desc": " "
+ },
+ {
+  "title": "Mondovisioni. I documentari di Internazionale",
+  "date": "2026-12-17T18:30:00",
+  "town": "Fonzaso",
+  "place": "sala visioni dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
  },
  {
   "title": "Alba al Pafagai",
@@ -696,6 +664,14 @@
   "desc": "Ricco programma di appuntamenti previsti per la stagione teatrale 2026/2027 di Rasai. Si inizia con la rassegna Domenica a teatro!: per tutte le domeniche del mese di novembre, quattro serate con ingr"
  },
  {
+  "title": "Cena Potteriana",
+  "date": "2027-01-05T20:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Castello di Zumelle",
+  "reason": "nessuna categoria",
+  "desc": "Torna la cena-spettacolo più magica dell’anno.Le luci si spengono.Le candele si accendono e iniziano a fluttuare.Per una sola sera, la Sala Grande del Castello di Zumelle si trasformerà in un’autentic"
+ },
+ {
   "title": "Madre per sempre",
   "date": "2027-01-13T20:45:00",
   "town": "Belluno",
@@ -744,20 +720,20 @@
   "desc": "Giovedì 21 gennaio alle ore 21:00 si terrà lo spettacolo \"Lettere dall'Aldilà\", presso il Teatro Comunale Dino Buzzati. Quanto spazio occupa quello che non c’è più? Elio non sa piangere, non ci riesce"
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
- },
- {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
   "place": "Auditorium Canossiano",
   "reason": "nessuna categoria",
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
+ },
+ {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
  },
  {
   "title": "Luna e Zenzero",
