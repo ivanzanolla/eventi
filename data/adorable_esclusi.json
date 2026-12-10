@@ -1,7 +1,7 @@
 [
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-09T00:00:00",
+  "date": "2026-12-10T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
@@ -9,7 +9,7 @@
  },
  {
   "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-09T10:00:00",
+  "date": "2026-12-10T10:00:00",
   "town": "Feltre",
   "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
@@ -17,7 +17,7 @@
  },
  {
   "title": "Natale a Belluno",
-  "date": "2026-12-09T10:00:00",
+  "date": "2026-12-10T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
@@ -25,43 +25,11 @@
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-09T10:00:00",
+  "date": "2026-12-10T10:00:00",
   "town": "Borgo Valbelluna",
   "place": "Col e Pagogna",
   "reason": "nessuna categoria",
   "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Ritrovarsi con l'Auser",
-  "date": "2026-12-09T14:00:00",
-  "town": "Pedavena",
-  "place": "Sede Auser",
-  "reason": "nessuna categoria",
-  "desc": "Da dicembre 2026 a marzo 2027 l’amministrazione comunale in collaborazione con l'Auser propone a Pedavena \"Ritrovarsi con l'Auser\", un ciclo di quattro incontri per pensare, condividere e crescere ins"
- },
- {
-  "title": "English & Culture",
-  "date": "2026-12-09T17:00:00",
-  "town": "Fonzaso",
-  "place": "sede Dolomiti Hub Fonzaso",
-  "reason": "nessuna categoria",
-  "desc": "Corso per ragazze e ragazzi delle scuole medie con l’obiettivo di sviluppare la conoscenza della lingua inglese in modo divertente e coinvolgente consolidando le competenze scolastiche. Un’ottima oppo"
- },
- {
-  "title": "Le dame gentili del Castrum. Il gentil sesso nei secoli",
-  "date": "2026-12-09T18:00:00",
-  "town": "Belluno",
-  "place": "Sala Zanardelli della Prefettura",
-  "reason": "nessuna categoria",
-  "desc": "Nuovo ciclo di incontri presso la Sala Zanardelli della Prefettura dal titolo \"Le dame gentili del Castrum. Il gentil sesso nei secoli tra arte cortese, castelli e potere\" con protagonista la donna co"
- },
- {
-  "title": "Luca Bizzarri in “Non hanno un ̶a̶m̶i̶c̶o̶ dubbio”",
-  "date": "2026-12-09T21:00:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Mercoledì 9 dicembre alle ore 21:00 si terrà lo spettacolo \"Luca Bizzarri in “Non hanno un ̶a̶m̶i̶c̶o̶ dubbio\", presso il Teatro Comunale Dino Buzzati.Un nuovo spettacolo ispirato al podcast “Non Hann"
  },
  {
   "title": "Lecturas y charlas",
@@ -392,6 +360,22 @@
   "desc": " Maschere, corna e catene... il fascino di un'antica tradizione alpina vi aspetta"
  },
  {
+  "title": "English & Culture",
+  "date": "2026-12-16T17:00:00",
+  "town": "Fonzaso",
+  "place": "sede Dolomiti Hub Fonzaso",
+  "reason": "nessuna categoria",
+  "desc": "Corso per ragazze e ragazzi delle scuole medie con l’obiettivo di sviluppare la conoscenza della lingua inglese in modo divertente e coinvolgente consolidando le competenze scolastiche. Un’ottima oppo"
+ },
+ {
+  "title": "Le dame gentili del Castrum. Il gentil sesso nei secoli",
+  "date": "2026-12-16T18:30:00",
+  "town": "Belluno",
+  "place": "Sala Zanardelli della Prefettura",
+  "reason": "nessuna categoria",
+  "desc": "Nuovo ciclo di incontri presso la Sala Zanardelli della Prefettura dal titolo \"Le dame gentili del Castrum. Il gentil sesso nei secoli tra arte cortese, castelli e potere\" con protagonista la donna co"
+ },
+ {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
   "date": "2026-12-17T18:30:00",
   "town": "Borgo Valbelluna",
@@ -614,6 +598,14 @@
   "place": "Sala Teatro Rasai",
   "reason": "nessuna categoria",
   "desc": "Ricco programma di appuntamenti previsti per la stagione teatrale 2026/2027 di Rasai. Si inizia con la rassegna Domenica a teatro!: per tutte le domeniche del mese di novembre, quattro serate con ingr"
+ },
+ {
+  "title": "Ritrovarsi con l'Auser",
+  "date": "2027-01-03T14:00:00",
+  "town": "Pedavena",
+  "place": "Sede Auser",
+  "reason": "nessuna categoria",
+  "desc": "Da dicembre 2026 a marzo 2027 l’amministrazione comunale in collaborazione con l'Auser propone a Pedavena \"Ritrovarsi con l'Auser\", un ciclo di quattro incontri per pensare, condividere e crescere ins"
  },
  {
   "title": "Cena Potteriana",

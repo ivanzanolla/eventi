@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-09T18:58+01:00",
+"generated": "2026-12-10T20:45+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -11,7 +11,7 @@
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 51
+"count": 53
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 55
+"count": 60
 },
 {
 "name": "il Tacco di Bacco",
@@ -35,7 +35,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 94
+"count": 119
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -157,19 +157,6 @@
 "prov": "VI",
 "img": "https://iltaccodibacco.it/img_eventi/2026/10/332002_20260930_215831.jpg",
 "id": "1556b813cf"
-},
-{
-"title": "Ugo di noi",
-"cat": "mostre",
-"start": "2026-10-24",
-"url": "https://iltaccodibacco.it/friuliveneziagiulia/eventi/334584.html",
-"src": "il Tacco di Bacco",
-"end": "2026-12-09",
-"venue": "Villa Cattaneo Pordenone",
-"town": "Pordenone",
-"prov": "PN",
-"img": "https://iltaccodibacco.it/img_eventi/2026/10/334584_20261023_180256.jpg",
-"id": "68bf1e4a4c"
 },
 {
 "title": "Oltre i ricettari. Dietetica, ittiologia, botanica e farmacopea tra XV e XVII secolo",
@@ -328,45 +315,6 @@
 "id": "b81eefc72d"
 },
 {
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-09",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "0fd039cc36"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-09",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "45f774cb34"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-09",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "a31285ab9a"
-},
-{
 "title": "Concerto di Natale",
 "cat": "classica",
 "start": "2026-12-10",
@@ -379,6 +327,19 @@
 "id": "6c313a6775"
 },
 {
+"title": "Crea il tuo Albero di Natale 2026",
+"cat": "mostre",
+"start": "2026-12-10",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Palazzo Bembo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
+"id": "887cc7f464"
+},
+{
 "title": "Musica d'autunno – concerto degli studenti e dei docenti",
 "cat": "classica",
 "start": "2026-12-10",
@@ -389,6 +350,45 @@
 "prov": "VR",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
 "id": "235987ea2f"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-10",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "753dfee707"
+},
+{
+"title": "Placebo – Maurizio Molin",
+"cat": "mostre",
+"start": "2026-12-10",
+"url": "https://iltaccodibacco.it/veneto/eventi/340207.html",
+"src": "il Tacco di Bacco",
+"end": "2026-12-17",
+"venue": "M9 - Museo del ’900 Venezia",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://iltaccodibacco.it/img_eventi/2026/12/340207_20261209_201250.jpg",
+"id": "ddd686d423"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-10",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "2a4683dc39"
 },
 {
 "title": "Vita de malga co le bestie",
@@ -621,24 +621,12 @@
 "id": "e87873c226"
 },
 {
-"title": "Il castello di Valbona in un'atmosfera medievale",
-"cat": "visite",
-"start": "2026-12-12",
-"url": "https://venetosegreto.com/evento/il-castello-di-valbona-in-un-atmosfera-medievale/",
-"src": "Veneto Segreto",
-"venue": "Castelli",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/3ad975ba9e492e939017320daf8d59ea.webp",
-"price": "16€",
-"id": "e231c82cc2"
-},
-{
 "title": "Mostra mercato invernale",
 "cat": "mostre",
 "start": "2026-12-12",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-mercato-invernale",
 "src": "Visit Dolomiti Bellunesi",
-"end": "2026-12-19",
+"end": "2026-12-20",
 "venue": "Scuola Paolo Mosca",
 "town": "Voltago Agordino",
 "prov": "BL",
@@ -680,6 +668,7 @@
 "prov": "VI",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/fc6287135f92506781bf5d2fc59ddc46.webp",
 "price": "20€",
+"more": 1,
 "id": "f6ab61a5e5"
 },
 {
@@ -728,6 +717,7 @@
 "prov": "VE",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/40ab2bdd0728dbcf13d196c7a5894be9.webp",
 "price": "22€",
+"more": 1,
 "id": "b69d01535a"
 },
 {
@@ -830,6 +820,7 @@
 "prov": "VR",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/5e799f186541d5da7fa4badeeeb18835.webp",
 "price": "15€",
+"more": 1,
 "id": "a898b096b0"
 },
 {
@@ -854,6 +845,7 @@
 "prov": "TV",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/66484673205c698033eb44ad36e9577d.webp",
 "price": "15€",
+"more": 1,
 "id": "a92ed30c0d"
 },
 {
@@ -963,6 +955,7 @@
 "prov": "RO",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/42453bae7f66c2224026b81dfcf7e509.webp",
 "price": "14€",
+"more": 1,
 "id": "d53e1864ab"
 },
 {
@@ -1301,6 +1294,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/a137d4643b4e496f1405722ea83e9796.webp",
 "price": "18€",
 "id": "f0a9a54a77"
+},
+{
+"title": "Il pittore e la città. Sebastiano Ricci a Belluno",
+"cat": "mostre",
+"start": "2026-12-19",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/635b36ab-2c03-4b8b-ba49-d41162a56459/il-pittore-e-la-citta--sebastiano-ricci-a-belluno",
+"src": "Adorable Belluno",
+"end": "2027-02-28",
+"venue": "Museo Civico di Palazzo Fulcis",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
+"id": "1b4bd95b7e"
 },
 {
 "title": "L'arte della stampa: visita guidata alla Tipoteca di Cornuda",
@@ -1684,6 +1690,19 @@
 "id": "21c6c8c39a"
 },
 {
+"title": "Il castello di Valbona in un'atmosfera medievale",
+"cat": "visite",
+"start": "2026-12-27",
+"url": "https://venetosegreto.com/evento/il-castello-di-valbona-in-un-atmosfera-medievale/",
+"src": "Veneto Segreto",
+"venue": "Castelli",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c450d09360d48bea0b9542e7d9956bf6.webp",
+"price": "16€",
+"more": 1,
+"id": "c516935cdd"
+},
+{
 "title": "Il sentiero dei presepi a Campodalbero tra i boschi di Crespadoro (VI)",
 "cat": "visite",
 "start": "2026-12-27",
@@ -1765,7 +1784,7 @@
 "src": "Veneto Segreto",
 "venue": "Castelli",
 "prov": "TV",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/009efe1e9f5aaadb8d07992977bf32da.webp",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/44ce1584d48c89082369aa975248b7e4.webp",
 "price": "16€",
 "id": "eba638d4e2"
 },
@@ -1919,6 +1938,19 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2021/01/1.jpg",
 "id": "0984449464"
+},
+{
+"title": "Capodanno 2027 Belluno",
+"cat": "concerti",
+"start": "2026-12-31",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1f94fe7d-4ef6-4394-9c88-8f77f416fad6/capodanno-2027-belluno",
+"src": "Adorable Belluno",
+"time": "22:00",
+"venue": "Piazza Duomo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/cfa58a0e-5772-4d06-a4dc-8cb636a9164a/54/Capodanno_2027.jpg",
+"id": "f6dcc20413"
 },
 {
 "title": "Messa Solenne Canto Te Deum - Fine Anno",
@@ -2147,6 +2179,18 @@
 "id": "dddb491b9c"
 },
 {
+"title": "La Padova ebraica e la sua Sinagoga",
+"cat": "visite",
+"start": "2027-01-10",
+"url": "https://venetosegreto.com/evento/la-padova-ebraica-e-la-sua-sinagoga/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/64819a07dfebc84f5ba20b6219c56969.webp",
+"price": "16€",
+"id": "c8f3bd06c2"
+},
+{
 "title": "Concerto del Coro diretto da Elena Pierini",
 "cat": "classica",
 "start": "2027-01-10",
@@ -2172,6 +2216,42 @@
 "img": "https://belcircolo.org/wp-content/uploads/2026/11/il-duo-violino-pianoforte-domenico-nordio-e-roberto-plano-al-teatro-alighieri--600x394.jpg",
 "price": "Interi € 20; Soci € 15; Studenti € 5.",
 "id": "7f3e2fd50c"
+},
+{
+"title": "Villa Corà Grassi e lo showroom della pietra a Nanto (VI)",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/villa-cor-grassi-e-lo-showroom-della-pietra-a-nanto-vi/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/f8f8c8d4712d8649fa3b7f32fb81cecd.webp",
+"price": "15€",
+"id": "aba0223b0b"
+},
+{
+"title": "Ca' Marcello: un tuffo nella storia, tra affreschi e giardini segreti in un'esperienza unica",
+"cat": "visite",
+"start": "2027-01-17",
+"url": "https://venetosegreto.com/evento/ca-marcello-un-tuffo-nella-storia-tra-affreschi-e-giardini-segreti-in-un-esperienza-unica/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/6804d4ce6d185bb0f50b77e186ed682c.webp",
+"price": "16€",
+"id": "1349cfbc2d"
+},
+{
+"title": "Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
+"cat": "visite",
+"start": "2027-01-17",
+"url": "https://venetosegreto.com/evento/scopriamo-un-antico-mestiere-alla-vetreria-tomanin-bottega-d-arte/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "RO",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/681c4489322bd20f7fe4f11c593baf26.webp",
+"price": "18€",
+"id": "a6cd6f4d2a"
 },
 {
 "title": "Piccolo Orso e la Montagna di ghiaccio",
@@ -2200,6 +2280,18 @@
 "id": "3ab7b473fc"
 },
 {
+"title": "Quartetto di Cremona",
+"cat": "classica",
+"start": "2027-01-21",
+"url": "https://www.teatrolafenice.it/event/quartetto-di-cremona/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "44969349b2"
+},
+{
 "title": "Joan Miró: la poesia degli oggetti e della materia",
 "cat": "mostre",
 "start": "2027-01-22",
@@ -2224,6 +2316,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2025/06/AZu7sJxc8dAugpnmz4ERpQ-AZu7sJxcKZkbU_FjIJz1VA.jpg",
 "id": "a866d673c3"
+},
+{
+"title": "Quartetto di Cremona",
+"cat": "classica",
+"start": "2027-01-22",
+"url": "https://www.teatrolafenice.it/event/quartetto-di-cremona/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "08ea851ffe"
 },
 {
 "title": "EVENTO SOCI: Alla Scoperta del DAR - Dainese Archivio",
@@ -2469,6 +2573,18 @@
 "id": "f50e2f2ea4"
 },
 {
+"title": "Giorgio Fava, Francesca Vikram Sedona, Walter Vestidello e Gianpietro Rosato",
+"cat": "classica",
+"start": "2027-02-10",
+"url": "https://www.teatrolafenice.it/event/giorgio-fava-francesca-vikram-sedona-walter-vestidello-e-gianpietro-rosato/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "561821c09b"
+},
+{
 "title": "Vespri in Cattedrale – Incontro musicale",
 "cat": "classica",
 "start": "2027-02-13",
@@ -2520,6 +2636,18 @@
 "id": "7e7c660f8a"
 },
 {
+"title": "Dan Laurin e Anna Paradiso",
+"cat": "classica",
+"start": "2027-02-18",
+"url": "https://www.teatrolafenice.it/event/dan-laurin-e-anna-paradiso/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "191b6f9ed0"
+},
+{
 "title": "Hänsel und Gretel",
 "cat": "classica",
 "start": "2027-02-19",
@@ -2533,6 +2661,18 @@
 "id": "a6258d36ca"
 },
 {
+"title": "Dan Laurin e Anna Paradiso",
+"cat": "classica",
+"start": "2027-02-19",
+"url": "https://www.teatrolafenice.it/event/dan-laurin-e-anna-paradiso/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "cf7e1344fc"
+},
+{
 "title": "Vespri in Cattedrale – Incontro musicale",
 "cat": "classica",
 "start": "2027-02-20",
@@ -2543,6 +2683,18 @@
 "prov": "VR",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/337337_20261120_164858.jpg",
 "id": "ac66df56e7"
+},
+{
+"title": "EVENTO SOCI: Visita a S.Giorgio in Valpolicella (VR) e alla sua antichissima Pieve",
+"cat": "visite",
+"start": "2027-02-21",
+"url": "https://venetosegreto.com/evento/evento-soci-visita-a-s-giorgio-in-valpolicella-vr-e-alla-sua-antichissima-pieve/",
+"src": "Veneto Segreto",
+"venue": "Chiese ed abbazie",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/219611d653a07992bc97e6873c5fb4a3.webp",
+"price": "gratis",
+"id": "ddc23d524e"
 },
 {
 "title": "Hänsel und Gretel",
@@ -2571,6 +2723,18 @@
 "id": "00199c5183"
 },
 {
+"title": "Paolo Bonomini e Gabriele Carcano",
+"cat": "classica",
+"start": "2027-02-24",
+"url": "https://www.teatrolafenice.it/event/paolo-bonomini-e-gabriele-carcano/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "7c5607aa68"
+},
+{
 "title": "Suona Buena Vista Social Club",
 "cat": "concerti",
 "start": "2027-02-25",
@@ -2595,6 +2759,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/humperdink.jpg",
 "id": "7392b62a33"
+},
+{
+"title": "Paolo Bonomini e Gabriele Carcano",
+"cat": "classica",
+"start": "2027-02-25",
+"url": "https://www.teatrolafenice.it/event/paolo-bonomini-e-gabriele-carcano/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "ca0cabeb55"
 },
 {
 "title": "C'è chi dice no - Rock Star Vasco Tribute Band",
@@ -2633,6 +2809,31 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/humperdink.jpg",
 "id": "eaf16ac82e"
+},
+{
+"title": "Frank Peter Zimmermann e Dmytro Choni",
+"cat": "classica",
+"start": "2027-03-01",
+"url": "https://www.teatrolafenice.it/event/frank-peter-zimmermann-e-dmytro-choni/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Teatro La Fenice",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/Gemini_Generated_Image_v6p6rev6p6rev6p6-e1796894557573.jpeg",
+"id": "41f42ea8c0"
+},
+{
+"title": "Anna e Lorenzo Ghielmi",
+"cat": "classica",
+"start": "2027-03-05",
+"url": "https://www.teatrolafenice.it/event/anna-e-lorenzo-ghielmi/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "f2babcc9e9"
 },
 {
 "title": "EVENTO SOCI: VISITA AL GRANDIOSO PALAZZO GUALDO, NEL CUORE DI VICENZA",
@@ -2801,18 +3002,6 @@
 "id": "e3d6c25370"
 },
 {
-"title": "EVENTO SOCI: Visita a S.Giorgio in Valpolicella (VR) e alla sua antichissima Pieve",
-"cat": "visite",
-"start": "2027-03-21",
-"url": "https://venetosegreto.com/evento/evento-soci-visita-a-s-giorgio-in-valpolicella-vr-e-alla-sua-antichissima-pieve/",
-"src": "Veneto Segreto",
-"venue": "Chiese ed abbazie",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/0c2ad3b127a8ae55401687f9c654c676.webp",
-"price": "gratis",
-"id": "77cb973d6b"
-},
-{
 "title": "Concerto diretto da Andriy Yurkevych",
 "cat": "classica",
 "start": "2027-03-21",
@@ -2824,6 +3013,42 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/MARTIN_GARCIA-036-scaled-e1780570548881.jpg",
 "id": "8cc4984ee2"
+},
+{
+"title": "Orchestra da camera Canova",
+"cat": "classica",
+"start": "2027-03-22",
+"url": "https://www.teatrolafenice.it/event/orchestra-da-camera-canova/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "5210ce7d81"
+},
+{
+"title": "Quartetto Werther",
+"cat": "classica",
+"start": "2027-03-24",
+"url": "https://www.teatrolafenice.it/event/quartetto-werther/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "77c22cc896"
+},
+{
+"title": "Quartetto Werther",
+"cat": "classica",
+"start": "2027-03-25",
+"url": "https://www.teatrolafenice.it/event/quartetto-werther/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "4e05a58bf4"
 },
 {
 "title": "Concerto diretto da Dennis Russell Davies",
@@ -2916,6 +3141,43 @@
 "id": "2728c94cab"
 },
 {
+"title": "Piotr Anderszewski",
+"cat": "classica",
+"start": "2027-04-05",
+"url": "https://www.teatrolafenice.it/event/piotr-anderszewski/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Teatro La Fenice",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/ANDERSZEWSKI_001@Simon-Fowler_Warner-scaled-e1796897914880.jpg",
+"id": "899bd64be4"
+},
+{
+"title": "Sào Soulez Lariviére e Julia Hamos",
+"cat": "classica",
+"start": "2027-04-07",
+"url": "https://www.teatrolafenice.it/event/sao-soulez-lariviere-e-julia-hamos/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "7beda0fe86"
+},
+{
+"title": "Sào Soulez Lariviére e Julia Hamos",
+"cat": "classica",
+"start": "2027-04-08",
+"url": "https://www.teatrolafenice.it/event/sao-soulez-lariviere-e-julia-hamos/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "a5105ad654"
+},
+{
 "title": "Concerto diretto da Robert Trevino",
 "cat": "classica",
 "start": "2027-04-09",
@@ -2967,6 +3229,18 @@
 "id": "4d7e249103"
 },
 {
+"title": "Karalis Antiqua Ensemble",
+"cat": "classica",
+"start": "2027-04-11",
+"url": "https://www.teatrolafenice.it/event/karalis-antiqua-ensemble/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "c3bee35499"
+},
+{
 "title": "i VOŁOSI",
 "cat": "classica",
 "start": "2027-04-16",
@@ -2977,6 +3251,18 @@
 "town": "Venezia",
 "prov": "VE",
 "id": "908b24c0b0"
+},
+{
+"title": "EVENTO SOCI: ALLA SCOPERTA DI SERICA 1870, un'ECCELLENZA VENETA della SETA",
+"cat": "visite",
+"start": "2027-04-17",
+"url": "https://venetosegreto.com/evento/evento-soci-alla-scoperta-di-serica-1870-un-eccellenza-veneta-della-seta/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/ffef55b8f5bcd6f4f80523d97e518284.webp",
+"price": "gratis",
+"id": "dc4e57f9b5"
 },
 {
 "title": "Pink Floyd History in \"Animal Farm\"",
@@ -3002,6 +3288,30 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-musica-lirica-c26da757-f29a-4f2c-9d56-66912b74b3b7/122730/image-thumb__122730__thumb500/images-trn-1-9ac65986-a855-46b8-b772-417e98db28cd-99-image.jpg",
 "id": "820aa5c31e"
+},
+{
+"title": "Arielle Beck",
+"cat": "classica",
+"start": "2027-04-18",
+"url": "https://www.teatrolafenice.it/event/arielle-beck/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "69c8e52580"
+},
+{
+"title": "Arielle Beck",
+"cat": "classica",
+"start": "2027-04-19",
+"url": "https://www.teatrolafenice.it/event/arielle-beck/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "8db119c9de"
 },
 {
 "title": "Carmen",
@@ -3134,6 +3444,19 @@
 "id": "f2b83d6c20"
 },
 {
+"title": "Yulianna Avdeeva",
+"cat": "classica",
+"start": "2027-05-11",
+"url": "https://www.teatrolafenice.it/event/yulianna-avdeeva/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Teatro Malibran",
+"town": "Venezia",
+"prov": "VE",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/Screenshot-2026-12-10-alle-12.19.45.png",
+"id": "8d6bf9812f"
+},
+{
 "title": "EVENTO SOCI: Visita guidata alla Grapperia Nardini con assaggio speciale di gelato",
 "cat": "visite",
 "start": "2027-05-15",
@@ -3144,6 +3467,30 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/ecf2494f49ad6daf25ba361ad3680d9c.webp",
 "price": "gratis",
 "id": "ad7cdd421e"
+},
+{
+"title": "Trio Wanderer",
+"cat": "classica",
+"start": "2027-05-18",
+"url": "https://www.teatrolafenice.it/event/trio-wanderer/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "cd964ea7f1"
+},
+{
+"title": "Trio Wanderer",
+"cat": "classica",
+"start": "2027-05-19",
+"url": "https://www.teatrolafenice.it/event/trio-wanderer/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "eaf9bc17d2"
 },
 {
 "title": "Concerto diretto da Finnegan Downie Dear",
@@ -3262,6 +3609,18 @@
 "id": "648deace58"
 },
 {
+"title": "Francesco Dillon - Emanuele Torquati",
+"cat": "classica",
+"start": "2027-05-31",
+"url": "https://www.teatrolafenice.it/event/francesco-dillon-emanuele-torquati/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "8b114b168d"
+},
+{
 "title": "Il Barbiere di Siviglia",
 "cat": "classica",
 "start": "2027-06-01",
@@ -3285,6 +3644,42 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/c64923a922315db2a3e8b58632df8ad9.webp",
 "price": "gratis",
 "id": "0ed6214be4"
+},
+{
+"title": "Odhecaton - Paolo Da Col",
+"cat": "classica",
+"start": "2027-06-08",
+"url": "https://www.teatrolafenice.it/event/odhecaton-paolo-da-col/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "a527ba4ec1"
+},
+{
+"title": "Odhecaton - Paolo Da Col",
+"cat": "classica",
+"start": "2027-06-09",
+"url": "https://www.teatrolafenice.it/event/odhecaton-paolo-da-col/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "81d4ccb86c"
+},
+{
+"title": "Beatrice & Eleonora Dallagnese",
+"cat": "classica",
+"start": "2027-06-13",
+"url": "https://www.teatrolafenice.it/event/beatrice-eleonora-dallagnese/",
+"src": "Teatro La Fenice",
+"time": "Orario: 20:00",
+"venue": "Sale Apollinee",
+"town": "Venezia",
+"prov": "VE",
+"id": "f36f0f27ba"
 },
 {
 "title": "Nozze Istriane",
