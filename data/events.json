@@ -1,17 +1,17 @@
 {
-"generated": "2026-12-10T20:45+01:00",
+"generated": "2026-12-11T21:57+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 55
+"count": 57
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 53
+"count": 52
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,13 +23,13 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 60
+"count": 63
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 65
+"count": 62
 },
 {
 "name": "Teatro La Fenice",
@@ -315,108 +315,6 @@
 "id": "b81eefc72d"
 },
 {
-"title": "Concerto di Natale",
-"cat": "classica",
-"start": "2026-12-10",
-"url": "https://iltaccodibacco.it/veneto/eventi/325217.html",
-"src": "il Tacco di Bacco",
-"venue": "Palazzetto Bru Zane",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://iltaccodibacco.it/img_eventi/2026/10/325215_20260720_123530.jpg",
-"id": "6c313a6775"
-},
-{
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-10",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "887cc7f464"
-},
-{
-"title": "Musica d'autunno – concerto degli studenti e dei docenti",
-"cat": "classica",
-"start": "2026-12-10",
-"url": "https://iltaccodibacco.it/veneto/eventi/336561.html",
-"src": "il Tacco di Bacco",
-"venue": "Auditorium Nuovo Montemezzi",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
-"id": "235987ea2f"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-10",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "753dfee707"
-},
-{
-"title": "Placebo – Maurizio Molin",
-"cat": "mostre",
-"start": "2026-12-10",
-"url": "https://iltaccodibacco.it/veneto/eventi/340207.html",
-"src": "il Tacco di Bacco",
-"end": "2026-12-17",
-"venue": "M9 - Museo del ’900 Venezia",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://iltaccodibacco.it/img_eventi/2026/12/340207_20261209_201250.jpg",
-"id": "ddd686d423"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-10",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "2a4683dc39"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-10",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "56beebe1cb"
-},
-{
-"title": "Innuendo Experience - The Ultimate Queen Celebration",
-"cat": "concerti",
-"start": "2026-12-11",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b7f71ca-789f-4f80-a242-ae55bd78c2b6/innuendo-experience---the-ultimate-queen-celebration",
-"src": "Adorable Belluno",
-"time": "17:00",
-"venue": "Teatro Comunale Dino Buzzati",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/d26cd332-b681-4712-a42e-547546f87e48/54/Innuendo_Experience.jpg",
-"id": "74948bdaa1"
-},
-{
 "title": "Le colonne sonore dei film",
 "cat": "concerti",
 "start": "2026-12-11",
@@ -428,6 +326,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/6b308859-b4eb-42db-bb6f-71a2e5526c58/54/Colonne_sonore_dei_film.jpg",
 "id": "0d8b94ec5b"
+},
+{
+"title": "Crea il tuo Albero di Natale 2026",
+"cat": "mostre",
+"start": "2026-12-11",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Palazzo Bembo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
+"id": "4097ba5bbd"
 },
 {
 "title": "Custodi dell’Anima Russa Antiche icone in bronzo",
@@ -456,6 +367,32 @@
 "id": "7d5ef35d03"
 },
 {
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-11",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "e1b6ac40f4"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-11",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "21186661e1"
+},
+{
 "title": "Un viaggio fotografico nelle Dolomiti",
 "cat": "mostre",
 "start": "2026-12-11",
@@ -467,6 +404,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
 "id": "41cdaf3f44"
+},
+{
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-11",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "b778bd52ed"
 },
 {
 "title": "Dicembre al museo",
@@ -617,7 +567,7 @@
 "venue": "Museo Civico di Bassano del Grappa",
 "town": "Bassano del Grappa",
 "prov": "VI",
-"img": "https://www.museibassano.it/pixportfolio/1791874058_1496acdd40a276dd_cover.jpg",
+"img": "https://www.museibassano.it/pixportfolio/1796976753_1496b1bb0716976c_cover.jpg",
 "id": "e87873c226"
 },
 {
@@ -670,18 +620,6 @@
 "price": "20€",
 "more": 1,
 "id": "f6ab61a5e5"
-},
-{
-"title": "Segreti e Meraviglie dell’Orto Botanico di Padova",
-"cat": "visite",
-"start": "2026-12-12",
-"url": "https://venetosegreto.com/evento/segreti-e-meraviglie-dell-orto-botanico-di-padova/",
-"src": "Veneto Segreto",
-"venue": "Musei",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/fa8b4035b6ad6c2a03fef39408f4ae9e.webp",
-"price": "16€",
-"id": "3c69c4d248"
 },
 {
 "title": "Sulle tracce delle porte fatate di Verona",
@@ -811,19 +749,6 @@
 "id": "44dc13225f"
 },
 {
-"title": "Campo di Brenzone: tra antichi ruderi e panorami mozzafiato sul Lago di Garda",
-"cat": "visite",
-"start": "2026-12-13",
-"url": "https://venetosegreto.com/evento/campo-di-brenzone-tra-antichi-ruderi-e-panorami-mozzafiato-sul-lago-di-garda/",
-"src": "Veneto Segreto",
-"venue": "Natura e parchi",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/5e799f186541d5da7fa4badeeeb18835.webp",
-"price": "15€",
-"more": 1,
-"id": "a898b096b0"
-},
-{
 "title": "La Magia del Natale, in Concerto",
 "cat": "concerti",
 "start": "2026-12-13",
@@ -885,18 +810,6 @@
 "id": "9ff2b06a6a"
 },
 {
-"title": "San Zeno: la meraviglia romanica di Verona",
-"cat": "visite",
-"start": "2026-12-13",
-"url": "https://venetosegreto.com/evento/san-zeno-la-meraviglia-romanica-di-verona/",
-"src": "Veneto Segreto",
-"venue": "Chiese ed abbazie",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/771c75b7278a311bbd713397216ccbd1.webp",
-"price": "15€",
-"id": "c0a90f8d53"
-},
-{
 "title": "UN VIAGGIO NELLA PRIMA DISTILLERIA D'ITALIA",
 "cat": "visite",
 "start": "2026-12-13",
@@ -943,6 +856,7 @@
 "prov": "VR",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/f8f66ad797211c0fbf63842661b5b919.webp",
 "price": "16€",
+"more": 1,
 "id": "aeabad3c4c"
 },
 {
@@ -1263,9 +1177,9 @@
 "title": "Concerti di Natale Coro Cadore",
 "cat": "classica",
 "start": "2026-12-19",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerti-di-natale-coro-cadore-2?day=2026-12-19",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerti-di-natale-coro-cadore?day=2026-12-19",
 "src": "Visit Dolomiti Bellunesi",
-"venue": "Pozzale",
+"venue": "Chiesa di San Tommaso Pozzale",
 "town": "Pieve di Cadore",
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerti-di-natale-coro-cadore-b189175e-8000-426f-9aa0-8eb845c0af25/123954/image-thumb__123954__thumb500/images-trn-1-002ec6a3-64cc-4fca-aede-55fd5ac06116-99-image.jpg",
@@ -1703,6 +1617,18 @@
 "id": "c516935cdd"
 },
 {
+"title": "Il mondo antico di Parco Frassanelle",
+"cat": "visite",
+"start": "2026-12-27",
+"url": "https://venetosegreto.com/evento/il-mondo-antico-di-parco-frassanelle/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/911a6cc054aa08f6f91abfb75de8ce1f.webp",
+"price": "16€",
+"id": "68d7ef9dbd"
+},
+{
 "title": "Il sentiero dei presepi a Campodalbero tra i boschi di Crespadoro (VI)",
 "cat": "visite",
 "start": "2026-12-27",
@@ -2040,6 +1966,30 @@
 "id": "88e9f33889"
 },
 {
+"title": "Concerto dell'Epifania Coro Val Biois",
+"cat": "classica",
+"start": "2027-01-03",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-dell-epifania-coro-val-biois?day=2027-01-03",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa Parrocchiale di Falcade",
+"town": "Falcade",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-dell-epifania-coro-val-biois-93fcfd05-fee4-4123-ab53-d612f9cd89ff/125177/image-thumb__125177__thumb500/images-trn-1-5d7583c8-3b10-4249-af8f-7be93e037a21-99-image.jpg",
+"id": "a3ac04b6f8"
+},
+{
+"title": "LA RUPE DEL CASTELLO E IL SANTUARIO DI SANTA MARIA DI PANISACCO (VI)",
+"cat": "visite",
+"start": "2027-01-03",
+"url": "https://venetosegreto.com/evento/la-rupe-del-castello-e-il-santuario-di-santa-maria-di-panisacco-vi/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/232593b36f600a20e9408daf5f8cedf4.webp",
+"price": "15€",
+"id": "8dd3c18c51"
+},
+{
 "title": "Musica con Gnuco Alpen Sgnapa Band",
 "cat": "concerti",
 "start": "2027-01-03",
@@ -2177,6 +2127,18 @@
 "img": "https://belcircolo.org/wp-content/uploads/2026/11/MABILIA2-910x1024-1-600x400.jpg",
 "price": "Interi € 15; Soci € 10; Studenti € 5.",
 "id": "dddb491b9c"
+},
+{
+"title": "Campo di Brenzone: tra antichi ruderi e panorami mozzafiato sul Lago di Garda",
+"cat": "visite",
+"start": "2027-01-10",
+"url": "https://venetosegreto.com/evento/campo-di-brenzone-tra-antichi-ruderi-e-panorami-mozzafiato-sul-lago-di-garda/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/2da4e1824c4b1f969d62be4115be8252.webp",
+"price": "15€",
+"id": "8c4afebf85"
 },
 {
 "title": "La Padova ebraica e la sua Sinagoga",
@@ -2367,6 +2329,18 @@
 "id": "071eafc716"
 },
 {
+"title": "Villa Zileri, Tiepolo e la grotta delle conchiglie: visita serale a lume di candela",
+"cat": "visite",
+"start": "2027-01-24",
+"url": "https://venetosegreto.com/evento/villa-zileri-tiepolo-e-la-grotta-delle-conchiglie-visita-serale-a-lume-di-candela/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/7b6fd083d33658f3c8c972ef5b258af9.webp",
+"price": "16€",
+"id": "bfdf9cc184"
+},
+{
 "title": "Velvet Dress - U2 Tribute Band",
 "cat": "concerti",
 "start": "2027-01-27",
@@ -2428,6 +2402,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
 "id": "163b2ad637"
+},
+{
+"title": "LA PIEVE DI SAN MARTINO AI PIEDI DEL VULCANO (VI)",
+"cat": "visite",
+"start": "2027-01-31",
+"url": "https://venetosegreto.com/evento/la-pieve-di-san-martino-ai-piedi-del-vulcano-vi/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/52c0e10f929a9aa29c49ba2877a9873f.webp",
+"price": "15€",
+"id": "9633c59518"
 },
 {
 "title": "Madama Butterfly",
@@ -2811,6 +2797,18 @@
 "id": "eaf16ac82e"
 },
 {
+"title": "Viaggio alla scoperta dei cimiteri ebraici di Padova",
+"cat": "visite",
+"start": "2027-02-28",
+"url": "https://venetosegreto.com/evento/viaggio-alla-scoperta-dei-cimiteri-ebraici-di-padova/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c59f832b252679e9428afae648c2d75b.webp",
+"price": "15€",
+"id": "4c745040f2"
+},
+{
 "title": "Frank Peter Zimmermann e Dmytro Choni",
 "cat": "classica",
 "start": "2027-03-01",
@@ -2846,6 +2844,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/484cf903803b61c0a2961a505cf4766e.webp",
 "price": "gratis",
 "id": "4b10b615c1"
+},
+{
+"title": "Cena speciale per la Festa della Donna: arpa e rapa rossa al rifugio Averau",
+"cat": "classica",
+"start": "2027-03-08",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/cena-speciale-per-la-festa-della-donna-arpa-e-rapa-rossa-al-rifugio-averau?day=2027-03-08",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Rifugio Averau, Ski area 5 Torri",
+"town": "Cortina d'Ampezzo",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/cena-speciale-per-la-festa-della-donna-arpa-e-rapa-rossa-al-rifugio-averau-88a10e44-15bd-45cb-bb78-d1c06a519981/125268/image-thumb__125268__thumb500/images-trn-1-ba69174e-8c5d-4215-b321-24260bd91d16-99-image.jpg",
+"id": "74f2d0ba55"
 },
 {
 "title": "Giornata internazionale dei diritti delle donne",

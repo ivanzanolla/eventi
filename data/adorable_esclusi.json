@@ -1,67 +1,11 @@
 [
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-10T00:00:00",
+  "date": "2026-12-11T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-10T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-10T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-10T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Lecturas y charlas",
-  "date": "2026-12-10T16:30:00",
-  "town": "Belluno",
-  "place": "Biblioteca Civica di Palazzo Crepadona",
-  "reason": "nessuna categoria",
-  "desc": "Nuovo gruppo di lettura in lingua spagnola animato da Cecilia Perin, Giovedì 10 dicembre, ore 16.30 presso Palazzo Crepadona, Sala didattica 2° piano.Questo primo appuntamento sarà occasione per illus"
- },
- {
-  "title": "Coccole da leggere",
-  "date": "2026-12-10T16:45:00",
-  "town": "Borgo Valbelluna",
-  "place": "Biblioteche di Lentiai e Trichiana",
-  "reason": "nessuna categoria",
-  "desc": "Il comune di Borgo Valbelluna e le biblioteche organizzano \"Coccole da leggere\", delle letture per bambini da 0 a 3 anni e per i loro accompagnatori. Le letture sono a cura di Federica De Col. Presso "
- },
- {
-  "title": "La lingua degli dèi: il segreto dei geroglifici",
-  "date": "2026-12-10T20:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Museo Civico Archeologico",
-  "reason": "nessuna categoria",
-  "desc": "Dott. Pasquale Barile Presidente Ancient World Society e fondatore Historylab. Ingresso gratuito Ciclo di conferenze autunno 2026"
- },
- {
-  "title": "Flyover Country",
-  "date": "2026-12-10T21:00:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Giovedì 10 dicembre alle ore 21:00 si terrà lo spettacolo \"Flyover Country\", presso il Teatro Comunale Dino Buzzati. Flyover Country è un attraversamento teatrale degli Stati Uniti profondi e dei terr"
  },
  {
   "title": "L'Olt de Val D'Arc",
@@ -86,6 +30,38 @@
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-11T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-11T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-11T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-11T16:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Attenti al libro!",
@@ -374,6 +350,14 @@
   "place": "Sala Zanardelli della Prefettura",
   "reason": "nessuna categoria",
   "desc": "Nuovo ciclo di incontri presso la Sala Zanardelli della Prefettura dal titolo \"Le dame gentili del Castrum. Il gentil sesso nei secoli tra arte cortese, castelli e potere\" con protagonista la donna co"
+ },
+ {
+  "title": "Coccole da leggere",
+  "date": "2026-12-17T16:45:00",
+  "town": "Borgo Valbelluna",
+  "place": "Biblioteche di Lentiai e Trichiana",
+  "reason": "nessuna categoria",
+  "desc": "Il comune di Borgo Valbelluna e le biblioteche organizzano \"Coccole da leggere\", delle letture per bambini da 0 a 3 anni e per i loro accompagnatori. Le letture sono a cura di Federica De Col. Presso "
  },
  {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
