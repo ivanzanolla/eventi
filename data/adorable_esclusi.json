@@ -1,109 +1,5 @@
 [
  {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-11T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
-  "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "L'Olt de Val D'Arc",
-  "date": "2026-12-11T08:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Chiara Bistrò",
-  "reason": "nessuna categoria",
-  "desc": "L'OLT DE VAL D'ARC – escursione al mattino Escursione ad anello davvero speciale nelle Prealpi della Sinistra Piave Bellunese, con panorami aperti su Valbelluna e Dolomiti e l'immersione in boschi di "
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2026-12-11T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-11T10:00:00",
-  "town": "Belluno",
-  "place": "Urban Hub",
-  "reason": "nessuna categoria",
-  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-11T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-11T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-11T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Casa di Babbo Natale",
-  "date": "2026-12-11T16:00:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
- },
- {
-  "title": "Attenti al libro!",
-  "date": "2026-12-11T17:00:00",
-  "town": "Belluno",
-  "place": "Biblioteca Civica di Palazzo Crepadona",
-  "reason": "nessuna categoria",
-  "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
- },
- {
-  "title": "Appunti di vino",
-  "date": "2026-12-11T20:00:00",
-  "town": "Sovramonte",
-  "place": "Casel di Servo",
-  "reason": "nessuna categoria",
-  "desc": "Una nuova iniziativa organizzata dalla Pro Loco di Sovramonte con il sommelier Giuseppe Dalla Corte. Tre serate per conoscere ed approfondire il mondo del vino. Tre serate per conoscere il vino"
- },
- {
-  "title": "Europa: il sogno incompiuto",
-  "date": "2026-12-11T20:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Società Operaia - Lentiai",
-  "reason": "nessuna categoria",
-  "desc": "Federico Soppelsa presenta \"Dalla via Claudia Augusta al futuro dell'Europa\". Duemila anni di strade, imperi e confini: come l'Europa ha cercato di restare libera e unita senza mai riuscirci veramente"
- },
- {
-  "title": "Attualità e priorità della Laudato Sì",
-  "date": "2026-12-11T20:45:00",
-  "town": "Pedavena",
-  "place": "sala Guarnieri",
-  "reason": "nessuna categoria",
-  "desc": "Venerdì 11 dicembre 2026 ore 20,45 Centro culturale Silvio Guarnieri Pedavena – La cura della casa comune e le nuove sfide socio-ambientali. Intervengono Cesare Lasen, geobotanico, e Michele Cassol, d"
- },
- {
-  "title": "Pedali e altre storie",
-  "date": "2026-12-11T20:45:00",
-  "town": "Belluno",
-  "place": "Sala Bianchi",
-  "reason": "nessuna categoria",
-  "desc": "Ciclo di serate “Pedali e altre storie”, dedicato ai viaggi in bicicletta e al cicloturismo, organizzato dalla FIAB Belluno APS che si svolgeranno in Sala Bianchi alle ore 20:45. Venerdì 11 dicembre: "
- },
- {
   "title": "Natale a Feltre",
   "date": "2026-12-12T00:00:00",
   "town": "Feltre",
@@ -112,20 +8,36 @@
   "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
  },
  {
-  "title": "Puliamo il mondo",
-  "date": "2026-12-12T09:00:00",
-  "town": "Belluno",
-  "place": "Piazza Duomo",
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-12T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
   "reason": "nessuna categoria",
-  "desc": "Sabato 12 dicembre dalle 9 alle 12 torna l'iniziativa \"Puliamo il mondo\".Scegli il punto di ritrovo tra: Giardini di Piazza Santo Stefano, Area picnic Via Monte Grappa e Chiesa di San Nicolò di Borgo "
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
-  "title": "Mercatino di Natale solidale",
-  "date": "2026-12-12T09:30:00",
-  "town": "Fonzaso",
-  "place": "Dolomiti Hub",
+  "title": "Dalle viscere della Terra.",
+  "date": "2026-12-12T09:00:00",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
   "reason": "nessuna categoria",
-  "desc": "Dolomiti Hub quest’anno propone un Mercatino di Natale solidale all’interno dei suoi spazioOgni stand un’associazione del territorioalla quale andrà il ricavatoSicuramente potrai trovare regali unici "
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-12T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-12T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
  },
  {
   "title": "Natale in biblioteca",
@@ -142,6 +54,30 @@
   "place": "loc. Schievenin",
   "reason": "nessuna categoria",
   "desc": "Schievenin si illumina per le feste di Natale. Il 12 e il 13 dicembre mercatini di Natale con prodotti artigianali, idee regalo e delizie da gustare. Le bellissime decorazioni faranno da cornice all'e"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-12T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
+  "title": "Casartigiani Belluno Dolomiti",
+  "date": "2026-12-12T11:00:00",
+  "town": "Belluno",
+  "place": "Urban Hub",
+  "reason": "nessuna categoria",
+  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-12T14:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Ciaspe a Malga Garda",
@@ -182,14 +118,6 @@
   "place": "Piccolo Teatro G. Pierobon",
   "reason": "nessuna categoria",
   "desc": "Sabato 12 dicembre alle ore 18:00 si terrà lo spettacolo \"Gli omini rossi di Babbo Natale\", presso il presso il Piccolo Teatro G. Pierobon di Paiane (Ponte nelle Alpi). Olga, una buffa e pasticciona a"
- },
- {
-  "title": "Cena Medievale",
-  "date": "2026-12-12T19:00:00",
-  "town": "Longarone",
-  "place": "Piazzale della Sagra - Castellavazzo",
-  "reason": "nessuna categoria",
-  "desc": "La Cena Medievale per la Battaglia della Gardona nasce dal desiderio di mantenere viva la memoria di questo avvenimento e di riscoprire il valore storico di un luogo che appartiene alla nostra comunit"
  },
  {
   "title": "Bridgerton a cena",
@@ -264,20 +192,20 @@
   "desc": "Non è un caso che esistano infiniti modi di dire che riguardano le parole. E non è certo un caso che il più famoso libro del mondo a una parola affidi il principio di tutto. Lo sappiamo, è la lingua c"
  },
  {
-  "title": "Mercatini di Natale a Pedavena",
-  "date": "2026-12-13T10:00:00",
-  "town": "Pedavena",
-  "place": "Birreria Pedavena",
-  "reason": "nessuna categoria",
-  "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
- },
- {
   "title": "Winter Run dei Babbi Natale",
   "date": "2026-12-13T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Per chi ama la pratica sportiva anche con le temperture invernali, Belluno propone la Winter Run dei Babbi Natale domenica 13 dicembre! Lungo un percorso di 3 o 9 chilometri, a snodarsi per le vie del"
+ },
+ {
+  "title": "Mercatini di Natale a Pedavena",
+  "date": "2026-12-13T10:00:00",
+  "town": "Pedavena",
+  "place": "Birreria Pedavena",
+  "reason": "nessuna categoria",
+  "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
  },
  {
   "title": "White Christmas",
@@ -304,20 +232,20 @@
   "desc": "Compagnia Ditta Gioco Fiaba (Milano) uno spettacolo interattivo condotto da due attori spettacolo per bambini 3 - 10 anni con Emiliano Brioschi e Annalisa Esposito durata 50 minuti c.ca Impacchettare "
  },
  {
-  "title": "Fradeo Sol, Comare Luna",
-  "date": "2026-12-13T17:00:00",
-  "town": "Alpago",
-  "place": "Casa Della Gioventù",
-  "reason": "nessuna categoria",
-  "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
- },
- {
   "title": "Il lupo e la capra in una notte di temporale",
   "date": "2026-12-13T17:00:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Domenica 13 dicembre alle ore 17:00 si terrà lo spettacolo \"Il lupo e la capra in una notte di temporale\", presso il Teatro Comunale Dino Buzzati. Questo divertente spettacolo, tratto dal bellissimo r"
+ },
+ {
+  "title": "Fradeo Sol, Comare Luna",
+  "date": "2026-12-13T17:00:00",
+  "town": "Alpago",
+  "place": "Casa Della Gioventù",
+  "reason": "nessuna categoria",
+  "desc": "Francesco rifiuta la spada, la restituisce al fabbro che l’ha forgiata: faccia vanghe e attrezzi per coltivare i campi. Francesco si congeda da Chiara, il suo grande amore, e lei come dono d’addio le "
  },
  {
   "title": "Krampus",
@@ -360,20 +288,20 @@
   "desc": "Il comune di Borgo Valbelluna e le biblioteche organizzano \"Coccole da leggere\", delle letture per bambini da 0 a 3 anni e per i loro accompagnatori. Le letture sono a cura di Federica De Col. Presso "
  },
  {
-  "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
-  "date": "2026-12-17T18:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Biblioteca Trichiana",
-  "reason": "nessuna categoria",
-  "desc": " "
- },
- {
   "title": "Mondovisioni. I documentari di Internazionale",
   "date": "2026-12-17T18:30:00",
   "town": "Fonzaso",
   "place": "sala visioni dolomiti Hub",
   "reason": "nessuna categoria",
   "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
+ },
+ {
+  "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
+  "date": "2026-12-17T18:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Biblioteca Trichiana",
+  "reason": "nessuna categoria",
+  "desc": " "
  },
  {
   "title": "Alba al Pafagai",
@@ -384,12 +312,44 @@
   "desc": "ALBA AL PAFAGAI – escursione all’alba Escursione molto emozionante ad ammirare l’alba sul monte Pafagai! Panoramica camminata alle propaggini meridionali delle Vette Feltrine, nel Parco Nazionale Dolo"
  },
  {
+  "title": "Attenti al libro!",
+  "date": "2026-12-18T17:00:00",
+  "town": "Belluno",
+  "place": "Biblioteca Civica di Palazzo Crepadona",
+  "reason": "nessuna categoria",
+  "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
+ },
+ {
   "title": "Non è amore se ti fa stare male",
   "date": "2026-12-18T18:00:00",
   "town": "Fonzaso",
   "place": "Dolomiti Hub",
   "reason": "nessuna categoria",
   "desc": "Presentazione della guida alle relazioni sane della Fondazione Cecchettin con la Dott.ssaBenedetta Bonato.Un incontro dedicato alla prevenzione, alla consapevolezza e alla costruzione di rapportiaffet"
+ },
+ {
+  "title": "\"Non abbiamo più paura. Storie di donne e di montagna",
+  "date": "2026-12-18T18:00:00",
+  "town": "Feltre",
+  "place": "Galleria Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un lavoro che ci fa conoscere la forza, la tenacia e la determinazione delle donne della montagna veneta, soprattutto nell'evoluzione del mondo femminile di fine Ottocento e primi Novecento, che da un"
+ },
+ {
+  "title": "Laboratorio creativo di Natale",
+  "date": "2026-12-18T18:30:00",
+  "town": "Feltre",
+  "place": "Bar Selbareg",
+  "reason": "nessuna categoria",
+  "desc": " Per bambini dai 4 anni in su"
+ },
+ {
+  "title": "Sulle tracce di San Francesco",
+  "date": "2026-12-18T20:30:00",
+  "town": "Cesiomaggiore",
+  "place": "Sala riunioni - Biblioteca Comunale",
+  "reason": "nessuna categoria",
+  "desc": "La Biblioteca comunale di Cesiomaggiore propone la presentazione del recentissimo libro di don Claudio Centa sulle più antiche comunità francescane presenti nella nostra provincia: Belluno (1232) e Fe"
  },
  {
   "title": "Il villaggio che accende il Natale",
@@ -454,6 +414,14 @@
   "place": "Auditorium Canossiano",
   "reason": "nessuna categoria",
   "desc": "Riconoscimento a livello provinciale che gli Alpini feltrini vogliono assegnare a singole persone, associazioni, istituzioni ed enti per azioni altamente meritorie Gli auguri di Natale con il gruppo S"
+ },
+ {
+  "title": "Il cielo ai tempi di Gesù: la volta celeste di duemila anni fa",
+  "date": "2026-12-19T21:00:00",
+  "town": "Feltre",
+  "place": "Centro Astronomico di Arson",
+  "reason": "nessuna categoria",
+  "desc": "Immaginare il cielo ai tempi di Gesù significa compiere un viaggio indietro nel tempo di circa duemila anni, in un’epoca in cui la notte non era illuminata dalle città, le strade erano immerse nell’os"
  },
  {
   "title": "Ai piedi di Col Galina",
@@ -542,14 +510,6 @@
   "place": "Biblioteca e teatro",
   "reason": "nessuna categoria",
   "desc": "Domenica 27 dicembre le attività animative coinvolgeranno, oltre al Teatro de la Sena, anche il Polo Bibliotecario Feltrino “Panfilo Castaldi”.Nell’Aula studio della biblioteca dalle 15:30 alle 17:00 "
- },
- {
-  "title": "Toni Postin",
-  "date": "2026-12-27T17:00:00",
-  "town": "Sospirolo",
-  "place": "Centro civico Sospirolo",
-  "reason": "nessuna categoria",
-  "desc": " Toni Postin: storie dalla valle del Vajont"
  },
  {
   "title": "Toni Postin",
@@ -664,20 +624,20 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tinnifoli ottobre 2026-febbraio 2027",
-  "date": "2027-01-23T20:45:00",
-  "town": "Feltre",
-  "place": "Auditorium Canossiano",
-  "reason": "nessuna categoria",
-  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
- },
- {
   "title": "Tape - La registrazione",
   "date": "2027-01-23T20:45:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
+  "title": "Tinnifoli ottobre 2026-febbraio 2027",
+  "date": "2027-01-23T20:45:00",
+  "town": "Feltre",
+  "place": "Auditorium Canossiano",
+  "reason": "nessuna categoria",
+  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
   "title": "Luna e Zenzero",
