@@ -8,20 +8,20 @@
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
-  "title": "Natale a Belluno",
-  "date": "2026-12-16T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
   "title": "L'architettura svelata. Giuseppe Segusini",
   "date": "2026-12-16T10:00:00",
   "town": "Feltre",
   "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
   "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-16T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
@@ -88,20 +88,20 @@
   "desc": "Giovedì 17 dicembre, alle ore 17:00, l'Auditorium di Piazza Duomo a Belluno ospita la conferenza \"Perchè dovremmo preoccuparci dei diritti umani delle donne?\", organizzato dall'Inner Wheel Club Bellun"
  },
  {
-  "title": "Mondovisioni. I documentari di Internazionale",
-  "date": "2026-12-17T18:30:00",
-  "town": "Fonzaso",
-  "place": "sala visioni dolomiti Hub",
-  "reason": "nessuna categoria",
-  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
- },
- {
   "title": "Passeggiate in Valbelluna e passeggiate nel Feltrino",
   "date": "2026-12-17T18:30:00",
   "town": "Borgo Valbelluna",
   "place": "Biblioteca Trichiana",
   "reason": "nessuna categoria",
   "desc": " "
+ },
+ {
+  "title": "Mondovisioni. I documentari di Internazionale",
+  "date": "2026-12-17T18:30:00",
+  "town": "Fonzaso",
+  "place": "sala visioni dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Tre gemelli. Una madre.Una guerra che li tiene separati.A Gaza, Rania dà alla luce tre bambini mentre la guerra infuria. Uno di loro muore. Gli altri due vengono evacuati, ma lei resta intrappolata ne"
  },
  {
   "title": "\"Inventare ossigeno\"",
@@ -136,20 +136,20 @@
   "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
  },
  {
-  "title": "In Viaggio con Bertolino - La nascita delle Dolomiti",
-  "date": "2026-12-18T18:00:00",
-  "town": "Belluno",
-  "place": "Centro Giovanni XXIII",
-  "reason": "nessuna categoria",
-  "desc": "Venerdì 18 dicembre alle ore 18:00 si terrà la presentazione del libro \"In viaggio con Bertolino - La nascita delle Dolomiti\", presso la Sala Luciani del Centro Giovanni XXIII.Ancora una volta i conge"
- },
- {
   "title": "Non è amore se ti fa stare male",
   "date": "2026-12-18T18:00:00",
   "town": "Fonzaso",
   "place": "Dolomiti Hub",
   "reason": "nessuna categoria",
   "desc": "Presentazione della guida alle relazioni sane della Fondazione Cecchettin con la Dott.ssaBenedetta Bonato.Un incontro dedicato alla prevenzione, alla consapevolezza e alla costruzione di rapportiaffet"
+ },
+ {
+  "title": "In Viaggio con Bertolino - La nascita delle Dolomiti",
+  "date": "2026-12-18T18:00:00",
+  "town": "Belluno",
+  "place": "Centro Giovanni XXIII",
+  "reason": "nessuna categoria",
+  "desc": "Venerdì 18 dicembre alle ore 18:00 si terrà la presentazione del libro \"In viaggio con Bertolino - La nascita delle Dolomiti\", presso la Sala Luciani del Centro Giovanni XXIII.Ancora una volta i conge"
  },
  {
   "title": "\"Non abbiamo più paura. Storie di donne e di montagna",
@@ -168,6 +168,14 @@
   "desc": " Per bambini dai 4 anni in su"
  },
  {
+  "title": "Sulle tracce di San Francesco",
+  "date": "2026-12-18T20:30:00",
+  "town": "Cesiomaggiore",
+  "place": "Sala riunioni - Biblioteca Comunale",
+  "reason": "nessuna categoria",
+  "desc": "La Biblioteca comunale di Cesiomaggiore propone la presentazione del recentissimo libro di don Claudio Centa sulle più antiche comunità francescane presenti nella nostra provincia: Belluno (1232) e Fe"
+ },
+ {
   "title": "Presentazione libro \"Il Cristo Pensante\"",
   "date": "2026-12-18T20:30:00",
   "town": "Fonzaso",
@@ -176,12 +184,12 @@
   "desc": "Il Cristo pensante delle Dolomiti: una storia di montagna, bellezza e riflessione.Pino Dellasega ospite a Fonzaso per presentare il suo nuovo libro \"Il Cristo pensante 2333. Il segreto e la storia\".Ci"
  },
  {
-  "title": "Sulle tracce di San Francesco",
-  "date": "2026-12-18T20:30:00",
-  "town": "Cesiomaggiore",
-  "place": "Sala riunioni - Biblioteca Comunale",
+  "title": "Sisko e Nena Trentin",
+  "date": "2026-12-18T21:00:00",
+  "town": "Feltre",
+  "place": "El Cantonet",
   "reason": "nessuna categoria",
-  "desc": "La Biblioteca comunale di Cesiomaggiore propone la presentazione del recentissimo libro di don Claudio Centa sulle più antiche comunità francescane presenti nella nostra provincia: Belluno (1232) e Fe"
+  "desc": "Se la vostra idea di serata natalizia ideale prevede divano, copertina e l'ennesima replica di \"Una poltrona per due\" noi vi facciamo alzare le chiappe! Venerdì 18 dicembre tornano Sisko & Nena per un"
  },
  {
   "title": "Natale a Feltre",
@@ -392,6 +400,14 @@
   "desc": "Mercoledì 23 dicembre dalle 17:00 alle 22:00 si terrà \"Connecting Beings\" presso il Museo d'Arte Contemporanea Burel. Nodi. Solidarietà e relazioni, coinvolgimenti. Intercambiabilità e interdipendenza"
  },
  {
+  "title": "Il maglione più brutto christmas party",
+  "date": "2026-12-23T19:00:00",
+  "town": "Feltre",
+  "place": "El Cantonet",
+  "reason": "nessuna categoria",
+  "desc": "Mettetevi l'anima in pace il 23 dicembre torna l'unico evento capace di rovinare la reputazione di chiunque: il Christmas Party del Cantonet e, con lui, il leggendario contest \"Il maglione più brutto\""
+ },
+ {
   "title": "Natale sotto Scacco",
   "date": "2026-12-24T10:00:00",
   "town": "Fonzaso",
@@ -576,20 +592,20 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
- },
- {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
   "place": "Auditorium Canossiano",
   "reason": "nessuna categoria",
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
+ },
+ {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
  },
  {
   "title": "Luna e Zenzero",

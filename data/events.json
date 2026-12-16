@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T01:25+01:00",
+"generated": "2026-12-16T16:26+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -11,7 +11,7 @@
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 54
+"count": 55
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 56
+"count": 60
 },
 {
 "name": "il Tacco di Bacco",
@@ -352,6 +352,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
 "id": "293569a99b"
+},
+{
+"title": "Mauro Bianchet - Fotografie",
+"cat": "mostre",
+"start": "2026-12-16",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
+"src": "Adorable Belluno",
+"end": "2027-01-31",
+"venue": "Bar da Stringa",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
+"id": "40dbc881e2"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
@@ -750,18 +763,6 @@
 "id": "ef56bc7848"
 },
 {
-"title": "Concerto Coro Val di Zoldo bambini e giovani",
-"cat": "classica",
-"start": "2026-12-19",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-coro-val-di-zoldo-bambini-e-giovani?day=2026-12-19",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa di San Floriano",
-"town": "Val di Zoldo",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-coro-val-di-zoldo-bambini-e-giovani-ab44c0d6-3bd5-45c1-a4a5-740d2e764cda/123335/image-thumb__123335__thumb500/images-trn-1-e47de528-71b3-49cd-ab78-d3953dbc0028-99-image.jpg",
-"id": "ed6cf14084"
-},
-{
 "title": "Equilibri & montagne",
 "cat": "mostre",
 "start": "2026-12-19",
@@ -971,6 +972,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/auguri-di-natale-in-musica-90d558a5-3131-44c3-8555-31c99026157d/125477/image-thumb__125477__thumb500/images-trn-1-ee021fb9-d40b-468e-a1cb-d5ba69b09640-99-image.jpg",
 "id": "b0b8f7b285"
+},
+{
+"title": "Concerto Coro Val di Zoldo bambini e giovani",
+"cat": "classica",
+"start": "2026-12-20",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-coro-val-di-zoldo-bambini-e-giovani?day=2026-12-20",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa di San Floriano",
+"town": "Val di Zoldo",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-coro-val-di-zoldo-bambini-e-giovani-ab44c0d6-3bd5-45c1-a4a5-740d2e764cda/123335/image-thumb__123335__thumb500/images-trn-1-e47de528-71b3-49cd-ab78-d3953dbc0028-99-image.jpg",
+"id": "1b43300ebc"
 },
 {
 "title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
@@ -1728,7 +1741,7 @@
 "src": "Veneto Segreto",
 "venue": "Città e borghi",
 "prov": "TV",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/f0bd162e1d2700942c4870eee3970481.webp",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/6874303dda4a0d455513b757c84f74fd.webp",
 "price": "15€",
 "id": "9e148d081d"
 },
@@ -1882,17 +1895,17 @@
 "id": "dd22eac6f9"
 },
 {
-"title": "LEONARDO MABILIA pianoforte",
+"title": "Marta e Leonardo MABILIA",
 "cat": "classica",
 "start": "2027-01-10",
 "url": "https://belcircolo.org/leonardo-mabilia-pianoforte/",
 "src": "Circolo Culturale Bellunese",
 "time": "10:30",
-"venue": "Auditorium Comunale Ingresso libero.",
+"venue": "Auditorium Comunale Ingresso libero, con contributo responsabile.",
 "town": "Belluno",
 "prov": "BL",
-"img": "https://belcircolo.org/wp-content/uploads/2026/11/MABILIA2-910x1024-1-600x400.jpg",
-"id": "dddb491b9c"
+"img": "https://belcircolo.org/wp-content/uploads/2026/12/Leonardo-e-Marta-Mabilia-600x400.jpeg",
+"id": "671669000e"
 },
 {
 "title": "Campo di Brenzone: tra antichi ruderi e panorami mozzafiato sul Lago di Garda",
@@ -1958,6 +1971,18 @@
 "id": "7f3e2fd50c"
 },
 {
+"title": "Nel cuore di Padova: visita a Palazzo Bo",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/nel-cuore-di-padova-visita-a-palazzo-bo/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/d1bde4ddfeef61af59021520faa59c08.webp",
+"price": "18€",
+"id": "12d1a99a96"
+},
+{
 "title": "Villa Corà Grassi e lo showroom della pietra a Nanto (VI)",
 "cat": "visite",
 "start": "2027-01-16",
@@ -1994,6 +2019,18 @@
 "id": "1349cfbc2d"
 },
 {
+"title": "SECRET TOUR®: VILLA VALMARANA AI NANI",
+"cat": "visite",
+"start": "2027-01-17",
+"url": "https://venetosegreto.com/evento/secret-tour-villa-valmarana-ai-nani/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/d2304a12f1dac3ada34d30baa875ed85.webp",
+"price": "18€",
+"id": "e1b4e17295"
+},
+{
 "title": "Scopriamo un antico mestiere alla Vetreria Tomanin, bottega d'arte",
 "cat": "visite",
 "start": "2027-01-17",
@@ -2004,18 +2041,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/681c4489322bd20f7fe4f11c593baf26.webp",
 "price": "18€",
 "id": "a6cd6f4d2a"
-},
-{
-"title": "Verona sotterranea: viaggio nella città segreta",
-"cat": "visite",
-"start": "2027-01-17",
-"url": "https://venetosegreto.com/evento/verona-sotterranea-viaggio-nella-citt-segreta/",
-"src": "Veneto Segreto",
-"venue": "Archeologia",
-"prov": "VR",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/75bf1db851793d83c93479e8407a9878.webp",
-"price": "15€",
-"id": "3f5ae0f108"
 },
 {
 "title": "Piccolo Orso e la Montagna di ghiaccio",
@@ -2129,6 +2154,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/hollywood-in-concerto-e6e44d3d-3bd7-4b28-b772-04d8cdede114/123094/image-thumb__123094__thumb500/images-trn-1-5bf99a1f-cb3e-46bb-bba3-b34757087c05-99-image.jpg",
 "id": "071eafc716"
+},
+{
+"title": "Natura e storia tra Piave e Montello (TV)",
+"cat": "visite",
+"start": "2027-01-24",
+"url": "https://venetosegreto.com/evento/natura-e-storia-tra-piave-e-montello-tv/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/6a67237b49c12c5c7a3596690b94f818.webp",
+"price": "15€",
+"id": "3e66fe13d0"
 },
 {
 "title": "Villa Zileri, Tiepolo e la grotta delle conchiglie: visita serale a lume di candela",
@@ -2320,6 +2357,30 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "a8fb0776be"
+},
+{
+"title": "L'OASI DI VALLEVECCHIA - NEI LUOGHI DEL CUORE DI HEMINGWAY",
+"cat": "visite",
+"start": "2027-02-07",
+"url": "https://venetosegreto.com/evento/l-oasi-di-vallevecchia-nei-luoghi-del-cuore-di-hemingway/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/a70d1b8d4e003d0fe562066744616fd6.webp",
+"price": "15€",
+"id": "7a6ce569c5"
+},
+{
+"title": "🗝️SECRET TOUR®: Villa Barbaro Maser con aperture straordinarie",
+"cat": "visite",
+"start": "2027-02-07",
+"url": "https://venetosegreto.com/evento/secret-tour-villa-barbaro-maser-con-aperture-straordinarie/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/f4a7c2e1a05f3cb3979de0df6d6586d2.webp",
+"price": "18€",
+"id": "0c9cec4f44"
 },
 {
 "title": "Madama Butterfly",
