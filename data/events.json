@@ -1,17 +1,17 @@
 {
-"generated": "2026-12-14T21:56+01:00",
+"generated": "2026-12-16T01:25+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
 "ok": true,
-"count": 50
+"count": 52
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 50
+"count": 54
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 54
+"count": 56
 },
 {
 "name": "il Tacco di Bacco",
@@ -35,7 +35,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 115
+"count": 114
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -330,20 +330,20 @@
 {
 "title": "Cometa del Mondo",
 "cat": "mostre",
-"start": "2026-12-14",
+"start": "2026-12-16",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
 "src": "Adorable Belluno",
-"end": "2027-02-11",
+"end": "2027-02-13",
 "venue": "Museo dei sogni, memoria, coscienza e presepi",
 "town": "Feltre",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "56124e0b7c"
+"id": "ad3ad8a501"
 },
 {
 "title": "Crea il tuo Albero di Natale 2026",
 "cat": "mostre",
-"start": "2026-12-14",
+"start": "2026-12-16",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
 "src": "Adorable Belluno",
 "end": "2026-12-27",
@@ -351,12 +351,12 @@
 "town": "Belluno",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "420f70c31b"
+"id": "293569a99b"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
 "cat": "mostre",
-"start": "2026-12-14",
+"start": "2026-12-16",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
 "src": "Adorable Belluno",
 "end": "2027-01-17",
@@ -364,12 +364,12 @@
 "town": "Setteville",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "96d39f4f88"
+"id": "17d267437f"
 },
 {
 "title": "Natale nella valigia",
 "cat": "classica",
-"start": "2026-12-14",
+"start": "2026-12-16",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
 "src": "Adorable Belluno",
 "end": "2027-01-06",
@@ -377,12 +377,12 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "925f4933a3"
+"id": "942e67f4d0"
 },
 {
 "title": "Radici in libertà",
 "cat": "mostre",
-"start": "2026-12-14",
+"start": "2026-12-16",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
 "src": "Adorable Belluno",
 "end": "2026-12-27",
@@ -390,32 +390,7 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "4250c392bb"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-14",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "f4cf5b6e9b"
-},
-{
-"title": "Marco Gemmani e la Cappella Marciana",
-"cat": "classica",
-"start": "2026-12-15",
-"url": "https://www.teatrolafenice.it/event/marco-gemmani-e-la-cappella-marciana/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Basilica di San Marco",
-"town": "Venezia",
-"prov": "VE",
-"id": "b48d3c054d"
+"id": "b4bb02f4e4"
 },
 {
 "title": "Marco Gemmani e la Cappella Marciana",
@@ -454,6 +429,19 @@
 "id": "c7542c6d1a"
 },
 {
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-17",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "e1445d1b6e"
+},
+{
 "title": "Concerto diretto da Stanislav Kochanovsky",
 "cat": "classica",
 "start": "2026-12-17",
@@ -480,6 +468,19 @@
 "id": "33504e2d6c"
 },
 {
+"title": "Seguitando la Gran Stela",
+"cat": "classica",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/95ea0574-dad2-43bc-83c9-f75acc038529/seguitando-la-gran-stela",
+"src": "Adorable Belluno",
+"time": "18:00",
+"venue": "Chiesa di San Pietro",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/677e1e80-e834-4077-8a04-cb43530686dc/54/Concerto.jpg",
+"id": "af46629365"
+},
+{
 "title": "Tradizionale appuntamento musicale dedicato alle festività natalizie",
 "cat": "classica",
 "start": "2026-12-18",
@@ -493,6 +494,19 @@
 "id": "92ed1449dd"
 },
 {
+"title": "Inclini. Mario/Valentino/Vico.",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "dolomiti Hub",
+"town": "Fonzaso",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
+"id": "a6cce7202d"
+},
+{
 "title": "Le stanze segrete del Caffé Pedrocchi",
 "cat": "visite",
 "start": "2026-12-18",
@@ -503,6 +517,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/d7e21b06186fa3e3e74c20dee6962a8e.webp",
 "price": "16€",
 "id": "b7bf876d54"
+},
+{
+"title": "Presepi a ‘Gnan",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Casello di Ignan",
+"town": "Santa Giustina",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
+"id": "fcce6398f6"
 },
 {
 "title": "Un viaggio fotografico nelle Dolomiti",
@@ -554,6 +581,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/1e78332c-0f6f-4843-8650-093a5aecbd2a/54/Babbo_Natale.jpg",
 "id": "2bda7f093c"
+},
+{
+"title": "Camminata degli auguri",
+"cat": "concerti",
+"start": "2026-12-19",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/ef128d34-3e77-4983-89b5-71e1c0732326/camminata-degli-auguri",
+"src": "Adorable Belluno",
+"time": "14:45",
+"venue": "Santuario Travagola",
+"town": "Pedavena",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/25dca31a-d0ce-4f6e-8143-e02b7d19394c/54/Presepe.jpg",
+"id": "b84372f6e2"
 },
 {
 "title": "Cappelli, berretti, corone, veli e cappucci",
@@ -854,6 +894,7 @@
 "prov": "PD",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/276be26c5c3b9bb5a3b5626f759f1f9b.webp",
 "price": "19€",
+"more": 1,
 "id": "cafad0aed9"
 },
 {
@@ -918,6 +959,18 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/e234b6e4-06de-49bb-a596-5ec508852a51/54/Musica_dal_vivo.jpg",
 "id": "6a0f1366ff"
+},
+{
+"title": "Auguri di Natale in musica",
+"cat": "concerti",
+"start": "2026-12-20",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/auguri-di-natale-in-musica?day=2026-12-20",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Sala Congressi E. De Lotto",
+"town": "San Vito di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/auguri-di-natale-in-musica-90d558a5-3131-44c3-8555-31c99026157d/125477/image-thumb__125477__thumb500/images-trn-1-ee021fb9-d40b-468e-a1cb-d5ba69b09640-99-image.jpg",
+"id": "b0b8f7b285"
 },
 {
 "title": "Il magico castello di Zumelle in Valbelluna - speciale Natale",
@@ -1608,6 +1661,18 @@
 "id": "a68f8ea0b7"
 },
 {
+"title": "Concerto con i bambini del Coro Arcobaleno",
+"cat": "classica",
+"start": "2027-01-02",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-con-i-bambini-del-coro-arcobaleno?day=2027-01-02",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Chiesa arcipretale",
+"town": "Canale d'Agordo",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imgfiles/placeholder.svg",
+"id": "47574e7cad"
+},
+{
 "title": "Escursione invernale verso confine: Passo della Digola con visita a Cima Sappada",
 "cat": "visite",
 "start": "2027-01-02",
@@ -1728,6 +1793,18 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/6d80bfad-8bc0-435b-bafc-60b4de1c5679/54/Filarmonica_concerto_Teatro_Comunale.jpg",
 "id": "dacd2b3ef3"
+},
+{
+"title": "Escursione nella Valle dei Mulini e apertura straordinaria alla Grotta di S. Bernardino",
+"cat": "visite",
+"start": "2027-01-06",
+"url": "https://venetosegreto.com/evento/escursione-nella-valle-dei-mulini-e-apertura-straordinaria-alla-grotta-di-s-bernardino/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/1ae944216bc5491ca135d84ed882bbf3.webp",
+"price": "14€",
+"id": "55ba40644d"
 },
 {
 "title": "SECRET TOUR: VILLA TIEPOLO PASSI",
@@ -2125,7 +2202,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "163b2ad637"
 },
 {
@@ -2150,7 +2227,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "e662694d1b"
 },
 {
@@ -2163,7 +2240,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "bae46743de"
 },
 {
@@ -2176,7 +2253,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "32a5ca5b16"
 },
 {
@@ -2189,7 +2266,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "9589c118fe"
 },
 {
@@ -2202,7 +2279,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "53cc828405"
 },
 {
@@ -2241,7 +2318,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "a8fb0776be"
 },
 {
@@ -2254,7 +2331,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "78dd2d1258"
 },
 {
@@ -2280,7 +2357,7 @@
 "venue": "Teatro La Fenice",
 "town": "Venezia",
 "prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2019/08/DSC4557-e1780476122167.jpg",
+"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Schermata-2022-09-16-alle-09.10.38-e1663312302811.png",
 "id": "f50e2f2ea4"
 },
 {
@@ -2294,6 +2371,18 @@
 "town": "Venezia",
 "prov": "VE",
 "id": "561821c09b"
+},
+{
+"title": "EVENTO SOCI: Alla scoperta della Libreria Roberti di Bassano del Grappa",
+"cat": "visite",
+"start": "2027-02-13",
+"url": "https://venetosegreto.com/evento/evento-soci-alla-scoperta-della-libreria-roberti-di-bassano-del-grappa/",
+"src": "Veneto Segreto",
+"venue": "Prodotti tipici",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/6d6416b6d4018ae7fa8ec2548dcf924f.webp",
+"price": "gratis",
+"id": "ade00f9113"
 },
 {
 "title": "Vespri in Cattedrale – Incontro musicale",
