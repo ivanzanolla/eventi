@@ -1,7 +1,7 @@
 [
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-16T00:00:00",
+  "date": "2026-12-17T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
@@ -9,7 +9,7 @@
  },
  {
   "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-16T10:00:00",
+  "date": "2026-12-17T10:00:00",
   "town": "Feltre",
   "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
@@ -17,7 +17,7 @@
  },
  {
   "title": "Natale a Belluno",
-  "date": "2026-12-16T10:00:00",
+  "date": "2026-12-17T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
@@ -25,7 +25,7 @@
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-16T10:00:00",
+  "date": "2026-12-17T10:00:00",
   "town": "Borgo Valbelluna",
   "place": "Col e Pagogna",
   "reason": "nessuna categoria",
@@ -33,43 +33,11 @@
  },
  {
   "title": "Casa di Babbo Natale",
-  "date": "2026-12-16T16:00:00",
+  "date": "2026-12-17T16:00:00",
   "town": "Longarone",
   "place": "Centro Culturale Ferruccio Parri",
   "reason": "nessuna categoria",
   "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
- },
- {
-  "title": "English & Culture",
-  "date": "2026-12-16T17:00:00",
-  "town": "Fonzaso",
-  "place": "sede Dolomiti Hub Fonzaso",
-  "reason": "nessuna categoria",
-  "desc": "Corso per ragazze e ragazzi delle scuole medie con l’obiettivo di sviluppare la conoscenza della lingua inglese in modo divertente e coinvolgente consolidando le competenze scolastiche. Un’ottima oppo"
- },
- {
-  "title": "Parliamo di Pace",
-  "date": "2026-12-16T18:00:00",
-  "town": "Belluno",
-  "place": "Auditorium Comunale",
-  "reason": "nessuna categoria",
-  "desc": "Mercoledì 16 dicembre, alle ore 18:00, l'Auditorium di Piazza Duomo a Belluno ospita lo spettacolo \"Parliamo di Pace\", organizzato dai ragazzi della scuola media \"S. Ricci\" insieme al Coro Arcobaleno "
- },
- {
-  "title": "Natale in biblioteca",
-  "date": "2026-12-16T18:00:00",
-  "town": "Fonzaso",
-  "place": "sala del municipio e centro polifunzionale",
-  "reason": "nessuna categoria",
-  "desc": "Un dicembre ricco di storie, fantasia e meraviglia! Il Natale si avvicina e la Biblioteca Civica di Fonzaso è pronta ad accompagnare bambini e famiglie verso le feste con un calendario di iniziative p"
- },
- {
-  "title": "Natale con i tuoi",
-  "date": "2026-12-16T18:00:00",
-  "town": "Fonzaso",
-  "place": "Centro Polifunzionale",
-  "reason": "nessuna categoria",
-  "desc": "Una storia speciale, capace di emozionare grandi e piccini!Uno spettacolo firmato da Gigio Brunello e interpretato da Paolo Rech, che ci accompagnerà in un racconto ricco di sorrisi, poesia e forti em"
  },
  {
   "title": "Coccole da leggere",
@@ -400,6 +368,14 @@
   "desc": "Mercoledì 23 dicembre dalle 17:00 alle 22:00 si terrà \"Connecting Beings\" presso il Museo d'Arte Contemporanea Burel. Nodi. Solidarietà e relazioni, coinvolgimenti. Intercambiabilità e interdipendenza"
  },
  {
+  "title": "English & Culture",
+  "date": "2026-12-23T17:00:00",
+  "town": "Fonzaso",
+  "place": "sede Dolomiti Hub Fonzaso",
+  "reason": "nessuna categoria",
+  "desc": "Corso per ragazze e ragazzi delle scuole medie con l’obiettivo di sviluppare la conoscenza della lingua inglese in modo divertente e coinvolgente consolidando le competenze scolastiche. Un’ottima oppo"
+ },
+ {
   "title": "Il maglione più brutto christmas party",
   "date": "2026-12-23T19:00:00",
   "town": "Feltre",
@@ -486,6 +462,14 @@
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Mercoledì 30 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Ale Juggling per uno spettacolo di giocoleria. L'evento è inserito nel Natale a Belluno, con il Villaggio di Natale in Piazza"
+ },
+ {
+  "title": "VDZ set acustico",
+  "date": "2026-12-30T21:00:00",
+  "town": "Feltre",
+  "place": "El Cantonet",
+  "reason": "nessuna categoria",
+  "desc": "Voce, chitarra e una scaletta che pesca a piene mani dai più grandi successi pop rock italiani e stranieri. Mercoledì 30 dicembre al Cantonet ci saranno VDZ Set Acustico: la nostra risposta a quel lim"
  },
  {
   "title": "Grande festa di Capodanno",

@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T16:26+01:00",
+"generated": "2026-12-17T12:00+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -23,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 60
+"count": 61
 },
 {
 "name": "il Tacco di Bacco",
@@ -35,7 +35,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 114
+"count": 112
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -330,20 +330,20 @@
 {
 "title": "Cometa del Mondo",
 "cat": "mostre",
-"start": "2026-12-16",
+"start": "2026-12-17",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
 "src": "Adorable Belluno",
-"end": "2027-02-13",
+"end": "2027-02-14",
 "venue": "Museo dei sogni, memoria, coscienza e presepi",
 "town": "Feltre",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "ad3ad8a501"
+"id": "a68abf0199"
 },
 {
 "title": "Crea il tuo Albero di Natale 2026",
 "cat": "mostre",
-"start": "2026-12-16",
+"start": "2026-12-17",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
 "src": "Adorable Belluno",
 "end": "2026-12-27",
@@ -351,12 +351,12 @@
 "town": "Belluno",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "293569a99b"
+"id": "954bc9565b"
 },
 {
 "title": "Mauro Bianchet - Fotografie",
 "cat": "mostre",
-"start": "2026-12-16",
+"start": "2026-12-17",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
 "src": "Adorable Belluno",
 "end": "2027-01-31",
@@ -364,70 +364,7 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "40dbc881e2"
-},
-{
-"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
-"cat": "mostre",
-"start": "2026-12-16",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
-"src": "Adorable Belluno",
-"end": "2027-01-17",
-"venue": "Lungo le vie del Borgo San Vittore",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "17d267437f"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-16",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "942e67f4d0"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-16",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "b4bb02f4e4"
-},
-{
-"title": "Marco Gemmani e la Cappella Marciana",
-"cat": "classica",
-"start": "2026-12-16",
-"url": "https://www.teatrolafenice.it/event/marco-gemmani-e-la-cappella-marciana/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Basilica di San Marco",
-"town": "Venezia",
-"prov": "VE",
-"id": "5770a71e1f"
-},
-{
-"title": "GAIA BANFI “L’ultima Maccaia”",
-"cat": "classica",
-"start": "2026-12-16",
-"url": "https://www.teatrolafenice.it/event/gaia-banfi-lultima-maccaia/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:30",
-"venue": "Sale Apollinee",
-"town": "Venezia",
-"prov": "VE",
-"id": "fef6b069cb"
+"id": "04f0057ad3"
 },
 {
 "title": "Musica d'autunno – concerto degli studenti e dei docenti",
@@ -440,6 +377,45 @@
 "prov": "VR",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
 "id": "c7542c6d1a"
+},
+{
+"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
+"cat": "mostre",
+"start": "2026-12-17",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
+"src": "Adorable Belluno",
+"end": "2027-01-17",
+"venue": "Lungo le vie del Borgo San Vittore",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
+"id": "f9e2405c4d"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-17",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "d7a5e79ed6"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-17",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "7233df9259"
 },
 {
 "title": "Vita de malga co le bestie",
@@ -1666,7 +1642,7 @@
 "start": "2027-01-02",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1db49b70-f3fd-40a5-997e-f85aff833d8d/concerto-di-capodanno",
 "src": "Adorable Belluno",
-"time": "20:30",
+"time": "21:00",
 "venue": "Piazza dei Martiri",
 "town": "Belluno",
 "prov": "BL",
@@ -2168,16 +2144,28 @@
 "id": "3e66fe13d0"
 },
 {
-"title": "Villa Zileri, Tiepolo e la grotta delle conchiglie: visita serale a lume di candela",
+"title": "Rovigo: la Città delle Rose ai tempi della Serenissima",
 "cat": "visite",
 "start": "2027-01-24",
-"url": "https://venetosegreto.com/evento/villa-zileri-tiepolo-e-la-grotta-delle-conchiglie-visita-serale-a-lume-di-candela/",
+"url": "https://venetosegreto.com/evento/rovigo-la-citt-delle-rose-ai-tempi-della-serenissima/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "RO",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/8da1219f2d1da2de13834d496a4244ac.webp",
+"price": "15€",
+"id": "61ca465caa"
+},
+{
+"title": "Villa Zileri, Tiepolo e la grotta delle conchiglie!",
+"cat": "visite",
+"start": "2027-01-24",
+"url": "https://venetosegreto.com/evento/villa-zileri-tiepolo-e-la-grotta-delle-conchiglie/",
 "src": "Veneto Segreto",
 "venue": "Ville venete",
 "prov": "VI",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/7b6fd083d33658f3c8c972ef5b258af9.webp",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/45464b46ad1ade5a4eee41471a782045.webp",
 "price": "16€",
-"id": "bfdf9cc184"
+"id": "fe57ed15ac"
 },
 {
 "title": "Velvet Dress - U2 Tribute Band",
