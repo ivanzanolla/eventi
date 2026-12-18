@@ -1,17 +1,19 @@
 {
-"generated": "2026-12-17T12:00+01:00",
+"generated": "2026-12-18T11:36+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": true,
-"count": 52
+"ok": false,
+"count": 0,
+"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
+"stale": 32
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 55
+"count": 56
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,25 +25,25 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 61
+"count": 64
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 54
+"count": 53
 },
 {
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 112
+"count": 110
 },
 {
 "name": "Circolo Culturale Bellunese",
 "url": "https://belcircolo.org/programma/",
 "ok": true,
-"count": 3
+"count": 8
 },
 {
 "name": "Musei di Bassano",
@@ -328,135 +330,6 @@
 "id": "9c6e29b0e4"
 },
 {
-"title": "Cometa del Mondo",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
-"src": "Adorable Belluno",
-"end": "2027-02-14",
-"venue": "Museo dei sogni, memoria, coscienza e presepi",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "a68abf0199"
-},
-{
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "954bc9565b"
-},
-{
-"title": "Mauro Bianchet - Fotografie",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
-"src": "Adorable Belluno",
-"end": "2027-01-31",
-"venue": "Bar da Stringa",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "04f0057ad3"
-},
-{
-"title": "Musica d'autunno – concerto degli studenti e dei docenti",
-"cat": "classica",
-"start": "2026-12-17",
-"url": "https://iltaccodibacco.it/veneto/eventi/336562.html",
-"src": "il Tacco di Bacco",
-"venue": "Auditorium Nuovo Montemezzi",
-"town": "Verona",
-"prov": "VR",
-"img": "https://iltaccodibacco.it/img_eventi/2026/11/336556_20261113_145158.jpg",
-"id": "c7542c6d1a"
-},
-{
-"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
-"src": "Adorable Belluno",
-"end": "2027-01-17",
-"venue": "Lungo le vie del Borgo San Vittore",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "f9e2405c4d"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "d7a5e79ed6"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "7233df9259"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-17",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "e1445d1b6e"
-},
-{
-"title": "Concerto diretto da Stanislav Kochanovsky",
-"cat": "classica",
-"start": "2026-12-17",
-"url": "https://www.teatrolafenice.it/event/stanislavkochanovskyglinkakorsakovtchaikovsky/",
-"src": "Teatro La Fenice",
-"time": "Orario: 20:00",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Screenshot-2026-06-04-alle-12.42.24-scaled.png",
-"id": "7e57b94b34"
-},
-{
-"title": "Vinicio Capossela e Pierpaolo Capovilla",
-"cat": "classica",
-"start": "2026-12-17",
-"url": "https://www.teatrolafenice.it/event/vinicio-capossela-e-pierpaolo-capovilla/",
-"src": "Teatro La Fenice",
-"time": "Orario: 21:00",
-"venue": "Teatro Malibran",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2026/12/E-morte-non-avra-dominio_ph_Andrea-Morgillo®-01734-copia-scaled-e1796370431155.jpg",
-"id": "33504e2d6c"
-},
-{
 "title": "Seguitando la Gran Stela",
 "cat": "classica",
 "start": "2026-12-18",
@@ -481,6 +354,32 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/7628b233-a48f-4d68-a4c7-f3428d96f341/54/Foto_dellorchestra.jpg",
 "id": "92ed1449dd"
+},
+{
+"title": "Cometa del Mondo",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
+"src": "Adorable Belluno",
+"end": "2027-02-15",
+"venue": "Museo dei sogni, memoria, coscienza e presepi",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
+"id": "6e1ac644ac"
+},
+{
+"title": "Crea il tuo Albero di Natale 2026",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Palazzo Bembo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
+"id": "4550c4dc2d"
 },
 {
 "title": "Inclini. Mario/Valentino/Vico.",
@@ -508,6 +407,45 @@
 "id": "b7bf876d54"
 },
 {
+"title": "Mauro Bianchet - Fotografie",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
+"src": "Adorable Belluno",
+"end": "2027-01-31",
+"venue": "Bar da Stringa",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
+"id": "31a85d1255"
+},
+{
+"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
+"src": "Adorable Belluno",
+"end": "2027-01-17",
+"venue": "Lungo le vie del Borgo San Vittore",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
+"id": "7bc57b89ff"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "8065119273"
+},
+{
 "title": "Presepi a ‘Gnan",
 "cat": "mostre",
 "start": "2026-12-18",
@@ -521,6 +459,19 @@
 "id": "fcce6398f6"
 },
 {
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "8473368b57"
+},
+{
 "title": "Un viaggio fotografico nelle Dolomiti",
 "cat": "mostre",
 "start": "2026-12-18",
@@ -532,6 +483,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/1b10aa7f-6c8b-47fe-8311-bf463385eaca/54/macchina_fotorafica_con_tramonto.jpg",
 "id": "8fcb4cdad1"
+},
+{
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-18",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "f6653b8706"
 },
 {
 "title": "Concerto diretto da Stanislav Kochanovsky",
@@ -1203,7 +1167,7 @@
 "url": "https://venetosegreto.com/evento/verso-il-magico-presepe-attraverso-il-bosco/",
 "src": "Veneto Segreto",
 "venue": "Città e borghi",
-"prov": "VR",
+"prov": "VI",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/74dd494bd22209dea5ce8ba8a9c8672a.webp",
 "price": "14€",
 "more": 1,
@@ -1643,7 +1607,7 @@
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1db49b70-f3fd-40a5-997e-f85aff833d8d/concerto-di-capodanno",
 "src": "Adorable Belluno",
 "time": "21:00",
-"venue": "Piazza dei Martiri",
+"venue": "Teatro Dino Buzzati",
 "town": "Belluno",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/e9d563c4-7cb4-459f-9924-9f08654c2f21/54/Musica_dal_vivo.jpg",
@@ -1884,6 +1848,19 @@
 "id": "671669000e"
 },
 {
+"title": "Echi veneziani, da Vivaldi a Rossini",
+"cat": "classica",
+"start": "2027-01-10",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/755c557b-ba6f-4495-820e-8e1a42cfd919/echi-veneziani--da-vivaldi-a-rossini",
+"src": "Adorable Belluno",
+"time": "17:00",
+"venue": "Casa Della Gioventù",
+"town": "Alpago",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/2683fa27-c1c7-4283-97bf-a38a2cfdb11d/54/Echi_veneziani__da_Vivaldi_a_Rossini.jpg",
+"id": "cec09420ea"
+},
+{
 "title": "Campo di Brenzone: tra antichi ruderi e panorami mozzafiato sul Lago di Garda",
 "cat": "visite",
 "start": "2027-01-10",
@@ -1945,6 +1922,18 @@
 "img": "https://belcircolo.org/wp-content/uploads/2026/11/il-duo-violino-pianoforte-domenico-nordio-e-roberto-plano-al-teatro-alighieri--600x394.jpg",
 "price": "Interi € 20; Soci € 15; Studenti € 5.",
 "id": "7f3e2fd50c"
+},
+{
+"title": "LA BASILICA DEI FRARI A VENEZIA",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/la-basilica-dei-frari-a-venezia/",
+"src": "Veneto Segreto",
+"venue": "Laguna e gite in barca",
+"prov": "VE",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/93a2a6de069cca1444b0989185760a77.webp",
+"price": "24€",
+"id": "3e3d86534d"
 },
 {
 "title": "Nel cuore di Padova: visita a Palazzo Bo",
@@ -2154,6 +2143,30 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/8da1219f2d1da2de13834d496a4244ac.webp",
 "price": "15€",
 "id": "61ca465caa"
+},
+{
+"title": "SECRET TOUR®: Castello di Thiene",
+"cat": "visite",
+"start": "2027-01-24",
+"url": "https://venetosegreto.com/evento/secret-tour-castello-di-thiene/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/ec09f59d1ab5a9b611ca605b2f60a276.webp",
+"price": "15€",
+"id": "f077901237"
+},
+{
+"title": "VISITA GUIDATA A VILLA WIDMANN CON DEGUSTAZIONE: TRA STORIA E SAPORI DELLA LAGUNA (VE)",
+"cat": "visite",
+"start": "2027-01-24",
+"url": "https://venetosegreto.com/evento/visita-guidata-a-villa-widmann-con-degustazione-tra-storia-e-sapori-della-laguna-ve/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VE",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/db277e5a304bf38e6cf5d53e7b3832a0.webp",
+"price": "17€",
+"id": "e91555490a"
 },
 {
 "title": "Villa Zileri, Tiepolo e la grotta delle conchiglie!",
@@ -3659,6 +3672,20 @@
 "id": "fcfaf49a20"
 },
 {
+"title": "Antilabé",
+"cat": "classica",
+"start": "2027-07-04",
+"url": "https://belcircolo.org/antilabe/",
+"src": "Circolo Culturale Bellunese",
+"time": "17:30",
+"venue": "via Anconetta 8, Belluno",
+"town": "Anfiteatro Ristorante “Al Borgo”",
+"prov": "BL",
+"img": "https://belcircolo.org/wp-content/uploads/2026/12/Antilabé-600x400.jpg",
+"price": "Interi € 20; Soci € 15; Studenti € 5.",
+"id": "b67ca5f9bb"
+},
+{
 "title": "Concerto diretto da Alexander Soddy",
 "cat": "classica",
 "start": "2027-07-04",
@@ -3682,6 +3709,48 @@
 "town": "Venezia",
 "prov": "VE",
 "id": "d3ea5be992"
+},
+{
+"title": "ROSA EMILIA DIAZ 4et",
+"cat": "classica",
+"start": "2027-07-11",
+"url": "https://belcircolo.org/rosa-emilia-diaz-4et/",
+"src": "Circolo Culturale Bellunese",
+"time": "17:30",
+"venue": "via Anconetta 8, Belluno",
+"town": "Anfiteatro Ristorante “Al Borgo”",
+"prov": "BL",
+"img": "https://belcircolo.org/wp-content/uploads/2026/12/Rosa.jpg",
+"price": "Interi € 20; Soci € 15; Studenti € 5.",
+"id": "d3865de0cf"
+},
+{
+"title": "Two Times",
+"cat": "classica",
+"start": "2027-07-18",
+"url": "https://belcircolo.org/two-times/",
+"src": "Circolo Culturale Bellunese",
+"time": "17:30",
+"venue": "via Anconetta 8, Belluno",
+"town": "Anfiteatro Ristorante “Al Borgo”",
+"prov": "BL",
+"img": "https://belcircolo.org/wp-content/uploads/2026/12/TwoTimes-600x400.jpg",
+"price": "Interi € 20; Soci € 15; Studenti € 5.",
+"id": "d3aa1c311d"
+},
+{
+"title": "The Covers",
+"cat": "classica",
+"start": "2027-07-25",
+"url": "https://belcircolo.org/the-covers/",
+"src": "Circolo Culturale Bellunese",
+"time": "17:30",
+"venue": "via Anconetta 8, Belluno",
+"town": "Anfiteatro Ristorante “Al Borgo”",
+"prov": "BL",
+"img": "https://belcircolo.org/wp-content/uploads/2026/12/The-Covers-600x366.png",
+"price": "Interi € 20; Soci € 15; Studenti € 5.",
+"id": "251258908a"
 }
 ]
 }
