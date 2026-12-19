@@ -1,131 +1,19 @@
 [
  {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-18T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
-  "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Alba al Pafagai",
-  "date": "2026-12-18T05:15:00",
-  "town": "Feltre",
-  "place": "Piazza Lamen",
-  "reason": "nessuna categoria",
-  "desc": "ALBA AL PAFAGAI – escursione all’alba Escursione molto emozionante ad ammirare l’alba sul monte Pafagai! Panoramica camminata alle propaggini meridionali delle Vette Feltrine, nel Parco Nazionale Dolo"
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2026-12-18T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-18T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-18T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-18T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Casa di Babbo Natale",
-  "date": "2026-12-18T16:00:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
- },
- {
-  "title": "Attenti al libro!",
-  "date": "2026-12-18T17:00:00",
-  "town": "Belluno",
-  "place": "Biblioteca Civica di Palazzo Crepadona",
-  "reason": "nessuna categoria",
-  "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
- },
- {
-  "title": "In Viaggio con Bertolino - La nascita delle Dolomiti",
-  "date": "2026-12-18T18:00:00",
-  "town": "Belluno",
-  "place": "Centro Giovanni XXIII",
-  "reason": "nessuna categoria",
-  "desc": "Venerdì 18 dicembre alle ore 18:00 si terrà la presentazione del libro \"In viaggio con Bertolino - La nascita delle Dolomiti\", presso la Sala Luciani del Centro Giovanni XXIII.Ancora una volta i conge"
- },
- {
-  "title": "Non è amore se ti fa stare male",
-  "date": "2026-12-18T18:00:00",
-  "town": "Fonzaso",
-  "place": "Dolomiti Hub",
-  "reason": "nessuna categoria",
-  "desc": "Presentazione della guida alle relazioni sane della Fondazione Cecchettin con la Dott.ssaBenedetta Bonato.Un incontro dedicato alla prevenzione, alla consapevolezza e alla costruzione di rapportiaffet"
- },
- {
-  "title": "\"Non abbiamo più paura. Storie di donne e di montagna",
-  "date": "2026-12-18T18:00:00",
-  "town": "Feltre",
-  "place": "Galleria Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un lavoro che ci fa conoscere la forza, la tenacia e la determinazione delle donne della montagna veneta, soprattutto nell'evoluzione del mondo femminile di fine Ottocento e primi Novecento, che da un"
- },
- {
-  "title": "Laboratorio creativo di Natale",
-  "date": "2026-12-18T18:30:00",
-  "town": "Feltre",
-  "place": "Bar Selbareg",
-  "reason": "nessuna categoria",
-  "desc": " Per bambini dai 4 anni in su"
- },
- {
-  "title": "Presentazione libro \"Il Cristo Pensante\"",
-  "date": "2026-12-18T20:30:00",
-  "town": "Fonzaso",
-  "place": "sala del Municipio",
-  "reason": "nessuna categoria",
-  "desc": "Il Cristo pensante delle Dolomiti: una storia di montagna, bellezza e riflessione.Pino Dellasega ospite a Fonzaso per presentare il suo nuovo libro \"Il Cristo pensante 2333. Il segreto e la storia\".Ci"
- },
- {
-  "title": "Sulle tracce di San Francesco",
-  "date": "2026-12-18T20:30:00",
-  "town": "Cesiomaggiore",
-  "place": "Sala riunioni - Biblioteca Comunale",
-  "reason": "nessuna categoria",
-  "desc": "La Biblioteca comunale di Cesiomaggiore propone la presentazione del recentissimo libro di don Claudio Centa sulle più antiche comunità francescane presenti nella nostra provincia: Belluno (1232) e Fe"
- },
- {
-  "title": "Sisko e Nena Trentin",
-  "date": "2026-12-18T21:00:00",
-  "town": "Feltre",
-  "place": "El Cantonet",
-  "reason": "nessuna categoria",
-  "desc": "Se la vostra idea di serata natalizia ideale prevede divano, copertina e l'ennesima replica di \"Una poltrona per due\" noi vi facciamo alzare le chiappe! Venerdì 18 dicembre tornano Sisko & Nena per un"
- },
- {
   "title": "Natale a Feltre",
   "date": "2026-12-19T00:00:00",
   "town": "Feltre",
   "place": "vie del centro",
   "reason": "nessuna categoria",
   "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
+ },
+ {
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-19T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
+  "reason": "nessuna categoria",
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
   "title": "Natale nel Borgo",
@@ -144,12 +32,12 @@
   "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
  },
  {
-  "title": "Natale Solidale",
+  "title": "Dalle viscere della Terra.",
   "date": "2026-12-19T09:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
   "reason": "nessuna categoria",
-  "desc": "Il \"Natale solidale\" è l'appuntamento tradizionale del periodo che precede il Natale, per il sostegno e la promozione delle associazioni che operano sul territorio nell'ambito del volontariato e della"
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
  },
  {
   "title": "Pasticci natalizi",
@@ -160,6 +48,22 @@
   "desc": "Giornata dedicata alla cucina e alle tradizioni natalizie! Insieme a Enrico, chef di LupoLuf, i bambini si divertiranno a preparare e decorare dolci di Natale, imparando nuove ricette e confezionando "
  },
  {
+  "title": "Natale a Belluno",
+  "date": "2026-12-19T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-19T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
   "title": "Dimostrazione di hockey su ghiaccio",
   "date": "2026-12-19T10:00:00",
   "town": "Belluno",
@@ -168,12 +72,28 @@
   "desc": "Sabato 19 dicembre alle ore 10, in Piazza dei Martiri, appuntamento alla pista di pattinaggio per una dimostrazione di hockey su ghiaccio.Tutti i bambini che sanno pattinare possono provare l’hockey s"
  },
  {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-19T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
   "title": "Casartigiani Belluno Dolomiti",
   "date": "2026-12-19T10:30:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-19T14:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Filò a Seravella",
@@ -294,6 +214,14 @@
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Domenica 20 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio "
+ },
+ {
+  "title": "Natale a Trichiana",
+  "date": "2026-12-20T20:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Trichiana",
+  "reason": "nessuna categoria",
+  "desc": "Gli eventi del Natale a Trichiana. Candlelight domenica 20 alle 20:00 nella chiesa arcipretale con Silvia Smaniotto, Andrea De Nardi e Francesca Baldo. Prenotazione obbligatoria Costruisci il tuo Grin"
  },
  {
   "title": "(S)parliamo di psicologia",
@@ -488,6 +416,14 @@
   "desc": " Calendario ricchissimo con la Pro Loco Fonzaso APS"
  },
  {
+  "title": "Attenti al libro!",
+  "date": "2027-01-08T17:00:00",
+  "town": "Belluno",
+  "place": "Biblioteca Civica di Palazzo Crepadona",
+  "reason": "nessuna categoria",
+  "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
+ },
+ {
   "title": "Madre per sempre",
   "date": "2027-01-13T20:45:00",
   "town": "Belluno",
@@ -560,6 +496,14 @@
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
+  "title": "Un uomo di poche parole",
+  "date": "2027-01-30T17:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Ex chiesa di san pietro",
+  "reason": "nessuna categoria",
+  "desc": "Presentazione del libro di Carlo Greppi \"Un uomo di poche parole - storia di Lorenzo che salvò Primo\" Storia di Lorenzo che salvò Primo"
+ },
+ {
   "title": "Luna e Zenzero",
   "date": "2027-01-30T18:00:00",
   "town": "Ponte nelle Alpi",
@@ -576,22 +520,6 @@
   "desc": "Domenica 31 gennaio alle ore 17:00 si terrà lo spettacolo \"Piccoli principi e principesse\", presso il Teatro Comunale Dino Buzzati. Con la delicatezza propria di Silvano Antonelli, questo spettacolo, "
  },
  {
-  "title": "Uno nessuno centomila",
-  "date": "2027-02-04T20:30:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Giovedì 4 febbraio alle ore 20:30 si terrà lo spettacolo \"Uno nessuno centomila\", presso il Teatro Comunale Dino Buzzati. Ironico, grottesco, capace di mettere in crisi la società borghese del primo N"
- },
- {
-  "title": "Katia Follesa in \"No vabbè, mi adoro\"",
-  "date": "2027-02-05T20:30:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Venerdì 5 marzo alle ore 20:30 si terrà lo spettacolo comico \"Katia Follesa in No vabbè, mi adoro\", presso il Teatro Comunale Dino Buzzati. Nel 2026 Katia Follesa torna a teatro con un nuovo, irresist"
- },
- {
   "title": "Asteroide",
   "date": "2027-02-11T21:00:00",
   "town": "Belluno",
@@ -606,14 +534,6 @@
   "place": "Piccolo Teatro G. Pierobon",
   "reason": "nessuna categoria",
   "desc": "Sabato 13 febbraio alle ore 18:00 si terrà lo spettacolo \"Appeso ad un filo\", presso il presso il Piccolo Teatro G. Pierobon di Paiane (Ponte nelle Alpi). Sette marionette prendono vita e raccontano s"
- },
- {
-  "title": "Matteo Sinatti - Come rialzarsi e tornare a sorridere",
-  "date": "2027-02-13T20:30:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 13 febbraio alle ore 20:30 si terrà lo spettacolo \"Come rialzarsi e tornare a sorridere\" con Matteo Sinatti, presso il Teatro Comunale Dino Buzzati. Perdersi è un imprevisto. Ritrovarsi è una s"
  },
  {
   "title": "La moglie fantasma",
@@ -670,6 +590,14 @@
   "place": "Locanda Valmorel",
   "reason": "nessuna categoria",
   "desc": "Locanda Valmorel organizza \"Incontra il produttore\", un appuntamento mensile dedicato alle realtà che coltivano, allevano e producono nel territorio. Ogni serata nasce attorno a un produttore diverso "
+ },
+ {
+  "title": "Katia Follesa in \"No vabbè, mi adoro\"",
+  "date": "2027-03-05T20:30:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Venerdì 5 marzo alle ore 20:30 si terrà lo spettacolo comico \"Katia Follesa in No vabbè, mi adoro\", presso il Teatro Comunale Dino Buzzati. Nel 2026 Katia Follesa torna a teatro con un nuovo, irresist"
  },
  {
   "title": "Il Lago dei Cigni",
@@ -766,6 +694,14 @@
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Lunedì 5 aprile alle ore 21:00 si terrà lo spettacolo \"Due ore d'aria\", presso il Teatro Comunale Dino Buzzati. In Due ore d’aria, Nonna Marisa ripercorre il suo passato per cercare di capire il prese"
+ },
+ {
+  "title": "Uno nessuno centomila",
+  "date": "2027-04-09T20:30:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Venerdì 9 aprile alle ore 20:30 si terrà lo spettacolo \"Uno nessuno centomila\", presso il Teatro Comunale Dino Buzzati. Ironico, grottesco, capace di mettere in crisi la società borghese del primo Nov"
  },
  {
   "title": "Nicola Donti - L'ora di recupero",
