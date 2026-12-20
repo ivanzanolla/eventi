@@ -1,171 +1,19 @@
 [
  {
-  "title": "Natale a Feltre",
-  "date": "2026-12-19T00:00:00",
-  "town": "Feltre",
-  "place": "vie del centro",
-  "reason": "nessuna categoria",
-  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
- },
- {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-19T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
-  "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
   "title": "Natale nel Borgo",
-  "date": "2026-12-19T00:00:00",
+  "date": "2026-12-20T00:00:00",
   "town": "Borgo Valbelluna",
   "place": "Piazza Papa Luciani 3 - Mel",
   "reason": "nessuna categoria",
   "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
  },
  {
-  "title": "Il villaggio che accende il Natale",
-  "date": "2026-12-19T00:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "loc. Colderù",
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-20T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
   "reason": "nessuna categoria",
-  "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2026-12-19T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Pasticci natalizi",
-  "date": "2026-12-19T09:30:00",
-  "town": "Seren del Grappa",
-  "place": "Casel di Seren",
-  "reason": "nessuna categoria",
-  "desc": "Giornata dedicata alla cucina e alle tradizioni natalizie! Insieme a Enrico, chef di LupoLuf, i bambini si divertiranno a preparare e decorare dolci di Natale, imparando nuove ricette e confezionando "
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-19T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-19T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Dimostrazione di hockey su ghiaccio",
-  "date": "2026-12-19T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 19 dicembre alle ore 10, in Piazza dei Martiri, appuntamento alla pista di pattinaggio per una dimostrazione di hockey su ghiaccio.Tutti i bambini che sanno pattinare possono provare l’hockey s"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-19T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-19T10:30:00",
-  "town": "Belluno",
-  "place": "Urban Hub",
-  "reason": "nessuna categoria",
-  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Casa di Babbo Natale",
-  "date": "2026-12-19T14:00:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
- },
- {
-  "title": "Filò a Seravella",
-  "date": "2026-12-19T15:00:00",
-  "town": "Cesiomaggiore",
-  "place": "museo etnografico di Seravella",
-  "reason": "nessuna categoria",
-  "desc": "Porta con te il tuo lavoro a maglia, ma anche ricamo o uncinetto Il filò si tinge di rosso per festeggiare l'arrivo del Natale"
- },
- {
-  "title": "Scacchi: scopri e sfida – Circolo Scacchi Alpago",
-  "date": "2026-12-19T16:00:00",
-  "town": "Tambre",
-  "place": "Saletta Scacchi – piano terra del Centro Sociale d",
-  "reason": "nessuna categoria",
-  "desc": "“Scacchi: scopri e sfida – facciamo la mossa giusta”: il Circolo Scacchi Alpago, di nuova costituzione da gennaio 2026, propone una serie di aperture presso la Saletta Scacchi al piano terra del Centr"
- },
- {
-  "title": "La montagna in un clima che cambia",
-  "date": "2026-12-19T17:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 19 dicembre 2026, alle ore 17.00, presso la Sala conferenze del Museo Diocesano di Feltre si terrà la conferenza dal titolo “La montagna in un clima che cambia”, a cura del professor Carlo Barb"
- },
- {
-  "title": "Sfumature di croste",
-  "date": "2026-12-19T17:30:00",
-  "town": "Borgo Valbelluna",
-  "place": "Antica Locanda Cappello",
-  "reason": "nessuna categoria",
-  "desc": "Degustazione di Formaggi e Vini del Borgo guidata dai Maestri Assaggiatori ONAF A seguire un primo piatto e dolce in compagnia. Prenotazione obbligatoria Locanda Cappello · 0437 753651 Cristina ONAF B"
- },
- {
-  "title": "Ho conosciuto Kurt Cobain",
-  "date": "2026-12-19T19:00:00",
-  "town": "Belluno",
-  "place": "Studio SlowMachine",
-  "reason": "nessuna categoria",
-  "desc": "Per l'ultimo appuntamento del festival Vertigini 2026, lo Studio SlowMachine di Belluno ospita Paolo Maoret e Marco Degli Esposti, autori del podcast narrativo in sette puntate \"Ho conosciuto Kurt Cob"
- },
- {
-  "title": "La Sena viva",
-  "date": "2026-12-19T20:00:00",
-  "town": "Feltre",
-  "place": "Teatro della Sena",
-  "reason": "nessuna categoria",
-  "desc": "Il Teatro de la Sena di Feltre torna ad alzare il sipario con La Sena Viva, una stagione teatrale nata dalla collaborazione tra il Comune di Feltre e la Fondazione Teatro Stabile del Veneto – Teatro N"
- },
- {
-  "title": "Fratello sole - sorella luna: aspettando il Natale",
-  "date": "2026-12-19T20:00:00",
-  "town": "Sovramonte",
-  "place": "Chiesa Arcipretale di Servo",
-  "reason": "nessuna categoria",
-  "desc": "Sono passati 800 anni dalla morte del poverello di Assisi, ma il suo messaggio e il suo spirito accompagnano ancora oggi i nostri passi.Nella suggestiva cornice della piazzetta della Pieve di Servo e "
- },
- {
-  "title": "Premio La Penna Alpina per la nostra Montagna",
-  "date": "2026-12-19T20:30:00",
-  "town": "Feltre",
-  "place": "Auditorium Canossiano",
-  "reason": "nessuna categoria",
-  "desc": "Riconoscimento a livello provinciale che gli Alpini feltrini vogliono assegnare a singole persone, associazioni, istituzioni ed enti per azioni altamente meritorie Gli auguri di Natale con il gruppo S"
- },
- {
-  "title": "Il cielo ai tempi di Gesù: la volta celeste di duemila anni fa",
-  "date": "2026-12-19T21:00:00",
-  "town": "Feltre",
-  "place": "Centro Astronomico di Arson",
-  "reason": "nessuna categoria",
-  "desc": "Immaginare il cielo ai tempi di Gesù significa compiere un viaggio indietro nel tempo di circa duemila anni, in un’epoca in cui la notte non era illuminata dalle città, le strade erano immerse nell’os"
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
   "title": "Ai piedi di Col Galina",
@@ -176,6 +24,14 @@
   "desc": "AI PIEDI DEL COL GALINA – ciaspolata giornaliera Una bella ciaspolata tra boschi fatati dove la fauna, anche se inverno, è in piena attività. Un contesto geologico di unico fascino, tra storie di vulc"
  },
  {
+  "title": "Dalle viscere della Terra.",
+  "date": "2026-12-20T09:00:00",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
+  "reason": "nessuna categoria",
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
+ },
+ {
   "title": "Il Tempo del Silenzio sulle rive del lago di Cavazzo (UD)",
   "date": "2026-12-20T09:50:00",
   "town": "Limana",
@@ -184,12 +40,36 @@
   "desc": "IL TEMPO DEL SILENZIO: FOREST BATHING AL LAGO DI CAVAZZO – escursione al mattino Un'esperienza speciale di Forest Bathing sulle rive del Lago di Cavazzo, il più esteso lago naturale del Friuli Venezia"
  },
  {
-  "title": "Mercatini di Natale a Pedavena",
+  "title": "L'architettura svelata. Giuseppe Segusini",
   "date": "2026-12-20T10:00:00",
-  "town": "Pedavena",
-  "place": "Birreria Pedavena",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
-  "desc": "Pedavena diventa un luogo magico e incantato dove si può ammirare, respirare e godere appieno il calore e l’autentico spirito che precedono l’arrivo del 25 dicembre sulle incantevoli Dolomiti Bellunes"
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-20T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-20T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-20T14:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Natale a Celarda",
@@ -200,12 +80,28 @@
   "desc": "Laboratorio di Natale per bambiniPer concludere brulè, cioccolata calda e panettone per tutti! Laboratorio di Natale per bambini"
  },
  {
+  "title": "Natale a Feltre",
+  "date": "2026-12-20T15:00:00",
+  "town": "Feltre",
+  "place": "vie del centro",
+  "reason": "nessuna categoria",
+  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
+ },
+ {
   "title": "Il canto di Natale",
   "date": "2026-12-20T16:00:00",
   "town": "Borgo Valbelluna",
   "place": "Sala degli Affreschi",
   "reason": "nessuna categoria",
   "desc": "“Il canto di Natale” è uno spettacolo della Compagnia Carro Navalis. Tratto dal libro di Dickens e grazie al linguaggio che riprende la tradizione (anche veneta), grazie ai numerosi oggetti scenici e "
+ },
+ {
+  "title": "Casartigiani Belluno Dolomiti",
+  "date": "2026-12-20T17:00:00",
+  "town": "Belluno",
+  "place": "Urban Hub",
+  "reason": "nessuna categoria",
+  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
  },
  {
   "title": "Giocoleria LED",
@@ -238,6 +134,14 @@
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Domenica 20 dicembre alle ore 20:45 si terrà lo spettacolo \"Tre variazioni della vita\", della 50^ Stagione di Prosa al Teatro Comunale Dino Buzzati. Una serata tra amici… o forse no. L’astrofisico Hen"
+ },
+ {
+  "title": "Il Natale a villa Zasso",
+  "date": "2026-12-22T17:30:00",
+  "town": "Sospirolo",
+  "place": "villa Zasso",
+  "reason": "nessuna categoria",
+  "desc": "La manifestazione, promossa da Corrado Zasso, Attilia Troian e Mauro Bianchet, gode del patrocinio del Comune di Sospirolo e della Pro Loco Monti del Sole, si svolgerà nella splendida cornice di Villa"
  },
  {
   "title": "CABSTMAS",
@@ -312,6 +216,14 @@
   "desc": "Sabato 26 dicembre dalle 14:30, tra i mercatini di Natale e il laboratorio degli elfi \"Venite a conoscere gli Alpaca\" con Alpaca Dream.Troverete prodotti artigianali in fibra di alpaca, perfetti per i"
  },
  {
+  "title": "Il volo dei Babbi Natali",
+  "date": "2026-12-27T14:00:00",
+  "town": "Pedavena",
+  "place": "imp.sportivi Boscherai",
+  "reason": "nessuna categoria",
+  "desc": " Il cielo colorato di rosso con i Babbi Natali"
+ },
+ {
   "title": "Voilà Natale",
   "date": "2026-12-27T15:30:00",
   "town": "Feltre",
@@ -368,12 +280,36 @@
   "desc": "Voce, chitarra e una scaletta che pesca a piene mani dai più grandi successi pop rock italiani e stranieri. Mercoledì 30 dicembre al Cantonet ci saranno VDZ Set Acustico: la nostra risposta a quel lim"
  },
  {
+  "title": "Capodanno camminando",
+  "date": "2026-12-31T15:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Rifugio Pranolz",
+  "reason": "nessuna categoria",
+  "desc": "Il 31 dicembre ti aspettiamo al Rifugio Pranolz per salutare il 2026 con una camminata nella natura, accompagnati da una Guida AMM.Percorreremo il giro di Cavernere, un itinerario facile di circa 7 km"
+ },
+ {
   "title": "Grande festa di Capodanno",
   "date": "2026-12-31T21:00:00",
   "town": "Belluno",
   "place": "Ristoro Campo Scuola Nevegal",
   "reason": "nessuna categoria",
   "desc": "Anche quest’anno… il Capodanno è al Ristoro Campo Scuola Nevegal! La serata, in programma dalle 21.00 alle 5.00, proporrà DJ set, musica, food no-stop per iniziare il nuovo anno con la giusta energia."
+ },
+ {
+  "title": "Capodanno sotto le stelle",
+  "date": "2026-12-31T22:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Rifugio Pranolz",
+  "reason": "nessuna categoria",
+  "desc": "E se quest'anno il conto alla rovescia lo facessimo sotto le stelle?Niente locali affollati: per salutare il 2026 ti proponiamo una camminata notturna tra i panorami che circondano il Rifugio Pranolz."
+ },
+ {
+  "title": "Chi non cammina il primo dell'anno, non cammina tutto l'anno!",
+  "date": "2027-01-01T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Partenza dal Rifugio Pranolz",
+  "reason": "nessuna categoria",
+  "desc": "Un percorso facile di circa 7 km, adatto anche a chi vuole iniziare l'anno con una bella passeggiata all'aria aperta.E una volta tornati al rifugio, ci scalderemo con un aperitivo caldo! 1° gennaio | "
  },
  {
   "title": "Torneo di calcio a 5",
@@ -390,6 +326,14 @@
   "place": "Sala Teatro Rasai",
   "reason": "nessuna categoria",
   "desc": "Ricco programma di appuntamenti previsti per la stagione teatrale 2026/2027 di Rasai. Si inizia con la rassegna Domenica a teatro!: per tutte le domeniche del mese di novembre, quattro serate con ingr"
+ },
+ {
+  "title": "Il villaggio che accende il Natale",
+  "date": "2027-01-03T00:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "loc. Colderù",
+  "reason": "nessuna categoria",
+  "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
  },
  {
   "title": "Ritrovarsi con l'Auser",
@@ -480,14 +424,6 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
- },
- {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
@@ -496,12 +432,20 @@
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
   "title": "Un uomo di poche parole",
   "date": "2027-01-30T17:30:00",
   "town": "Borgo Valbelluna",
   "place": "Ex chiesa di san pietro",
   "reason": "nessuna categoria",
-  "desc": "Presentazione del libro di Carlo Greppi \"Un uomo di poche parole - storia di Lorenzo che salvò Primo\" Storia di Lorenzo che salvò Primo"
+  "desc": "Presentazione del libro di Carlo Greppi \"Un uomo di poche parole - storia di Lorenzo che salvò Primo\" per la Giornata della Memoria Storia di Lorenzo che salvò Primo"
  },
  {
   "title": "Luna e Zenzero",
@@ -510,6 +454,14 @@
   "place": "Piccolo Teatro G. Pierobon",
   "reason": "nessuna categoria",
   "desc": "Sabato 30 gennaio alle ore 18:00 si terrà lo spettacolo \"Luna e Zenzero\", presso il presso il Piccolo Teatro G. Pierobon di Paiane (Ponte nelle Alpi). Luna e Zenzero sono due coniglietti amici da semp"
+ },
+ {
+  "title": "La Sena viva",
+  "date": "2027-01-30T20:00:00",
+  "town": "Feltre",
+  "place": "Teatro della Sena",
+  "reason": "nessuna categoria",
+  "desc": "Il Teatro de la Sena di Feltre torna ad alzare il sipario con La Sena Viva, una stagione teatrale nata dalla collaborazione tra il Comune di Feltre e la Fondazione Teatro Stabile del Veneto – Teatro N"
  },
  {
   "title": "Piccoli principi e principesse",
