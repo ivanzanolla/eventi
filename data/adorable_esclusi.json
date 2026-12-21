@@ -1,55 +1,15 @@
 [
  {
-  "title": "Natale nel Borgo",
-  "date": "2026-12-20T00:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Piazza Papa Luciani 3 - Mel",
-  "reason": "nessuna categoria",
-  "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
- },
- {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-20T00:00:00",
+  "date": "2026-12-21T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
-  "title": "Ai piedi di Col Galina",
-  "date": "2026-12-20T09:00:00",
-  "town": "Limana",
-  "place": "Piazza a Caprile",
-  "reason": "nessuna categoria",
-  "desc": "AI PIEDI DEL COL GALINA – ciaspolata giornaliera Una bella ciaspolata tra boschi fatati dove la fauna, anche se inverno, è in piena attività. Un contesto geologico di unico fascino, tra storie di vulc"
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2026-12-20T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Il Tempo del Silenzio sulle rive del lago di Cavazzo (UD)",
-  "date": "2026-12-20T09:50:00",
-  "town": "Limana",
-  "place": "Pizzeria alla Darsena di Alesso (UD)",
-  "reason": "nessuna categoria",
-  "desc": "IL TEMPO DEL SILENZIO: FOREST BATHING AL LAGO DI CAVAZZO – escursione al mattino Un'esperienza speciale di Forest Bathing sulle rive del Lago di Cavazzo, il più esteso lago naturale del Friuli Venezia"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-20T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
   "title": "Natale a Belluno",
-  "date": "2026-12-20T10:00:00",
+  "date": "2026-12-21T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
@@ -57,7 +17,7 @@
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-20T10:00:00",
+  "date": "2026-12-21T10:00:00",
   "town": "Borgo Valbelluna",
   "place": "Col e Pagogna",
   "reason": "nessuna categoria",
@@ -65,75 +25,19 @@
  },
  {
   "title": "Casa di Babbo Natale",
-  "date": "2026-12-20T14:00:00",
+  "date": "2026-12-21T16:00:00",
   "town": "Longarone",
   "place": "Centro Culturale Ferruccio Parri",
   "reason": "nessuna categoria",
   "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
-  "title": "Natale a Celarda",
-  "date": "2026-12-20T14:30:00",
-  "town": "Feltre",
-  "place": "Casel di Celarda",
-  "reason": "nessuna categoria",
-  "desc": "Laboratorio di Natale per bambiniPer concludere brulè, cioccolata calda e panettone per tutti! Laboratorio di Natale per bambini"
- },
- {
-  "title": "Natale a Feltre",
-  "date": "2026-12-20T15:00:00",
-  "town": "Feltre",
-  "place": "vie del centro",
-  "reason": "nessuna categoria",
-  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
- },
- {
-  "title": "Il canto di Natale",
-  "date": "2026-12-20T16:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Sala degli Affreschi",
-  "reason": "nessuna categoria",
-  "desc": "“Il canto di Natale” è uno spettacolo della Compagnia Carro Navalis. Tratto dal libro di Dickens e grazie al linguaggio che riprende la tradizione (anche veneta), grazie ai numerosi oggetti scenici e "
- },
- {
   "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-20T17:00:00",
+  "date": "2026-12-22T10:00:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Giocoleria LED",
-  "date": "2026-12-20T17:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Domenica 20 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio "
- },
- {
-  "title": "Natale a Trichiana",
-  "date": "2026-12-20T20:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Trichiana",
-  "reason": "nessuna categoria",
-  "desc": "Gli eventi del Natale a Trichiana. Candlelight domenica 20 alle 20:00 nella chiesa arcipretale con Silvia Smaniotto, Andrea De Nardi e Francesca Baldo. Prenotazione obbligatoria Costruisci il tuo Grin"
- },
- {
-  "title": "(S)parliamo di psicologia",
-  "date": "2026-12-20T20:30:00",
-  "town": "Santa Giustina",
-  "place": "centro culturale",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 21 Novembre ore 20:30 1° INCONTRO - UNA BUSSOLA PSICOLOGICA. Conoscere i servizi e il ruolo dei diversi professionisti per orientarsi. Faremo chiarezza sulle diverse figure professionali e sui "
- },
- {
-  "title": "Tre variazioni della vita",
-  "date": "2026-12-20T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Domenica 20 dicembre alle ore 20:45 si terrà lo spettacolo \"Tre variazioni della vita\", della 50^ Stagione di Prosa al Teatro Comunale Dino Buzzati. Una serata tra amici… o forse no. L’astrofisico Hen"
  },
  {
   "title": "Il Natale a villa Zasso",
@@ -150,6 +54,14 @@
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Martedì 22 dicembre alle 20:30, al Teatro Dino Buzzati di Belluno, va in scena il tredicesimo CABstMas: uno show completamente nuovo, montato in due mesi di prove, risate e fatica condivisa. \"Quando i"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-23T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
  },
  {
   "title": "Connecting Beings",
@@ -174,6 +86,22 @@
   "place": "El Cantonet",
   "reason": "nessuna categoria",
   "desc": "Mettetevi l'anima in pace il 23 dicembre torna l'unico evento capace di rovinare la reputazione di chiunque: il Christmas Party del Cantonet e, con lui, il leggendario contest \"Il maglione più brutto\""
+ },
+ {
+  "title": "Natale a Feltre",
+  "date": "2026-12-24T00:00:00",
+  "town": "Feltre",
+  "place": "vie del centro",
+  "reason": "nessuna categoria",
+  "desc": "29 novembre: Accensione luminarie tra le vie del centro e albero di Natale in centro storico 5 dicembre: Inaugurazione del Villaggio di Natale e delle proiezioni in città 6 dicembre: Sfilata Aquilotti"
+ },
+ {
+  "title": "Natale nel Borgo",
+  "date": "2026-12-24T00:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Piazza Papa Luciani 3 - Mel",
+  "reason": "nessuna categoria",
+  "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
  },
  {
   "title": "Natale sotto Scacco",
@@ -208,6 +136,14 @@
   "desc": "Giovedì 24 dicembre alle ore 17, in Piazza dei Martiri, arriva lui, Babbo Natale! Babbo Natale farà il suo ingresso al Villaggio di Natale, pronto ad accogliere grandi e piccini con un sorriso, tanta "
  },
  {
+  "title": "Dalle viscere della Terra.",
+  "date": "2026-12-25T09:00:00",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
+  "reason": "nessuna categoria",
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
+ },
+ {
   "title": "Venite a conoscere gli Alpaca",
   "date": "2026-12-26T14:30:00",
   "town": "Belluno",
@@ -222,6 +158,14 @@
   "place": "imp.sportivi Boscherai",
   "reason": "nessuna categoria",
   "desc": " Il cielo colorato di rosso con i Babbi Natali"
+ },
+ {
+  "title": "Natale a Trichiana",
+  "date": "2026-12-27T14:30:00",
+  "town": "Borgo Valbelluna",
+  "place": "Trichiana",
+  "reason": "nessuna categoria",
+  "desc": "Gli eventi del Natale a Trichiana. Candlelight domenica 20 alle 20:00 nella chiesa arcipretale con Silvia Smaniotto, Andrea De Nardi e Francesca Baldo. Prenotazione obbligatoria Costruisci il tuo Grin"
  },
  {
   "title": "Voilà Natale",
@@ -320,6 +264,14 @@
   "desc": "Torneo di calcio a 5 presso la palestra comunale di LamonIscrizioni entro il 30/12Iscrizione squadra: 120 euro Memorial Daniel Tollardo"
  },
  {
+  "title": "Il Piccolo Principe",
+  "date": "2027-01-02T17:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 2 gennaio alle ore 17, in Piazza dei Martiri, appuntamento con Il Raccontasogni per una lettura animata de \"Il Piccolo Principe\". L'evento è inserito nel Natale a Belluno, con il Villaggio di N"
+ },
+ {
   "title": "Stagione teatrale 2026/27 - Sala Teatro Rasai",
   "date": "2027-01-02T20:45:00",
   "town": "Seren del Grappa",
@@ -336,12 +288,28 @@
   "desc": "L'atmosfera natalizia, la vera magia fatta di attesa e meraviglia, rischia di affievolirsi, soprattutto agli occhi dei più piccoli. Per questo nasce il progetto \"Colderù: Il Villaggio che Accende il N"
  },
  {
+  "title": "Escape room per bambini",
+  "date": "2027-01-03T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Domenica 3 gennaio, tra le vie del centro, tutti i bambini sono chiamati a partecipare al gioco interattivo \"Escape room\".Gioco di enigmi per bambini e ragazzi dai 6 ai 12 anni. Due turni dispnibili: "
+ },
+ {
   "title": "Ritrovarsi con l'Auser",
   "date": "2027-01-03T14:00:00",
   "town": "Pedavena",
   "place": "Sede Auser",
   "reason": "nessuna categoria",
   "desc": "Da dicembre 2026 a marzo 2027 l’amministrazione comunale in collaborazione con l'Auser propone a Pedavena \"Ritrovarsi con l'Auser\", un ciclo di quattro incontri per pensare, condividere e crescere ins"
+ },
+ {
+  "title": "Giocoleria LED",
+  "date": "2027-01-04T17:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Lunedì 4 gennaio alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio di N"
  },
  {
   "title": "Cena Potteriana",
@@ -358,6 +326,14 @@
   "place": "Centro di Fonzaso",
   "reason": "nessuna categoria",
   "desc": " Calendario ricchissimo con la Pro Loco Fonzaso APS"
+ },
+ {
+  "title": "La Befana del Vigile",
+  "date": "2027-01-06T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Mercoledì 6 gennaio si terrà il tradizionale evento La Befana del Vigile presso Piazza dei Martiri, a cura del Comune di Belluno e del Circolo Bellunese Auto Moto d'epoca Berto Gidoni.Evento in aggior"
  },
  {
   "title": "Attenti al libro!",
@@ -424,6 +400,14 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
@@ -432,12 +416,12 @@
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
+  "title": "(S)parliamo di psicologia",
+  "date": "2027-01-24T18:00:00",
+  "town": "Santa Giustina",
+  "place": "centro culturale",
   "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+  "desc": "Sabato 21 Novembre ore 20:30 1° INCONTRO - UNA BUSSOLA PSICOLOGICA. Conoscere i servizi e il ruolo dei diversi professionisti per orientarsi. Faremo chiarezza sulle diverse figure professionali e sui "
  },
  {
   "title": "Un uomo di poche parole",
