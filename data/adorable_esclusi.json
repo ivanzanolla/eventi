@@ -1,35 +1,11 @@
 [
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-21T00:00:00",
+  "date": "2026-12-22T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-21T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-21T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Casa di Babbo Natale",
-  "date": "2026-12-21T16:00:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
@@ -38,6 +14,30 @@
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-22T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-22T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-22T16:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Il Natale a villa Zasso",
@@ -312,6 +312,14 @@
   "desc": "Lunedì 4 gennaio alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio di N"
  },
  {
+  "title": "Concorso la Befana più originale",
+  "date": "2027-01-05T17:00:00",
+  "town": "Arsiè",
+  "place": "Lago del Corlo - percorso accessibile",
+  "reason": "nessuna categoria",
+  "desc": "Partecipazione: aperta a uomini e donne maggiorenni, con l'obbligo di presentarsi già vestiti a tema e in anonimato.Premio: la Befana giudicata più originale consegnerà le calze ai bambini il pomerigg"
+ },
+ {
   "title": "Cena Potteriana",
   "date": "2027-01-05T20:00:00",
   "town": "Borgo Valbelluna",
@@ -400,20 +408,20 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tape - La registrazione",
-  "date": "2027-01-23T20:45:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
- },
- {
   "title": "Tinnifoli ottobre 2026-febbraio 2027",
   "date": "2027-01-23T20:45:00",
   "town": "Feltre",
   "place": "Auditorium Canossiano",
   "reason": "nessuna categoria",
   "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
+ },
+ {
+  "title": "Tape - La registrazione",
+  "date": "2027-01-23T20:45:00",
+  "town": "Belluno",
+  "place": "Teatro Comunale Dino Buzzati",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
  },
  {
   "title": "(S)parliamo di psicologia",
