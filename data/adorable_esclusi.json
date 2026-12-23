@@ -1,7 +1,7 @@
 [
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-22T00:00:00",
+  "date": "2026-12-23T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
@@ -9,51 +9,11 @@
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-22T10:00:00",
+  "date": "2026-12-23T10:00:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-22T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-22T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Casa di Babbo Natale",
-  "date": "2026-12-22T16:00:00",
-  "town": "Longarone",
-  "place": "Centro Culturale Ferruccio Parri",
-  "reason": "nessuna categoria",
-  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
- },
- {
-  "title": "Il Natale a villa Zasso",
-  "date": "2026-12-22T17:30:00",
-  "town": "Sospirolo",
-  "place": "villa Zasso",
-  "reason": "nessuna categoria",
-  "desc": "La manifestazione, promossa da Corrado Zasso, Attilia Troian e Mauro Bianchet, gode del patrocinio del Comune di Sospirolo e della Pro Loco Monti del Sole, si svolgerà nella splendida cornice di Villa"
- },
- {
-  "title": "CABSTMAS",
-  "date": "2026-12-22T20:30:00",
-  "town": "Belluno",
-  "place": "Teatro Comunale Dino Buzzati",
-  "reason": "nessuna categoria",
-  "desc": "Martedì 22 dicembre alle 20:30, al Teatro Dino Buzzati di Belluno, va in scena il tredicesimo CABstMas: uno show completamente nuovo, montato in due mesi di prove, risate e fatica condivisa. \"Quando i"
  },
  {
   "title": "L'architettura svelata. Giuseppe Segusini",
@@ -62,6 +22,30 @@
   "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
   "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-23T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-23T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
+  "title": "Casa di Babbo Natale",
+  "date": "2026-12-23T16:00:00",
+  "town": "Longarone",
+  "place": "Centro Culturale Ferruccio Parri",
+  "reason": "nessuna categoria",
+  "desc": "La Casa di Babbo Natale torna a Longarone per accompagnare grandi e piccini nell'atmosfera delle festività natalizie, con un programma di iniziative pensate per coinvolgere tutta la famiglia. Per l'oc"
  },
  {
   "title": "Connecting Beings",
@@ -102,6 +86,14 @@
   "place": "Piazza Papa Luciani 3 - Mel",
   "reason": "nessuna categoria",
   "desc": "Grazie all’iniziativa “Natale nel Borgo”, il villaggio natalizio ideato dall’Associazione Mele a Mel APS con il sostegno dell’Amministrazione Comunale di Borgo Valbelluna, Mel si risveglia sotto una n"
+ },
+ {
+  "title": "Speciale vacanze di Natale con il Mazarol",
+  "date": "2026-12-24T00:00:00",
+  "town": "Limana",
+  "place": "Dolomiti Bellunesi",
+  "reason": "nessuna categoria",
+  "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
  },
  {
   "title": "Natale sotto Scacco",
@@ -315,7 +307,7 @@
   "title": "Concorso la Befana più originale",
   "date": "2027-01-05T17:00:00",
   "town": "Arsiè",
-  "place": "Lago del Corlo - percorso accessibile",
+  "place": "Lago del CPiazza",
   "reason": "nessuna categoria",
   "desc": "Partecipazione: aperta a uomini e donne maggiorenni, con l'obbligo di presentarsi già vestiti a tema e in anonimato.Premio: la Befana giudicata più originale consegnerà le calze ai bambini il pomerigg"
  },
