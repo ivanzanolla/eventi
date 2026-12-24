@@ -1,19 +1,17 @@
 {
-"generated": "2026-12-23T12:31+01:00",
+"generated": "2026-12-24T12:31+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": false,
-"count": 0,
-"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
-"stale": 29
+"ok": true,
+"count": 45
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 46
+"count": 45
 },
 {
 "name": "Dolomiti Prealpi",
@@ -25,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 61
+"count": 68
 },
 {
 "name": "il Tacco di Bacco",
@@ -369,176 +367,6 @@
 "id": "4588f64555"
 },
 {
-"title": "Dicembre al museo",
-"cat": "visite",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/5bf4e5aa-006e-4e3a-b925-b090b1e7ca6e/dicembre-al-museo",
-"src": "Adorable Belluno",
-"time": "15:30",
-"venue": "Museo Civico Archeologico",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/29c1caed-d46e-491f-97a1-0635d2f2918d/54/museo_civico_archeologico.jpg",
-"more": 1,
-"id": "7ddb6e131e"
-},
-{
-"title": "Cometa del Mondo",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
-"src": "Adorable Belluno",
-"end": "2027-02-20",
-"venue": "Museo dei sogni, memoria, coscienza e presepi",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "1508e86252"
-},
-{
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "627448cda9"
-},
-{
-"title": "Equilibri & montagne",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "Palazzo delle Contesse",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
-"id": "dd8b6d15e4"
-},
-{
-"title": "Il pittore e la città. Sebastiano Ricci a Belluno",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/635b36ab-2c03-4b8b-ba49-d41162a56459/il-pittore-e-la-citta--sebastiano-ricci-a-belluno",
-"src": "Adorable Belluno",
-"end": "2027-03-04",
-"venue": "Museo Civico di Palazzo Fulcis",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
-"id": "bd44586837"
-},
-{
-"title": "Inclini. Mario/Valentino/Vico.",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "dolomiti Hub",
-"town": "Fonzaso",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
-"id": "27cb6ba78f"
-},
-{
-"title": "Luci di Natale, a Limana",
-"cat": "concerti",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Location varie di Limana",
-"town": "Limana",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
-"id": "364bdad3ac"
-},
-{
-"title": "Mauro Bianchet - Fotografie",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
-"src": "Adorable Belluno",
-"end": "2027-01-31",
-"venue": "Bar da Stringa",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "f1736fa221"
-},
-{
-"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
-"src": "Adorable Belluno",
-"end": "2027-01-17",
-"venue": "Lungo le vie del Borgo San Vittore",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "8d3ceab467"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "b78ef79475"
-},
-{
-"title": "Presepi a Natale",
-"cat": "visite",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "San Gregorio nelle Alpi e frazioni",
-"town": "San Gregorio nelle Alpi",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
-"id": "8832a18bf1"
-},
-{
-"title": "Presepi a ‘Gnan",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Casello di Ignan",
-"town": "Santa Giustina",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
-"id": "c39c6ad6e3"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-23",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "43e8384752"
-},
-{
 "title": "Christmas Quiz 2026",
 "cat": "concerti",
 "start": "2026-12-24",
@@ -552,16 +380,160 @@
 "id": "7742eb9280"
 },
 {
-"title": "Messa Solenne di Maitin - Vendita di beneficenza Panettone e Vin brulè",
+"title": "Cometa del Mondo",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
+"src": "Adorable Belluno",
+"end": "2027-02-21",
+"venue": "Museo dei sogni, memoria, coscienza e presepi",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
+"id": "93c206a4a6"
+},
+{
+"title": "Crea il tuo Albero di Natale 2026",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Palazzo Bembo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
+"id": "f2124b26fd"
+},
+{
+"title": "Equilibri & montagne",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "Palazzo delle Contesse",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
+"id": "0596dbdf23"
+},
+{
+"title": "Il pittore e la città. Sebastiano Ricci a Belluno",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/635b36ab-2c03-4b8b-ba49-d41162a56459/il-pittore-e-la-citta--sebastiano-ricci-a-belluno",
+"src": "Adorable Belluno",
+"end": "2027-03-05",
+"venue": "Museo Civico di Palazzo Fulcis",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
+"id": "a33e53591d"
+},
+{
+"title": "Inclini. Mario/Valentino/Vico.",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "dolomiti Hub",
+"town": "Fonzaso",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
+"id": "95cacb3884"
+},
+{
+"title": "Luci di Natale, a Limana",
+"cat": "concerti",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "7c6f2fba2d"
+},
+{
+"title": "Mauro Bianchet - Fotografie",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
+"src": "Adorable Belluno",
+"end": "2027-01-31",
+"venue": "Bar da Stringa",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
+"id": "c77406ea4a"
+},
+{
+"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
+"src": "Adorable Belluno",
+"end": "2027-01-17",
+"venue": "Lungo le vie del Borgo San Vittore",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
+"id": "8712bf2f60"
+},
+{
+"title": "Natale nella valigia",
 "cat": "classica",
 "start": "2026-12-24",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/messa-solenne-di-maitin-vendita-di-beneficenza-panettone-e-vin-brule?day=2026-12-24",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Pieve di Livinallongo",
-"town": "Livinallongo del Col di Lana",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-di-maitin-vendita-di-beneficenza-panettone-e-vin-brul-78b24775-b714-4e80-81bb-49b902b6f573/124530/image-thumb__124530__thumb500/images-trn-1-3d084c2b-6b70-43d8-b28d-3470cc9b63f1-99-image.png",
-"id": "6c694bedad"
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "29a6609839"
+},
+{
+"title": "Presepi a Natale",
+"cat": "visite",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "San Gregorio nelle Alpi e frazioni",
+"town": "San Gregorio nelle Alpi",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
+"id": "1b2ff6950f"
+},
+{
+"title": "Presepi a ‘Gnan",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Casello di Ignan",
+"town": "Santa Giustina",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
+"id": "8846c1f110"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-24",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "abcf21f0e8"
 },
 {
 "title": "Vita de malga co le bestie",
@@ -901,6 +873,19 @@
 "id": "c4bbce7483"
 },
 {
+"title": "Visita guidata gratuita a Villa Poli",
+"cat": "visite",
+"start": "2026-12-28",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/visita-guidata-gratuita-a-villa-poli?day=2026-12-28",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Palazzo Poli",
+"town": "San Pietro di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visita-guidata-gratuita-a-villa-poli-6bfb0bd9-c75b-470b-8ba2-83b8690d695f/119312/image-thumb__119312__thumb500/images-trn-1-c858fed0-0919-40e7-8a8b-4304e1a7e9e0-99-image.jpg",
+"more": 1,
+"id": "03393434c9"
+},
+{
 "title": "When Music Becomes Magic",
 "cat": "concerti",
 "start": "2026-12-28",
@@ -1050,6 +1035,18 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/ca153893-ec09-4bdd-9a6a-97bfd7026d7d/54/Coro.jpg",
 "id": "ac3f23751a"
+},
+{
+"title": "Concert di fine anno",
+"cat": "concerti",
+"start": "2026-12-30",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concert-di-fine-anno?day=2026-12-30",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Sala conferenze Museo V. Cazzetta",
+"town": "Selva di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concert-di-fine-anno-0cbbe77b-f66e-4853-a3bd-909c5a6c6c15/126016/image-thumb__126016__thumb500/images-trn-1-dc1ba79e-ca28-42cf-b68b-f2cda097686d-99-image.jpg",
+"id": "1cf16e22a4"
 },
 {
 "title": "Musica con Mely & the Moodies",
@@ -1241,6 +1238,18 @@
 "id": "0dee589a15"
 },
 {
+"title": "Vicenza sotterranea: il viaggio nella città segreta",
+"cat": "visite",
+"start": "2027-01-02",
+"url": "https://venetosegreto.com/evento/vicenza-sotterranea-il-viaggio-nella-citt-segreta/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VI",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/1d9ed6c0c3f326200611450efb4323b4.webp",
+"price": "17€",
+"id": "4d0968149a"
+},
+{
 "title": "Castelvecchio: alla scoperta del cuore medievale di Verona",
 "cat": "visite",
 "start": "2027-01-03",
@@ -1348,6 +1357,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-inizio-anno-5463bb8e-f09d-4f76-b905-192bee90360a/124618/image-thumb__124618__thumb500/images-trn-1-10da4ffb-a218-4bfd-8746-a03cf48577bf-99-image.jpg",
 "id": "94cd109cd3"
+},
+{
+"title": "Visita guidata gratuita a Villa Poli",
+"cat": "visite",
+"start": "2027-01-04",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/visita-guidata-gratuita-a-villa-poli?day=2027-01-04",
+"src": "Visit Dolomiti Bellunesi",
+"venue": "Palazzo Poli",
+"town": "San Pietro di Cadore",
+"prov": "BL",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/visita-guidata-gratuita-a-villa-poli-6bfb0bd9-c75b-470b-8ba2-83b8690d695f/119312/image-thumb__119312__thumb500/images-trn-1-c858fed0-0919-40e7-8a8b-4304e1a7e9e0-99-image.jpg",
+"id": "3d23c9c8d0"
 },
 {
 "title": "In scena si viaggia - Belluno, speciale Epifania",
@@ -1474,6 +1495,19 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/cea1858147e51429981fcf883cae9bb3.webp",
 "price": "25€",
 "id": "495dee616b"
+},
+{
+"title": "Padova dall’alto: la Torre degli Anziani e il cuore medievale della città",
+"cat": "visite",
+"start": "2027-01-09",
+"url": "https://venetosegreto.com/evento/padova-dall-alto-la-torre-degli-anziani-e-il-cuore-medievale-della-citt/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/69ca84bfff42bad4a475709ef65d6748.webp",
+"price": "17€",
+"more": 1,
+"id": "1aae8daf28"
 },
 {
 "title": "SECRET TOUR®: La Rotonda di Palladio",
@@ -1638,6 +1672,30 @@
 "id": "12d1a99a96"
 },
 {
+"title": "Palazzo Malmignati e la Mostra dei Presepi (RO)",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/palazzo-malmignati-e-la-mostra-dei-presepi-ro/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "RO",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/20bbb9e06dfdd3b0e917b7af7a188f81.webp",
+"price": "14€",
+"id": "825592f6d0"
+},
+{
+"title": "Verona segreta: il Bastione delle Maddalene",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/verona-segreta-il-bastione-delle-maddalene/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/7a3183b769ba6b870bee7a6713ab2ba4.webp",
+"price": "14€",
+"id": "c6d959e0c8"
+},
+{
 "title": "Villa Corà Grassi e lo showroom della pietra a Nanto (VI)",
 "cat": "visite",
 "start": "2027-01-16",
@@ -1648,18 +1706,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/f8f8c8d4712d8649fa3b7f32fb81cecd.webp",
 "price": "15€",
 "id": "aba0223b0b"
-},
-{
-"title": "Visita guidata allo splendido Palazzo Malmignati a Lendinara",
-"cat": "visite",
-"start": "2027-01-16",
-"url": "https://venetosegreto.com/evento/visita-guidata-allo-splendido-palazzo-malmignati-a-lendinara/",
-"src": "Veneto Segreto",
-"venue": "Ville venete",
-"prov": "RO",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/20bbb9e06dfdd3b0e917b7af7a188f81.webp",
-"price": "14€",
-"id": "bd7698ff4e"
 },
 {
 "title": "Concerto corale",
@@ -1957,6 +2003,18 @@
 "id": "a9b2c4b7ee"
 },
 {
+"title": "Sulle tracce della Memoria: il Ghetto di Verona",
+"cat": "visite",
+"start": "2027-01-30",
+"url": "https://venetosegreto.com/evento/sulle-tracce-della-memoria-il-ghetto-di-verona/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c8b48191044a9368b288846d5fc48173.webp",
+"price": "15€",
+"id": "001cc4399a"
+},
+{
 "title": "Vespri in Cattedrale – Seconda parte",
 "cat": "classica",
 "start": "2027-01-30",
@@ -2016,6 +2074,30 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/52c0e10f929a9aa29c49ba2877a9873f.webp",
 "price": "15€",
 "id": "9633c59518"
+},
+{
+"title": "Tour Peschiera del Garda (VR) con visita alla Palazzina Storica",
+"cat": "visite",
+"start": "2027-01-31",
+"url": "https://venetosegreto.com/evento/tour-peschiera-del-garda-vr-con-visita-alla-palazzina-storica/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/518317cb7d1fea8d79e56d6c74ade37b.webp",
+"price": "16€",
+"id": "2e230ee228"
+},
+{
+"title": "Un tuffo nel passato: visita guidata a Villa Buri",
+"cat": "visite",
+"start": "2027-01-31",
+"url": "https://venetosegreto.com/evento/un-tuffo-nel-passato-visita-guidata-a-villa-buri/",
+"src": "Veneto Segreto",
+"venue": "Ville venete",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/baef1e543127e574ce3e999694c85197.webp",
+"price": "16€",
+"id": "86b2fcbf35"
 },
 {
 "title": "Madama Butterfly",
@@ -2762,6 +2844,18 @@
 "prov": "VE",
 "img": "https://www.teatrolafenice.it/wp-content/uploads/2026/06/Dennis-Russell-Davies-ph-Andreas-H-Bitesnich-scaled-e1780577549698.jpeg",
 "id": "7d867fed6c"
+},
+{
+"title": "Goti, ostrogoti e mezi goti: un viaggio tra le osterie di Verona",
+"cat": "visite",
+"start": "2027-03-27",
+"url": "https://venetosegreto.com/evento/goti-ostrogoti-e-mezi-goti-un-viaggio-tra-le-osterie-di-verona/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VR",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/8d06b4dfe351720edc513c8f6534fa57.webp",
+"price": "14€",
+"id": "0b8b11b0a3"
 },
 {
 "title": "Concerto diretto da Dennis Russell Davies",
