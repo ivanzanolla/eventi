@@ -1,17 +1,19 @@
 {
-"generated": "2026-12-24T12:31+01:00",
+"generated": "2026-12-25T12:35+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": true,
-"count": 45
+"ok": false,
+"count": 0,
+"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
+"stale": 31
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 45
+"count": 44
 },
 {
 "name": "Dolomiti Prealpi",
@@ -22,14 +24,16 @@
 {
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
-"ok": true,
-"count": 68
+"ok": false,
+"count": 0,
+"error": "HTTPError: 403 Client Error: Forbidden for url: https://venetosegreto.com/wp-json/vs/v1/events?pagina=1",
+"stale": 68
 },
 {
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 60
+"count": 62
 },
 {
 "name": "Teatro La Fenice",
@@ -367,35 +371,22 @@
 "id": "4588f64555"
 },
 {
-"title": "Christmas Quiz 2026",
-"cat": "concerti",
-"start": "2026-12-24",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/522b646a-8bb2-44b8-bc83-9583e5d7d5bb/christmas-quiz-2026",
-"src": "Adorable Belluno",
-"time": "15:00",
-"venue": "Sala del Municipio",
-"town": "Fonzaso",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/a69c1e40-30b4-46c2-8ccc-3f7b3c63f7af/54/grafica_quiz_natale.jpg",
-"id": "7742eb9280"
-},
-{
 "title": "Cometa del Mondo",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
 "src": "Adorable Belluno",
-"end": "2027-02-21",
+"end": "2027-02-22",
 "venue": "Museo dei sogni, memoria, coscienza e presepi",
 "town": "Feltre",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "93c206a4a6"
+"id": "3b898865ff"
 },
 {
 "title": "Crea il tuo Albero di Natale 2026",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
 "src": "Adorable Belluno",
 "end": "2026-12-27",
@@ -403,38 +394,12 @@
 "town": "Belluno",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "f2124b26fd"
-},
-{
-"title": "Equilibri & montagne",
-"cat": "mostre",
-"start": "2026-12-24",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "Palazzo delle Contesse",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
-"id": "0596dbdf23"
-},
-{
-"title": "Il pittore e la città. Sebastiano Ricci a Belluno",
-"cat": "mostre",
-"start": "2026-12-24",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/635b36ab-2c03-4b8b-ba49-d41162a56459/il-pittore-e-la-citta--sebastiano-ricci-a-belluno",
-"src": "Adorable Belluno",
-"end": "2027-03-05",
-"venue": "Museo Civico di Palazzo Fulcis",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
-"id": "a33e53591d"
+"id": "9d1eb19711"
 },
 {
 "title": "Inclini. Mario/Valentino/Vico.",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
 "src": "Adorable Belluno",
 "end": "2027-01-06",
@@ -442,12 +407,12 @@
 "town": "Fonzaso",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
-"id": "95cacb3884"
+"id": "e463c48b70"
 },
 {
 "title": "Luci di Natale, a Limana",
 "cat": "concerti",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
 "src": "Adorable Belluno",
 "end": "2027-01-06",
@@ -455,12 +420,12 @@
 "town": "Limana",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
-"id": "7c6f2fba2d"
+"id": "c542a2cf4e"
 },
 {
 "title": "Mauro Bianchet - Fotografie",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
 "src": "Adorable Belluno",
 "end": "2027-01-31",
@@ -468,12 +433,12 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "c77406ea4a"
+"id": "493b80bf73"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
 "src": "Adorable Belluno",
 "end": "2027-01-17",
@@ -481,12 +446,12 @@
 "town": "Setteville",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "8712bf2f60"
+"id": "256f0d44e4"
 },
 {
 "title": "Natale nella valigia",
 "cat": "classica",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
 "src": "Adorable Belluno",
 "end": "2027-01-06",
@@ -494,12 +459,12 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "29a6609839"
+"id": "31ef2745f9"
 },
 {
 "title": "Presepi a Natale",
 "cat": "visite",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
 "src": "Adorable Belluno",
 "end": "2027-01-10",
@@ -507,12 +472,12 @@
 "town": "San Gregorio nelle Alpi",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
-"id": "1b2ff6950f"
+"id": "08da0f74ac"
 },
 {
 "title": "Presepi a ‘Gnan",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
 "src": "Adorable Belluno",
 "end": "2027-01-06",
@@ -520,12 +485,12 @@
 "town": "Santa Giustina",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
-"id": "8846c1f110"
+"id": "ca0e3f1c7c"
 },
 {
 "title": "Radici in libertà",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
 "src": "Adorable Belluno",
 "end": "2026-12-27",
@@ -533,12 +498,12 @@
 "town": "Borgo Valbelluna",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "abcf21f0e8"
+"id": "bc0f49d377"
 },
 {
 "title": "Vita de malga co le bestie",
 "cat": "mostre",
-"start": "2026-12-24",
+"start": "2026-12-25",
 "url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
 "src": "Adorable Belluno",
 "end": "2026-12-31",
@@ -546,7 +511,7 @@
 "town": "Sospirolo",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "083e2c6a0b"
+"id": "da19baea79"
 },
 {
 "title": "Alter Ego",
@@ -621,6 +586,32 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-nicole-lorenzet-d1a7dd46-33c8-4826-86d9-dadd709036e5/123579/image-thumb__123579__thumb500/images-trn-1-955f2cbc-8c48-44a2-8fa8-127fafd1dcd8-99-image.jpg",
 "id": "caf024b8b4"
+},
+{
+"title": "Equilibri & montagne",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/4a75e4de-5be7-4f7a-85b5-181b2c6a0356/equilibri---montagne",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "Palazzo delle Contesse",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/398013ed-d3fc-44f3-8e28-a1b255064f5d/54/foto_di_loris_de_barba.jpg",
+"id": "e11f08ca68"
+},
+{
+"title": "Il pittore e la città. Sebastiano Ricci a Belluno",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/635b36ab-2c03-4b8b-ba49-d41162a56459/il-pittore-e-la-citta--sebastiano-ricci-a-belluno",
+"src": "Adorable Belluno",
+"end": "2027-03-06",
+"venue": "Museo Civico di Palazzo Fulcis",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
+"id": "dfeebf4031"
 },
 {
 "title": "VERSO IL MAGICO PRESEPE ATTRAVERSO IL BOSCO",
@@ -1097,6 +1088,18 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-canto-te-deum-fine-anno-fc64c433-c2fe-45ca-aa53-8cbe635daeff/124542/image-thumb__124542__thumb500/images-trn-1-a4661793-2221-4047-9251-aae58171b368-99-image.png",
 "id": "beb8a6a1ec"
+},
+{
+"title": "Un ponte tra Anima e Mondo con Enrico Bronzi e Filippo Maria Bressan",
+"cat": "classica",
+"start": "2026-12-31",
+"url": "https://iltaccodibacco.it/friuliveneziagiulia/eventi/342005.html",
+"src": "il Tacco di Bacco",
+"venue": "Auditorium Comunale San Vito al Tagliamento",
+"town": "San Vito al Tagliamento",
+"prov": "PN",
+"img": "https://iltaccodibacco.it/img_eventi/2026/12/342005_20261224_192110.jpg",
+"id": "91af474958"
 },
 {
 "title": "Concerto di Capodanno 2027",
