@@ -1,23 +1,39 @@
 [
  {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-25T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
+  "title": "Le escursioni con Dolomiti Trek&Hike",
+  "date": "2026-12-26T00:00:00",
+  "town": "Belluno",
+  "place": "Monte Avena",
   "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
+  "desc": " "
  },
  {
   "title": "Speciale vacanze di Natale con il Mazarol",
-  "date": "2026-12-25T00:00:00",
+  "date": "2026-12-26T00:00:00",
   "town": "Limana",
   "place": "Dolomiti Bellunesi",
   "reason": "nessuna categoria",
   "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
  },
  {
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-26T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
+  "reason": "nessuna categoria",
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
+ },
+ {
+  "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
+  "date": "2026-12-26T00:00:00",
+  "town": "Pedavena",
+  "place": "vie di Teven e Travagola e Facen",
+  "reason": "nessuna categoria",
+  "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
+ },
+ {
   "title": "Dalle viscere della Terra.",
-  "date": "2026-12-25T09:00:00",
+  "date": "2026-12-26T09:00:00",
   "town": "Feltre",
   "place": "Museo Diocesano",
   "reason": "nessuna categoria",
@@ -25,43 +41,35 @@
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-25T10:00:00",
+  "date": "2026-12-26T10:00:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
   "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
  },
  {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-25T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
   "title": "Natale a Belluno",
-  "date": "2026-12-25T10:00:00",
+  "date": "2026-12-26T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
  },
  {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2026-12-26T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-25T10:00:00",
+  "date": "2026-12-26T10:00:00",
   "town": "Borgo Valbelluna",
   "place": "Col e Pagogna",
   "reason": "nessuna categoria",
   "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Le escursioni con Dolomiti Trek&Hike",
-  "date": "2026-12-26T00:00:00",
-  "town": "Belluno",
-  "place": "Monte Avena",
-  "reason": "nessuna categoria",
-  "desc": " "
  },
  {
   "title": "Venite a conoscere gli Alpaca",
@@ -256,6 +264,14 @@
   "desc": "Lunedì 4 gennaio alle ore 17, in Piazza dei Martiri, appuntamento con Geo il Giocoliere per uno spettacolo itinerante di giocoleria LED. L'evento è inserito nel Natale a Belluno, con il Villaggio di N"
  },
  {
+  "title": "Il dono dell'inverno",
+  "date": "2027-01-05T16:00:00",
+  "town": "Feltre",
+  "place": "Biblioteca - Polo bibliotecario feltrino",
+  "reason": "nessuna categoria",
+  "desc": "a ura di Federica De Col Letture per bambini dai 4 ai 10 anni"
+ },
+ {
   "title": "Concorso la Befana più originale",
   "date": "2027-01-05T17:00:00",
   "town": "Arsiè",
@@ -294,6 +310,14 @@
   "place": "Biblioteca Civica di Palazzo Crepadona",
   "reason": "nessuna categoria",
   "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
+ },
+ {
+  "title": "Sagra di San Marcello a Umin",
+  "date": "2027-01-13T09:30:00",
+  "town": "Feltre",
+  "place": "Umin",
+  "reason": "nessuna categoria",
+  "desc": "È la prima sagra di paese dell’anno solare e ormai sono oltrequarant'anni che l’intero Feltrino aspetta la Festa di San Marcello a Umin per fare un tuffo tra fede, tradizione e antichi sapori, come ri"
  },
  {
   "title": "Madre per sempre",
@@ -352,20 +376,20 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tinnifoli ottobre 2026-febbraio 2027",
-  "date": "2027-01-23T20:45:00",
-  "town": "Feltre",
-  "place": "Auditorium Canossiano",
-  "reason": "nessuna categoria",
-  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
- },
- {
   "title": "Tape - La registrazione",
   "date": "2027-01-23T20:45:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
+  "title": "Tinnifoli ottobre 2026-febbraio 2027",
+  "date": "2027-01-23T20:45:00",
+  "town": "Feltre",
+  "place": "Auditorium Canossiano",
+  "reason": "nessuna categoria",
+  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
   "title": "(S)parliamo di psicologia",

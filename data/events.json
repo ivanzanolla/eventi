@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-25T12:35+01:00",
+"generated": "2026-12-26T12:03+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -13,7 +13,7 @@
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 44
+"count": 48
 },
 {
 "name": "Dolomiti Prealpi",
@@ -44,8 +44,10 @@
 {
 "name": "Circolo Culturale Bellunese",
 "url": "https://belcircolo.org/programma/",
-"ok": true,
-"count": 10
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='belcircolo.org', port=443): Max retries exceeded with url: /category/classica/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='b",
+"stale": 9
 },
 {
 "name": "Musei di Bassano",
@@ -371,149 +373,6 @@
 "id": "4588f64555"
 },
 {
-"title": "Cometa del Mondo",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
-"src": "Adorable Belluno",
-"end": "2027-02-22",
-"venue": "Museo dei sogni, memoria, coscienza e presepi",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "3b898865ff"
-},
-{
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "9d1eb19711"
-},
-{
-"title": "Inclini. Mario/Valentino/Vico.",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "dolomiti Hub",
-"town": "Fonzaso",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
-"id": "e463c48b70"
-},
-{
-"title": "Luci di Natale, a Limana",
-"cat": "concerti",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Location varie di Limana",
-"town": "Limana",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
-"id": "c542a2cf4e"
-},
-{
-"title": "Mauro Bianchet - Fotografie",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
-"src": "Adorable Belluno",
-"end": "2027-01-31",
-"venue": "Bar da Stringa",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "493b80bf73"
-},
-{
-"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
-"src": "Adorable Belluno",
-"end": "2027-01-17",
-"venue": "Lungo le vie del Borgo San Vittore",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "256f0d44e4"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "31ef2745f9"
-},
-{
-"title": "Presepi a Natale",
-"cat": "visite",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "San Gregorio nelle Alpi e frazioni",
-"town": "San Gregorio nelle Alpi",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
-"id": "08da0f74ac"
-},
-{
-"title": "Presepi a ‘Gnan",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Casello di Ignan",
-"town": "Santa Giustina",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
-"id": "ca0e3f1c7c"
-},
-{
-"title": "Radici in libertà",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
-"src": "Adorable Belluno",
-"end": "2026-12-27",
-"venue": "Sede Civicamente - Trichiana",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
-"id": "bc0f49d377"
-},
-{
-"title": "Vita de malga co le bestie",
-"cat": "mostre",
-"start": "2026-12-25",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
-"src": "Adorable Belluno",
-"end": "2026-12-31",
-"venue": "Sala Pellizzari - Centro Civico",
-"town": "Sospirolo",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
-"id": "da19baea79"
-},
-{
 "title": "Alter Ego",
 "cat": "concerti",
 "start": "2026-12-26",
@@ -540,6 +399,20 @@
 "id": "9d83d4eac1"
 },
 {
+"title": "Luci di Natale, a Limana",
+"cat": "concerti",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
+"src": "Adorable Belluno",
+"time": "20:00",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"more": 3,
+"id": "8465dc6bd9"
+},
+{
 "title": "Cinema \"Christmas Carol\"",
 "cat": "classica",
 "start": "2026-12-26",
@@ -550,6 +423,19 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/cinema-christmas-carol-717191c8-95c2-4697-9c15-61ebd12e5692/125879/image-thumb__125879__thumb500/images-trn-1-5b5a15ce-060b-44ec-aa05-6c0fac622b76-99-image.jpg",
 "id": "0bca13dc99"
+},
+{
+"title": "Cometa del Mondo",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
+"src": "Adorable Belluno",
+"end": "2027-02-23",
+"venue": "Museo dei sogni, memoria, coscienza e presepi",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
+"id": "a3a8255844"
 },
 {
 "title": "Concerto del coro SoleNote",
@@ -588,6 +474,19 @@
 "id": "caf024b8b4"
 },
 {
+"title": "Crea il tuo Albero di Natale 2026",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Palazzo Bembo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
+"id": "c62932792b"
+},
+{
 "title": "Equilibri & montagne",
 "cat": "mostre",
 "start": "2026-12-26",
@@ -612,6 +511,97 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/29084405-e344-4b44-9491-cc6cc40a2fdd/54/Il_pittore_e_la_citt%c3%a0_Sebastiano_Ricci_a_Belluno.jpg",
 "id": "dfeebf4031"
+},
+{
+"title": "Inclini. Mario/Valentino/Vico.",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "dolomiti Hub",
+"town": "Fonzaso",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
+"id": "7ddb3b02f3"
+},
+{
+"title": "Mauro Bianchet - Fotografie",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
+"src": "Adorable Belluno",
+"end": "2027-01-31",
+"venue": "Bar da Stringa",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
+"id": "19fd6ca37d"
+},
+{
+"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
+"src": "Adorable Belluno",
+"end": "2027-01-17",
+"venue": "Lungo le vie del Borgo San Vittore",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
+"id": "2ba62dcf9d"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "59e985c096"
+},
+{
+"title": "Presepi a Natale",
+"cat": "visite",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "San Gregorio nelle Alpi e frazioni",
+"town": "San Gregorio nelle Alpi",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
+"id": "091b14bc75"
+},
+{
+"title": "Presepi a ‘Gnan",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Casello di Ignan",
+"town": "Santa Giustina",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
+"id": "c96a71043b"
+},
+{
+"title": "Radici in libertà",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c8552889-30b6-43a0-a5b4-af0c899014ec/radici-in-liberta",
+"src": "Adorable Belluno",
+"end": "2026-12-27",
+"venue": "Sede Civicamente - Trichiana",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/ea46e53c-65fe-4f0f-be4b-ff4d96cba0bc/54/radici_in_libert%c3%a0.jpg",
+"id": "f025d46f59"
 },
 {
 "title": "VERSO IL MAGICO PRESEPE ATTRAVERSO IL BOSCO",
@@ -652,6 +642,19 @@
 "id": "33b3297874"
 },
 {
+"title": "Vita de malga co le bestie",
+"cat": "mostre",
+"start": "2026-12-26",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/16c0055a-09f5-4e98-a8bc-370fdbd89d8b/vita-de-malga-co-le-bestie",
+"src": "Adorable Belluno",
+"end": "2026-12-31",
+"venue": "Sala Pellizzari - Centro Civico",
+"town": "Sospirolo",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5823005d-0725-4201-a919-55e1fc2b3961/54/malgari.jpg",
+"id": "3da435c7af"
+},
+{
 "title": "Caccia al tesoro",
 "cat": "visite",
 "start": "2026-12-27",
@@ -663,6 +666,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/3768610c-e7c0-4d3d-a430-763ecc220ae0/54/caccia_al_tesoro.jpg",
 "id": "e4cfd76979"
+},
+{
+"title": "Luci di Natale, a Limana",
+"cat": "concerti",
+"start": "2026-12-27",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
+"src": "Adorable Belluno",
+"time": "17:30",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "09f5b8686f"
 },
 {
 "title": "Alma Jazz Band",
@@ -1002,6 +1018,19 @@
 "id": "66d507bf2f"
 },
 {
+"title": "Luci di Natale, a Limana",
+"cat": "concerti",
+"start": "2026-12-30",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
+"src": "Adorable Belluno",
+"time": "16:00",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "1806e8397a"
+},
+{
 "title": "Gnuco Band",
 "cat": "concerti",
 "start": "2026-12-30",
@@ -1165,6 +1194,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/1c2b899f-b0fc-4bca-918b-34bb383b058e/54/Musica_dal_vivo.jpg",
 "id": "e8a62046c4"
+},
+{
+"title": "Concerto di Natale",
+"cat": "classica",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/c34b7b20-f197-408e-8a1a-5ba91030b05f/concerto-di-natale",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "Chiesa arcipretale",
+"town": "Cesiomaggiore",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/da581523-a7fa-47d5-9bc8-e02de2d026fa/54/pallina_di_Natale_rossa_su_spartito.jpg",
+"id": "7edc486321"
 },
 {
 "title": "Il concerto di Capodanno \"Con Claudio nel cuore\"",
@@ -1411,6 +1453,19 @@
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/alla-scoperta-dell-eremo-dei-romiti-2fe36925-a0a2-41d7-af41-b45d9b35667d/125622/image-thumb__125622__thumb500/images-trn-1-1520f02e-1b9e-4722-bfd6-d5f4e409900c-99-image.jpg",
 "more": 1,
 "id": "af158ea4cc"
+},
+{
+"title": "Luci di Natale, a Limana",
+"cat": "concerti",
+"start": "2027-01-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/1150c1bb-c31e-484b-90be-d7c2c76a1b89/luci-di-natale--a-limana",
+"src": "Adorable Belluno",
+"time": "10:00",
+"venue": "Location varie di Limana",
+"town": "Limana",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
+"id": "b6e714ffba"
 },
 {
 "title": "Escursione nella Valle dei Mulini e apertura straordinaria alla Grotta di S. Bernardino",
