@@ -502,6 +502,88 @@ def fetch_museosalce(http: Http, ref: date) -> list[Event]:
     return out
 
 
+TREVISO_VENUES = [(re.compile(r"casa robegan", re.I), "Casa Robegan"),
+                  (re.compile(r"ca['’]?\s+da\s+noal", re.I), "Ca' da Noal"),
+                  (re.compile(r"bailo|balio", re.I), "Museo Luigi Bailo"),
+                  (re.compile(r"santa\s+caterina", re.I), "Museo Santa Caterina")]
+_D = r"(\d{1,2})(?:\s+([a-zà]+))?(?:\s+(\d{4}))?"
+# "29 novembre 2026 – 28 febbraio 2027", "Dal 5 al 20 marzo 2027", "dal 5 febbraio al 3 marzo 2027"
+_RANGE_IT = re.compile(rf"\b{_D}\s*(?:[–—―-]|\bal\b|\bfino al\b)\s*(\d{{1,2}})\s+([a-zà]+)\s+(\d{{4}})", re.I)
+_SINGLE_IT = re.compile(r"(\d{1,2})\s+([a-zà]+)\s+(\d{4})", re.I)
+
+
+def _mk_date(d, m, y) -> date | None:
+    try:
+        return date(int(y), MESI[m.lower()], int(d)) if m and m.lower() in MESI and y else None
+    except ValueError:
+        return None
+
+
+def _treviso_dates(text: str, allow_single: bool) -> tuple[date, date] | None:
+    m = _RANGE_IT.search(text)
+    if m:
+        d1, m1, y1, d2, m2, y2 = m.groups()
+        end = _mk_date(d2, m2, y2)
+        start = _mk_date(d1, m1 or m2, y1 or y2)
+        if start and end and start <= end:
+            return start, end
+        return None
+    if allow_single:
+        m = _SINGLE_IT.search(text)
+        d = _mk_date(*m.groups()) if m else None
+        return (d, d) if d else None
+    return None
+
+
+def parse_museicivicitreviso(page_html: str, ref: date) -> list[Event]:
+    """Mostre dei Musei Civici di Treviso (Bailo, Santa Caterina, Casa Robegan, Ca' da Noal).
+    Due pagine con markup diverso: /mostre-ed-eventi/ (carte con stato In Corso/Chiusa e
+    "Dal .. al ..") e /esplora/notizie/ (comunicati; Human Atlas a Casa Robegan sta solo qui,
+    con le date nel testo libero: si tengono solo le notizie con un intervallo di date)."""
+    base = "https://www.museicivicitreviso.it/"
+    soup = BeautifulSoup(page_html, "html.parser")
+    out = []
+    for h in soup.select("h3.card-title, h4.card-title"):
+        a = h.find_parent("a")
+        card = h.find_parent(class_="card")
+        if not a or not a.get("href") or not card:
+            continue
+        status = card.select_one("#stato-mostra-evento")
+        if status and "chius" in status.get_text().lower():
+            continue
+        lead = card.select_one("p.lead")
+        paras = [clean(p.get_text(" ")) for p in card.select("p.card-text")]
+        if not lead and len(paras) > 1:
+            paras = paras[:-1]  # l'ultimo paragrafo delle notizie è la data di pubblicazione
+        desc = " ".join(paras)
+        found = _treviso_dates(clean(lead.get_text(" ")) if lead else desc, allow_single=bool(lead))
+        if not found or found[1] < ref:
+            continue  # notizia senza intervallo di date (avvisi, orari, laboratori), o conclusa
+        start, end = found
+        venue = next((v for rx, v in TREVISO_VENUES if rx.search(desc)), "Musei Civici di Treviso")
+        img = card.select_one("img")
+        out.append(Event(title=clean(h.get_text(" ")), cat=MOSTRE, start=start.isoformat(), end=end.isoformat(),
+                         venue=venue, town="Treviso", prov="TV", url=urljoin(base, a["href"]),
+                         src="Musei Civici Treviso",
+                         img=urljoin(base, img["src"]) if img and img.get("src") else None))
+    return out
+
+
+def fetch_museicivicitreviso(http: Http, ref: date) -> list[Event]:
+    out, seen = [], set()
+    for i, path in enumerate(("mostre-ed-eventi/", "esplora/notizie/")):
+        try:
+            evs = parse_museicivicitreviso(http.get(f"https://www.museicivicitreviso.it/{path}").text, ref)
+        except (requests.RequestException, ValueError, AttributeError):
+            if i == 0:
+                raise
+            continue  # la pagina notizie è secondaria: un suo errore non fa perdere le mostre
+        out += [e for e in evs if e.url not in seen and (norm(e.title), e.start) not in seen]
+        seen.update(e.url for e in evs)
+        seen.update((norm(e.title), e.start) for e in evs)
+    return out
+
+
 MART_TOWNS = {"Mart Rovereto": "Rovereto", "Casa d'Arte Futurista Depero": "Rovereto",
               "Palazzo delle Albere": "Trento", "Galleria Civica Trento": "Trento"}
 
@@ -659,6 +741,7 @@ SOURCES = [
     ("Circolo Culturale Bellunese", "https://belcircolo.org/programma/", fetch_belcircolo),
     ("Musei di Bassano", "https://www.museibassano.it/it/mostre/in_corso", fetch_museibassano),
     ("Museo Salce", "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre", fetch_museosalce),
+    ("Musei Civici Treviso", "https://www.museicivicitreviso.it/mostre-ed-eventi/", fetch_museicivicitreviso),
     ("Mart Rovereto", "https://www.mart.tn.it/mostre-eventi", fetch_mart),  # fuori regione (Trentino), richiesta esplicita
 ]
 
