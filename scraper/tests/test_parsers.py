@@ -212,6 +212,10 @@ def test_museicivicitreviso():
          "Casa Robegan", "Treviso", "TV"),
     ], got  # niente Springolo (chiusa), orari e GEP (notizie senza intervallo di date)
     assert all(e.cat == MOSTRE and e.src == "Musei Civici Treviso" for e in evs)
+    assert fe._treviso_dates("Dal 5 al 20 marzo 2027", True) == (date(2027, 3, 5), date(2027, 3, 20))
+    assert fe._treviso_dates("dal 5 febbraio al 3 marzo 2027", True) == (date(2027, 2, 5), date(2027, 3, 3))
+    assert fe._treviso_dates("Chiuso dal 31 febbraio 2027 al 3 marzo 2027", False) is None
+    assert fe._treviso_dates("Dal 5 gennaio 2027 aperture, entro il 10 gennaio 2027", False) is None
     assert evs[0].img.endswith("mostra_Africa2.jpg") and evs[3].url.endswith("mario-trevisan/")
 
 

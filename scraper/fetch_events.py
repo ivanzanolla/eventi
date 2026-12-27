@@ -506,7 +506,33 @@ TREVISO_VENUES = [(re.compile(r"casa robegan", re.I), "Casa Robegan"),
                   (re.compile(r"ca['’]?\s+da\s+noal", re.I), "Ca' da Noal"),
                   (re.compile(r"bailo|balio", re.I), "Museo Luigi Bailo"),
                   (re.compile(r"santa\s+caterina", re.I), "Museo Santa Caterina")]
-_DATE_IT = re.compile(r"(\d{1,2})\s+([a-zà]+)\s+(\d{4})", re.I)
+_D = r"(\d{1,2})(?:\s+([a-zà]+))?(?:\s+(\d{4}))?"
+# "29 novembre 2026 – 28 febbraio 2027", "Dal 5 al 20 marzo 2027", "dal 5 febbraio al 3 marzo 2027"
+_RANGE_IT = re.compile(rf"\b{_D}\s*(?:[–—―-]|\bal\b|\bfino al\b)\s*(\d{{1,2}})\s+([a-zà]+)\s+(\d{{4}})", re.I)
+_SINGLE_IT = re.compile(r"(\d{1,2})\s+([a-zà]+)\s+(\d{4})", re.I)
+
+
+def _mk_date(d, m, y) -> date | None:
+    try:
+        return date(int(y), MESI[m.lower()], int(d)) if m and m.lower() in MESI and y else None
+    except ValueError:
+        return None
+
+
+def _treviso_dates(text: str, allow_single: bool) -> tuple[date, date] | None:
+    m = _RANGE_IT.search(text)
+    if m:
+        d1, m1, y1, d2, m2, y2 = m.groups()
+        end = _mk_date(d2, m2, y2)
+        start = _mk_date(d1, m1 or m2, y1 or y2)
+        if start and end and start <= end:
+            return start, end
+        return None
+    if allow_single:
+        m = _SINGLE_IT.search(text)
+        d = _mk_date(*m.groups()) if m else None
+        return (d, d) if d else None
+    return None
 
 
 def parse_museicivicitreviso(page_html: str, ref: date) -> list[Event]:
@@ -514,6 +540,7 @@ def parse_museicivicitreviso(page_html: str, ref: date) -> list[Event]:
     Due pagine con markup diverso: /mostre-ed-eventi/ (carte con stato In Corso/Chiusa e
     "Dal .. al ..") e /esplora/notizie/ (comunicati; Human Atlas a Casa Robegan sta solo qui,
     con le date nel testo libero: si tengono solo le notizie con un intervallo di date)."""
+    base = "https://www.museicivicitreviso.it/"
     soup = BeautifulSoup(page_html, "html.parser")
     out = []
     for h in soup.select("h3.card-title, h4.card-title"):
@@ -525,22 +552,20 @@ def parse_museicivicitreviso(page_html: str, ref: date) -> list[Event]:
         if status and "chius" in status.get_text().lower():
             continue
         lead = card.select_one("p.lead")
-        texts = [clean(p.get_text(" ")) for p in card.select("p.card-text")]
-        desc = texts[0] if texts else ""
-        dates = []
-        for d, m, y in _DATE_IT.findall(clean(lead.get_text(" ")) if lead else desc):
-            if m.lower() in MESI:
-                dates.append(date(int(y), MESI[m.lower()], int(d)))
-        if not dates or (not lead and len(dates) < 2):
-            continue  # notizia senza intervallo di date (avvisi, orari, laboratori)
-        start, end = dates[0], dates[-1]
-        if end < ref:
-            continue
+        paras = [clean(p.get_text(" ")) for p in card.select("p.card-text")]
+        if not lead and len(paras) > 1:
+            paras = paras[:-1]  # l'ultimo paragrafo delle notizie è la data di pubblicazione
+        desc = " ".join(paras)
+        found = _treviso_dates(clean(lead.get_text(" ")) if lead else desc, allow_single=bool(lead))
+        if not found or found[1] < ref:
+            continue  # notizia senza intervallo di date (avvisi, orari, laboratori), o conclusa
+        start, end = found
         venue = next((v for rx, v in TREVISO_VENUES if rx.search(desc)), "Musei Civici di Treviso")
         img = card.select_one("img")
         out.append(Event(title=clean(h.get_text(" ")), cat=MOSTRE, start=start.isoformat(), end=end.isoformat(),
-                         venue=venue, town="Treviso", prov="TV", url=a["href"], src="Musei Civici Treviso",
-                         img=img.get("src") if img and img.get("src") else None))
+                         venue=venue, town="Treviso", prov="TV", url=urljoin(base, a["href"]),
+                         src="Musei Civici Treviso",
+                         img=urljoin(base, img["src"]) if img and img.get("src") else None))
     return out
 
 
@@ -549,12 +574,13 @@ def fetch_museicivicitreviso(http: Http, ref: date) -> list[Event]:
     for i, path in enumerate(("mostre-ed-eventi/", "esplora/notizie/")):
         try:
             evs = parse_museicivicitreviso(http.get(f"https://www.museicivicitreviso.it/{path}").text, ref)
-        except requests.RequestException:
+        except (requests.RequestException, ValueError, AttributeError):
             if i == 0:
                 raise
-            continue
-        out += [e for e in evs if e.url not in seen]
+            continue  # la pagina notizie è secondaria: un suo errore non fa perdere le mostre
+        out += [e for e in evs if e.url not in seen and (norm(e.title), e.start) not in seen]
         seen.update(e.url for e in evs)
+        seen.update((norm(e.title), e.start) for e in evs)
     return out
 
 
