@@ -186,6 +186,19 @@ def test_fonte_in_errore_riusa_eventi_precedenti(tmp_path=None):
     assert data["sources"][0]["stale"] == 1
 
 
+def test_museosalce():
+    evs = fe.parse_museiveneto_salce((FX / "museosalce.html").read_text(), REF)
+    got = [(e.title, e.start, e.end, e.venue, e.town, e.prov) for e in evs]
+    assert got == [
+        ("Andar per fiere. Dalla Fiera di San Luca alla scoperta delle antiche tradizioni", "2026-09-26", "2027-02-07",
+         "Museo nazionale Collezione Salce, San Gaetano", "Treviso", "TV"),
+        ("RENATO CASARO. Horror", "2026-05-16", "2027-02-07",
+         "Museo nazionale Collezione Salce, San Gaetano", "Treviso", "TV"),
+    ], got  # niente Strazza (altro museo), Art Nouveau e Fantasy (concluse)
+    assert all(e.cat == MOSTRE and e.src == "Museo Salce" and e.img for e in evs)
+    assert evs[1].url.endswith("/eventi-e-mostre/casaro-horror")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
