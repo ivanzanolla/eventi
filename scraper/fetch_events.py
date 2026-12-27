@@ -19,6 +19,7 @@ import traceback
 from dataclasses import dataclass, field, asdict
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
 
 import requests
@@ -440,7 +441,8 @@ def fetch_museibassano(http: Http, ref: date) -> list[Event]:
     return out
 
 
-SALCE_STOP = re.compile(r"^(treviso\b|museo\b|sede\b|complesso\b|chiesa\b|in collaborazione\b|prorogat|\d|dal\s|dall)", re.I)
+SALCE_STOP = re.compile(r"^(treviso\b|museo\b|sede\b|complesso\b|chiesa\b|in collaborazione\b|prorogat|\d|dal\s+\d)", re.I)
+SALCE_VENUE = re.compile(r"museo nazionale collezione salce|chiesa di san gaetano|santa margherita", re.I)
 
 
 def parse_museiveneto_salce(page_html: str, ref: date) -> list[Event]:
@@ -448,22 +450,25 @@ def parse_museiveneto_salce(page_html: str, ref: date) -> list[Event]:
     dall'elenco mostre della Direzione regionale Musei nazionali Veneto. L'elenco mischia
     tutti i musei statali veneti: si tengono solo i titoli che citano Salce. Le date vere
     (con le proroghe) sono negli attributi schema.org, non nel titolo."""
-    base = "https://museiveneto.cultura.gov.it"
+    base = "https://museiveneto.cultura.gov.it/"
     soup = BeautifulSoup(page_html, "html.parser")
     out = []
     for a in soup.select("article"):
         h2 = a.select_one("h2 a")
-        if not h2 or "salce" not in clean(h2.get_text(" ")).lower():
+        full = clean(h2.get_text(" ")) if h2 else ""
+        # Il museo deve comparire come sede (non solo "dalla Collezione Salce" in prestito altrove)
+        segs = re.split(r"\s+\|\s+", full)
+        if not h2 or not h2.get("href") or not any(SALCE_VENUE.search(x) for x in segs[1:]):
             continue
         s_el, e_el = a.select_one(".field-name-field-data-eventi .date-display-start"), \
             a.select_one(".field-name-field-data-eventi .date-display-end")
-        if not s_el:
-            continue
-        start = date.fromisoformat(s_el["content"][:10])
-        end = date.fromisoformat(e_el["content"][:10]) if e_el else start
+        try:
+            start = date.fromisoformat(s_el["content"][:10])
+            end = date.fromisoformat(e_el["content"][:10]) if e_el else start
+        except (TypeError, KeyError, ValueError):
+            continue  # teaser senza date leggibili: meglio saltarlo che perdere tutta la fonte
         if end < ref:
             continue
-        full = clean(h2.get_text(" "))
         parts = []
         for seg in re.split(r"\s+\|\s+", full):
             if parts and SALCE_STOP.match(seg):
@@ -475,16 +480,25 @@ def parse_museiveneto_salce(page_html: str, ref: date) -> list[Event]:
                  else "Museo nazionale Collezione Salce, San Gaetano")
         img = a.select_one(".field-name-field-immagine-eventimostre img") or a.select_one("img")
         out.append(Event(title=title, cat=MOSTRE, start=start.isoformat(), end=end.isoformat(),
-                         venue=venue, town="Treviso", prov="TV", url=base + h2["href"],
-                         src="Museo Salce", img=img.get("src") if img else None))
+                         venue=venue, town="Treviso", prov="TV", url=urljoin(base, h2["href"]),
+                         src="Museo Salce", img=urljoin(base, img["src"]) if img and img.get("src") else None))
     return out
 
 
 def fetch_museosalce(http: Http, ref: date) -> list[Event]:
-    out = []
-    for page in (0, 1):  # le mostre in corso stanno nelle prime pagine (ordine di pubblicazione)
-        out += parse_museiveneto_salce(
-            http.get(f"https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre?page={page}").text, ref)
+    out, seen = [], set()
+    # Elenco in ordine di pubblicazione e comune a tutti i musei statali veneti: le mostre in
+    # corso stanno nelle prime pagine. Una pagina che fallisce non fa perdere le altre.
+    for page in (0, 1, 2):
+        try:
+            evs = parse_museiveneto_salce(
+                http.get(f"https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre?page={page}").text, ref)
+        except requests.RequestException:
+            if page == 0:
+                raise
+            continue
+        out += [e for e in evs if e.url not in seen]
+        seen.update(e.url for e in evs)
     return out
 
 
