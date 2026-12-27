@@ -440,6 +440,54 @@ def fetch_museibassano(http: Http, ref: date) -> list[Event]:
     return out
 
 
+SALCE_STOP = re.compile(r"^(treviso\b|museo\b|sede\b|complesso\b|chiesa\b|in collaborazione\b|prorogat|\d|dal\s|dall)", re.I)
+
+
+def parse_museiveneto_salce(page_html: str, ref: date) -> list[Event]:
+    """Mostre del Museo nazionale Collezione Salce (Treviso: San Gaetano e Santa Margherita)
+    dall'elenco mostre della Direzione regionale Musei nazionali Veneto. L'elenco mischia
+    tutti i musei statali veneti: si tengono solo i titoli che citano Salce. Le date vere
+    (con le proroghe) sono negli attributi schema.org, non nel titolo."""
+    base = "https://museiveneto.cultura.gov.it"
+    soup = BeautifulSoup(page_html, "html.parser")
+    out = []
+    for a in soup.select("article"):
+        h2 = a.select_one("h2 a")
+        if not h2 or "salce" not in clean(h2.get_text(" ")).lower():
+            continue
+        s_el, e_el = a.select_one(".field-name-field-data-eventi .date-display-start"), \
+            a.select_one(".field-name-field-data-eventi .date-display-end")
+        if not s_el:
+            continue
+        start = date.fromisoformat(s_el["content"][:10])
+        end = date.fromisoformat(e_el["content"][:10]) if e_el else start
+        if end < ref:
+            continue
+        full = clean(h2.get_text(" "))
+        parts = []
+        for seg in re.split(r"\s+\|\s+", full):
+            if parts and SALCE_STOP.match(seg):
+                break
+            parts.append(seg)
+        title = ". ".join(p.rstrip(".") if i < len(parts) - 1 else p for i, p in enumerate(parts))
+        low = full.lower()
+        venue = ("Museo nazionale Collezione Salce, Santa Margherita" if "santa margherita" in low
+                 else "Museo nazionale Collezione Salce, San Gaetano")
+        img = a.select_one(".field-name-field-immagine-eventimostre img") or a.select_one("img")
+        out.append(Event(title=title, cat=MOSTRE, start=start.isoformat(), end=end.isoformat(),
+                         venue=venue, town="Treviso", prov="TV", url=base + h2["href"],
+                         src="Museo Salce", img=img.get("src") if img else None))
+    return out
+
+
+def fetch_museosalce(http: Http, ref: date) -> list[Event]:
+    out = []
+    for page in (0, 1):  # le mostre in corso stanno nelle prime pagine (ordine di pubblicazione)
+        out += parse_museiveneto_salce(
+            http.get(f"https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre?page={page}").text, ref)
+    return out
+
+
 MART_TOWNS = {"Mart Rovereto": "Rovereto", "Casa d'Arte Futurista Depero": "Rovereto",
               "Palazzo delle Albere": "Trento", "Galleria Civica Trento": "Trento"}
 
@@ -596,6 +644,7 @@ SOURCES = [
     ("Teatro La Fenice", "https://www.teatrolafenice.it/calendario/", fetch_fenice),
     ("Circolo Culturale Bellunese", "https://belcircolo.org/programma/", fetch_belcircolo),
     ("Musei di Bassano", "https://www.museibassano.it/it/mostre/in_corso", fetch_museibassano),
+    ("Museo Salce", "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre", fetch_museosalce),
     ("Mart Rovereto", "https://www.mart.tn.it/mostre-eventi", fetch_mart),  # fuori regione (Trentino), richiesta esplicita
 ]
 

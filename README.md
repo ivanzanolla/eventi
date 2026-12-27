@@ -20,6 +20,7 @@ Gruppo Vocale **Crystal Tears** sono sempre in cima, qualunque filtro sia attivo
 | Teatro La Fenice | opera e concerti a Venezia | pagina calendario |
 | Musei di Bassano | mostre temporanee dei Musei Civici di Bassano del Grappa | pagine mostre in corso e future |
 | Circolo Culturale Bellunese | stagione concertistica di Belluno | pagine categoria (Classica, Matinée, Luglio al Borgo) |
+| Museo Salce | mostre del Museo nazionale Collezione Salce di Treviso (San Gaetano e Santa Margherita), con le proroghe | elenco mostre di museiveneto.cultura.gov.it (date schema.org), filtrato su "Salce" |
 | Mart Rovereto | mostre del Mart (Rovereto e sedi di Trento): unica fonte fuori da Veneto/FVG, chip "Trentino (Mart)" | HTML di `/mostre-eventi` |
 
 Fonti senza dati scaricabili, linkate in fondo alla pagina: TrevisoToday (blocca i client automatici),

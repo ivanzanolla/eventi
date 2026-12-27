@@ -3,6 +3,7 @@ name: Aggiorna eventi
 on:
   schedule:
     - cron: "17 4 * * *"   # ogni giorno alle 05:17 (ora italiana d'inverno)
+    - cron: "17 14 * * *"  # secondo giro: le fonti che bloccano a tratti i runner (IP diverso) si riprendono
   workflow_dispatch: {}     # avvio manuale da Actions → "Run workflow"
   push:
     branches: [main]   # sui branch di lavoro il bot non deve committare events.json
