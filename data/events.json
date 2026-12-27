@@ -1,19 +1,17 @@
 {
-"generated": "2026-12-27T12:12+01:00",
+"generated": "2026-12-27T19:54+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": false,
-"count": 0,
-"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
-"stale": 27
+"ok": true,
+"count": 43
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 47
+"count": 46
 },
 {
 "name": "Dolomiti Prealpi",
@@ -486,18 +484,6 @@
 "id": "38873424e7"
 },
 {
-"title": "Crea il tuo Albero di Natale 2026",
-"cat": "mostre",
-"start": "2026-12-27",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/063c51a1-3f14-4d1b-ab7b-e1bae82c293b/crea-il-tuo-albero-di-natale-2026",
-"src": "Adorable Belluno",
-"venue": "Palazzo Bembo",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0a86e9fc-270e-46f1-b580-0a7d2bfc56e4/54/Sala_esposizione.jpg",
-"id": "967a863d2c"
-},
-{
 "title": "Equilibri & montagne",
 "cat": "mostre",
 "start": "2026-12-27",
@@ -673,19 +659,6 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/416ea0a9adbb1d7f00a5f7e0e9be627c.webp",
 "price": "16€",
 "id": "f59b32ab6d"
-},
-{
-"title": "Visita guidata alla Cappella degli Scrovegni e Museo degli Eremitani",
-"cat": "visite",
-"start": "2026-12-27",
-"url": "https://venetosegreto.com/evento/visita-guidata-alla-cappella-degli-scrovegni-e-museo-degli-eremitani/",
-"src": "Veneto Segreto",
-"venue": "Chiese ed abbazie",
-"prov": "PD",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/8ee5dba3ae2450007ec8bdcf77d0567f.webp",
-"price": "24€",
-"more": 1,
-"id": "5b8c3a54d1"
 },
 {
 "title": "🗝️SECRET TOUR®: CASTELBRANDO, TRA LE COLLINE DEL PROSECCO",
@@ -1239,6 +1212,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/1d9ed6c0c3f326200611450efb4323b4.webp",
 "price": "17€",
 "id": "4d0968149a"
+},
+{
+"title": "Visita guidata alla Cappella degli Scrovegni e Museo degli Eremitani",
+"cat": "visite",
+"start": "2027-01-02",
+"url": "https://venetosegreto.com/evento/visita-guidata-alla-cappella-degli-scrovegni-e-museo-degli-eremitani/",
+"src": "Veneto Segreto",
+"venue": "Chiese ed abbazie",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/51974e07dec07bf54d408444174722c6.webp",
+"price": "24€",
+"id": "9b4d8790e8"
 },
 {
 "title": "Visite guidate Ex Villaggio Eni",
