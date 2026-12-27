@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-27T07:56+01:00",
+"generated": "2026-12-27T08:05+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -52,6 +52,12 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
+"ok": true,
+"count": 3
+},
+{
+"name": "Musei Civici Treviso",
+"url": "https://www.museicivicitreviso.it/mostre-ed-eventi/",
 "ok": true,
 "count": 3
 },
@@ -254,6 +260,19 @@
 "prov": "VE",
 "img": "https://iltaccodibacco.it/img_eventi/2026/11/336656_20261114_125107.jpg",
 "id": "17e45d2ffc"
+},
+{
+"title": "Lodovico Lipparini. Il Giuramento di Lord Byron a Missolungi e la pittura filellenica. Ideali d'indipendenza nell'arte dell'Ottocento",
+"cat": "mostre",
+"start": "2026-11-14",
+"url": "https://www.museicivicitreviso.it/mostre-ed-eventi/lodovico-lipparini-il-giuramento-di-lord-byron-a-missolungi-e-la-pittura-filellenica-ideali-dindipendenza-nellarte-dellottocento/",
+"src": "Musei Civici Treviso",
+"end": "2027-02-07",
+"venue": "Musei Civici di Treviso",
+"town": "Treviso",
+"prov": "TV",
+"img": "https://www.museicivicitreviso.it/wp-content/uploads/2026/11/Lipparini_x_newsletter.jpg",
+"id": "ddd0e75c7e"
 },
 {
 "title": "RINASCITE. Da Leonardo da Vinci al contemporaneo",
