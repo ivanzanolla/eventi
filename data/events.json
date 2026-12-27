@@ -1,17 +1,19 @@
 {
-"generated": "2026-12-27T08:05+01:00",
+"generated": "2026-12-27T12:12+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": true,
-"count": 42
+"ok": false,
+"count": 0,
+"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
+"stale": 27
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 46
+"count": 47
 },
 {
 "name": "Dolomiti Prealpi",
@@ -29,7 +31,7 @@
 "name": "il Tacco di Bacco",
 "url": "https://iltaccodibacco.it/veneto/",
 "ok": true,
-"count": 62
+"count": 64
 },
 {
 "name": "Teatro La Fenice",
@@ -1252,6 +1254,19 @@
 "id": "f2351585f7"
 },
 {
+"title": "Concerto della Filarmonica di Lentiai",
+"cat": "classica",
+"start": "2027-01-03",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/736619e9-8e93-4c3b-81ee-559f1cc141b3/concerto-della-filarmonica-di-lentiai",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "sala polifunzionale Pradenich",
+"town": "Cesiomaggiore",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/aaa6e767-b2f3-4b5f-82be-950c27a7c6d2/54/Strumento_musicale.jpg",
+"id": "b1ce56f66a"
+},
+{
 "title": "Castelvecchio: alla scoperta del cuore medievale di Verona",
 "cat": "visite",
 "start": "2027-01-03",
@@ -2030,6 +2045,18 @@
 "id": "a9b2c4b7ee"
 },
 {
+"title": "Aoi Trio",
+"cat": "classica",
+"start": "2027-01-29",
+"url": "https://iltaccodibacco.it/friuliveneziagiulia/eventi/342036.html",
+"src": "il Tacco di Bacco",
+"venue": "Teatro Verdi Pordenone",
+"town": "Pordenone",
+"prov": "PN",
+"img": "https://iltaccodibacco.it/img_eventi/2027/01/342036_20261227_085811.jpg",
+"id": "6892353d95"
+},
+{
 "title": "Sulle tracce della Memoria: il Ghetto di Verona",
 "cat": "visite",
 "start": "2027-01-30",
@@ -2383,6 +2410,18 @@
 "id": "7e7c660f8a"
 },
 {
+"title": "Fanfare, eroi e swing – Tiepolo Brass Ensemble e allievi dei conservatori",
+"cat": "classica",
+"start": "2027-02-16",
+"url": "https://iltaccodibacco.it/friuliveneziagiulia/eventi/342037.html",
+"src": "il Tacco di Bacco",
+"venue": "Teatro Verdi Pordenone",
+"town": "Pordenone",
+"prov": "PN",
+"img": "https://iltaccodibacco.it/img_eventi/2027/01/342036_20261227_085811.jpg",
+"id": "11690b3bbd"
+},
+{
 "title": "Dan Laurin e Anna Paradiso",
 "cat": "classica",
 "start": "2027-02-18",
@@ -2641,6 +2680,18 @@
 "prov": "VE",
 "img": "https://iltaccodibacco.it/img_eventi/2026/10/325215_20260720_123530.jpg",
 "id": "75a593486c"
+},
+{
+"title": "Tra follia e tango – Italian Clarinet Quartet",
+"cat": "classica",
+"start": "2027-03-08",
+"url": "https://iltaccodibacco.it/friuliveneziagiulia/eventi/342038.html",
+"src": "il Tacco di Bacco",
+"venue": "Teatro Verdi Pordenone",
+"town": "Pordenone",
+"prov": "PN",
+"img": "https://iltaccodibacco.it/img_eventi/2027/01/342036_20261227_085811.jpg",
+"id": "66975a6c4e"
 },
 {
 "title": "Jenůfa",
