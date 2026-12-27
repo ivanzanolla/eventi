@@ -1,7 +1,7 @@
 [
  {
   "title": "Le escursioni con Dolomiti Trek&Hike",
-  "date": "2026-12-26T00:00:00",
+  "date": "2026-12-27T00:00:00",
   "town": "Belluno",
   "place": "Monte Avena",
   "reason": "nessuna categoria",
@@ -9,7 +9,7 @@
  },
  {
   "title": "Speciale vacanze di Natale con il Mazarol",
-  "date": "2026-12-26T00:00:00",
+  "date": "2026-12-27T00:00:00",
   "town": "Limana",
   "place": "Dolomiti Bellunesi",
   "reason": "nessuna categoria",
@@ -17,7 +17,7 @@
  },
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-26T00:00:00",
+  "date": "2026-12-27T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
@@ -25,7 +25,7 @@
  },
  {
   "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
-  "date": "2026-12-26T00:00:00",
+  "date": "2026-12-27T00:00:00",
   "town": "Pedavena",
   "place": "vie di Teven e Travagola e Facen",
   "reason": "nessuna categoria",
@@ -33,7 +33,7 @@
  },
  {
   "title": "Dalle viscere della Terra.",
-  "date": "2026-12-26T09:00:00",
+  "date": "2026-12-27T09:00:00",
   "town": "Feltre",
   "place": "Museo Diocesano",
   "reason": "nessuna categoria",
@@ -41,7 +41,7 @@
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-26T10:00:00",
+  "date": "2026-12-27T10:00:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
@@ -49,7 +49,7 @@
  },
  {
   "title": "Natale a Belluno",
-  "date": "2026-12-26T10:00:00",
+  "date": "2026-12-27T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
@@ -57,7 +57,7 @@
  },
  {
   "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2026-12-26T10:00:00",
+  "date": "2026-12-27T10:00:00",
   "town": "Feltre",
   "place": "Galleria d'arte moderna Rizzarda",
   "reason": "nessuna categoria",
@@ -65,19 +65,11 @@
  },
  {
   "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-26T10:00:00",
+  "date": "2026-12-27T10:00:00",
   "town": "Borgo Valbelluna",
   "place": "Col e Pagogna",
   "reason": "nessuna categoria",
   "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Venite a conoscere gli Alpaca",
-  "date": "2026-12-26T14:30:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Sabato 26 dicembre dalle 14:30, tra i mercatini di Natale e il laboratorio degli elfi \"Venite a conoscere gli Alpaca\" con Alpaca Dream.Troverete prodotti artigianali in fibra di alpaca, perfetti per i"
  },
  {
   "title": "Il volo dei Babbi Natali",
@@ -230,6 +222,14 @@
   "place": "Sala Teatro Rasai",
   "reason": "nessuna categoria",
   "desc": "Ricco programma di appuntamenti previsti per la stagione teatrale 2026/2027 di Rasai. Si inizia con la rassegna Domenica a teatro!: per tutte le domeniche del mese di novembre, quattro serate con ingr"
+ },
+ {
+  "title": "Gennaio con Rheticus",
+  "date": "2027-01-02T21:00:00",
+  "town": "Feltre",
+  "place": "Centro Astronomico Arson",
+  "reason": "nessuna categoria",
+  "desc": "Sabato 2 Gennaio 2027 ore 21 al Centro Astronomico di ArsonLE MERAVIGLIE DEL GRANDE ESAGONO INVERNALE (Sandra De Bacco - Rheticus)Quando arriva l’inverno, il cielo notturno ci regala uno degli spettac"
  },
  {
   "title": "Il villaggio che accende il Natale",
