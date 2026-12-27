@@ -199,6 +199,22 @@ def test_museosalce():
     assert evs[1].url.endswith("/eventi-e-mostre/casaro-horror")
 
 
+def test_museicivicitreviso():
+    evs = fe.parse_museicivicitreviso((FX / "museicivicitreviso.html").read_text(), REF)
+    got = [(e.title, e.start, e.end, e.venue, e.town, e.prov) for e in evs]
+    assert got == [
+        ("La materia dei sogni. Radici dell'arte africana contemporanea", "2026-09-03", "2027-01-15",
+         "Musei Civici di Treviso", "Treviso", "TV"),
+        ("Lodovico Lipparini. Il Giuramento di Lord Byron a Missolungi", "2026-11-14", "2027-02-07",
+         "Musei Civici di Treviso", "Treviso", "TV"),
+        ("Mostra al Bailo (caso sintetico)", "2026-12-01", "2027-01-31", "Museo Luigi Bailo", "Treviso", "TV"),
+        ("HUMAN ATLAS. Due secoli di Fotografia dalla collezione Mario Trevisan", "2026-11-29", "2027-02-28",
+         "Casa Robegan", "Treviso", "TV"),
+    ], got  # niente Springolo (chiusa), orari e GEP (notizie senza intervallo di date)
+    assert all(e.cat == MOSTRE and e.src == "Musei Civici Treviso" for e in evs)
+    assert evs[0].img.endswith("mostra_Africa2.jpg") and evs[3].url.endswith("mario-trevisan/")
+
+
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):
