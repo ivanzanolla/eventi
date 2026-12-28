@@ -1,75 +1,11 @@
 [
  {
   "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
-  "date": "2026-12-28T00:00:00",
+  "date": "2026-12-29T00:00:00",
   "town": "Pedavena",
   "place": "vie di Teven e Travagola e Facen",
   "reason": "nessuna categoria",
   "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
- },
- {
-  "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-28T00:00:00",
-  "town": "Alpago",
-  "place": "Alpago (BL)",
-  "reason": "nessuna categoria",
-  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Speciale vacanze di Natale con il Mazarol",
-  "date": "2026-12-28T00:00:00",
-  "town": "Limana",
-  "place": "Dolomiti Bellunesi",
-  "reason": "nessuna categoria",
-  "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
- },
- {
-  "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-28T10:00:00",
-  "town": "Belluno",
-  "place": "Urban Hub",
-  "reason": "nessuna categoria",
-  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2026-12-28T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-28T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "In scena si viaggia - Feltre speciale Natale, la magia delle dodici notti",
-  "date": "2026-12-28T14:30:00",
-  "town": "Feltre",
-  "place": "Centro storico",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio tra storia, tradizioni e antiche credenze legate al Natale. Durante il percorso, incontreremo un curioso contadino, alle prese con i bizzarri avvenimenti delle dodici notti magiche, dal 24 "
- },
- {
-  "title": "Spettacolo S-Elfi con Bechin",
-  "date": "2026-12-28T17:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Lunedì 28 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Bechin per uno spettacolo itinerante comico di animazione natalizia \"S-Elfi\". L'evento è inserito nel Natale a Belluno, con il V"
- },
- {
-  "title": "Sulle tracce di Giuseppe Sugusini",
-  "date": "2026-12-28T18:00:00",
-  "town": "Sedico",
-  "place": "Villa Patt",
-  "reason": "nessuna categoria",
-  "desc": "Presentazione della guida SULLE TRACCE DI GIUSEPPE SEGUSINI (FELTRE 1801 – BELLUNO 1876). ITINERARIO ARCHITETTONICO IN PROVINCIA DI BELLUNO che si terrà lunedì 28 dicembre alle ore 18.00 nella sala co"
  },
  {
   "title": "Le escursioni con Dolomiti Trek&Hike",
@@ -78,6 +14,46 @@
   "place": "Monte Avena",
   "reason": "nessuna categoria",
   "desc": " "
+ },
+ {
+  "title": "Laboratorio di Musical – Musical On Stage",
+  "date": "2026-12-29T00:00:00",
+  "town": "Alpago",
+  "place": "Alpago (BL)",
+  "reason": "nessuna categoria",
+  "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
+ },
+ {
+  "title": "Speciale vacanze di Natale con il Mazarol",
+  "date": "2026-12-29T00:00:00",
+  "town": "Limana",
+  "place": "Dolomiti Bellunesi",
+  "reason": "nessuna categoria",
+  "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
+ },
+ {
+  "title": "Casartigiani Belluno Dolomiti",
+  "date": "2026-12-29T10:00:00",
+  "town": "Belluno",
+  "place": "Urban Hub",
+  "reason": "nessuna categoria",
+  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2026-12-29T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-29T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
  },
  {
   "title": "Gli Schiaccianoci - trampolieri",
