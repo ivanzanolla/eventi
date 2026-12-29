@@ -1,19 +1,19 @@
 [
  {
-  "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
-  "date": "2026-12-29T00:00:00",
-  "town": "Pedavena",
-  "place": "vie di Teven e Travagola e Facen",
-  "reason": "nessuna categoria",
-  "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
- },
- {
   "title": "Le escursioni con Dolomiti Trek&Hike",
   "date": "2026-12-29T00:00:00",
   "town": "Belluno",
   "place": "Monte Avena",
   "reason": "nessuna categoria",
   "desc": " "
+ },
+ {
+  "title": "Speciale vacanze di Natale con il Mazarol",
+  "date": "2026-12-29T00:00:00",
+  "town": "Limana",
+  "place": "Dolomiti Bellunesi",
+  "reason": "nessuna categoria",
+  "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
  },
  {
   "title": "Laboratorio di Musical – Musical On Stage",
@@ -24,12 +24,12 @@
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
  },
  {
-  "title": "Speciale vacanze di Natale con il Mazarol",
+  "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
   "date": "2026-12-29T00:00:00",
-  "town": "Limana",
-  "place": "Dolomiti Bellunesi",
+  "town": "Pedavena",
+  "place": "vie di Teven e Travagola e Facen",
   "reason": "nessuna categoria",
-  "desc": "tante belle CIASPOLATE con le Guide Mazarol nella soffice neve delle Dolomiti Bellunesi e facili passeggiate naturalistiche a bassa quota (per chi non ama la neve!) percorsi tra biodiversità, paesaggi"
+  "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
@@ -272,6 +272,30 @@
   "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
  },
  {
+  "title": "Il giudizio: la prigione dell'anima",
+  "date": "2027-01-09T15:30:00",
+  "town": "Fonzaso",
+  "place": "dolomiti hub",
+  "reason": "nessuna categoria",
+  "desc": "Argomento incontro. L’abitudine di giudicare facilmente persone e situazioni ci mette in una condizione che non porta nulla di buono ne a noi ne a chi giudichiamo. Nella conferenza vengono date le ind"
+ },
+ {
+  "title": "Zapping teatrale",
+  "date": "2027-01-10T18:00:00",
+  "town": "Fonzaso",
+  "place": "Dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Si rinnova l’appuntamento in cui il pubblico assume le vesti di direttore artistico. Attori o compagnie amatoriali si esibiranno sul palco con un estratto di un loro spettacolo della durata al massimo"
+ },
+ {
+  "title": "Festa di Sant' Antoni",
+  "date": "2027-01-13T00:00:00",
+  "town": "Pedavena",
+  "place": "Campo sportivo di Murle",
+  "reason": "nessuna categoria",
+  "desc": "Dietro ogni piatto servito c’è una ricetta tramandata nel tempo. Dietro ogni sorriso c’è il lavoro di decine di volontari che rendono viva la nostra comunità. La Sagra di Sant'Antoni non è solo una fe"
+ },
+ {
   "title": "Sagra di San Marcello a Umin",
   "date": "2027-01-13T09:30:00",
   "town": "Feltre",
@@ -294,6 +318,14 @@
   "place": "Sala rappresentanza confindustria e Pedavena",
   "reason": "nessuna categoria",
   "desc": "15/10Titolo: \"MONTE PAVIONE - Tra storia e natura\" Luogo e orario: Sala Confindustria Palazzo Bianco - Feltre | ore 20.30 Collaborazione: Serata in collaborazione con TAM Presentazione: Conferenza pre"
+ },
+ {
+  "title": "Atto zero. Scuola di teatro",
+  "date": "2027-01-16T14:00:00",
+  "town": "Fonzaso",
+  "place": "Dolomiti Hub",
+  "reason": "nessuna categoria",
+  "desc": "Dal lavoro e dall’esperienza di Tib Teatro, la prima Scuola di Teatro di Belluno apre anche nel feltrino: a partire da Gennaio 2027, Attozero sarà ospitata negli spazi di Dolomiti Hub.Guidati da forma"
  },
  {
   "title": "Muoiono tutti",
@@ -336,20 +368,20 @@
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
  },
  {
-  "title": "Tinnifoli ottobre 2026-febbraio 2027",
-  "date": "2027-01-23T20:45:00",
-  "town": "Feltre",
-  "place": "Auditorium Canossiano",
-  "reason": "nessuna categoria",
-  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
- },
- {
   "title": "Tape - La registrazione",
   "date": "2027-01-23T20:45:00",
   "town": "Belluno",
   "place": "Teatro Comunale Dino Buzzati",
   "reason": "nessuna categoria",
   "desc": "Sabato 23 gennaio alle ore 20:45 si terrà lo spettacolo \"Tape - La registrazione\", presso il Teatro Comunale Dino Buzzati. Tape è un testo teso e incalzante che scava nei meccanismi della memoria, nel"
+ },
+ {
+  "title": "Tinnifoli ottobre 2026-febbraio 2027",
+  "date": "2027-01-23T20:45:00",
+  "town": "Feltre",
+  "place": "Auditorium Canossiano",
+  "reason": "nessuna categoria",
+  "desc": " Rassegna curata dalla Pro Loco Pieve Castionese con la direzione artistica di Paolo Martinazzo"
  },
  {
   "title": "(S)parliamo di psicologia",

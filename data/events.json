@@ -1,17 +1,19 @@
 {
-"generated": "2026-12-29T00:53+01:00",
+"generated": "2026-12-29T13:37+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": true,
-"count": 37
+"ok": false,
+"count": 0,
+"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
+"stale": 23
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 40
+"count": 41
 },
 {
 "name": "Dolomiti Prealpi",
@@ -23,7 +25,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 63
+"count": 64
 },
 {
 "name": "il Tacco di Bacco",
@@ -52,10 +54,8 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": false,
-"count": 0,
-"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
-"stale": 3
+"ok": true,
+"count": 3
 },
 {
 "name": "Musei Civici Treviso",
@@ -1239,6 +1239,19 @@
 "id": "b6e714ffba"
 },
 {
+"title": "Concerto dell'Epifania",
+"cat": "classica",
+"start": "2027-01-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b94b2cd-1cfe-4e27-a27a-2555e90478b3/concerto-dell-epifania",
+"src": "Adorable Belluno",
+"end": "2027-12-01",
+"venue": "Chiesa Santa Maria degli Angeli",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/17bd1fb7-7a35-40b4-b65c-9ab5c947c664/54/coro.jpg",
+"id": "504022fc9d"
+},
+{
 "title": "Escursione nella Valle dei Mulini e apertura straordinaria alla Grotta di S. Bernardino",
 "cat": "visite",
 "start": "2027-01-06",
@@ -1511,6 +1524,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/93a2a6de069cca1444b0989185760a77.webp",
 "price": "24€",
 "id": "3e3d86534d"
+},
+{
+"title": "LE CORTIGIANE A VENEZIA",
+"cat": "visite",
+"start": "2027-01-16",
+"url": "https://venetosegreto.com/evento/le-cortigiane-a-venezia/",
+"src": "Veneto Segreto",
+"venue": "Città e borghi",
+"prov": "VE",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/1064479bfadeeb543154a07ca1ae0b75.webp",
+"price": "18€",
+"id": "6b77480e9d"
 },
 {
 "title": "Nel cuore di Padova: visita a Palazzo Bo",
