@@ -1,13 +1,11 @@
 {
-"generated": "2026-12-29T13:37+01:00",
+"generated": "2026-12-29T22:16+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": false,
-"count": 0,
-"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
-"stale": 23
+"ok": true,
+"count": 32
 },
 {
 "name": "Adorable Belluno",
@@ -54,8 +52,10 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
+"stale": 3
 },
 {
 "name": "Musei Civici Treviso",
@@ -485,42 +485,6 @@
 "id": "6f4bda0916"
 },
 {
-"title": "Concerto del coro SoleNote",
-"cat": "classica",
-"start": "2026-12-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-del-coro-solenote?day=2026-12-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa di Santa Giustina",
-"town": "Auronzo di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-del-coro-solenote-92e98b61-9b0a-458b-b05a-02f13d053acc/124376/image-thumb__124376__thumb500/images-trn-1-c47d26a0-653c-4982-a527-10749ffe09f7-99-image.png",
-"id": "03b7804a0e"
-},
-{
-"title": "Concerto di auguri",
-"cat": "concerti",
-"start": "2026-12-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-di-auguri?day=2026-12-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Th Borca di Cadore",
-"town": "Borca di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-di-auguri-29640912-4d78-4303-81db-01730a96dfc0/126075/image-thumb__126075__thumb500/images-trn-1-e5e791de-7f19-459a-9db9-18562de3085d-99-image.jpg",
-"id": "94184a2c93"
-},
-{
-"title": "Concerto e premiazione del Concorso Internazionale di Composizione Dante Moro",
-"cat": "concerti",
-"start": "2026-12-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-e-premiazione-del-concorso-internazionale-di-composizione-dante-moro?day=2026-12-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Chiesa parrocchiale",
-"town": "Falcade",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-e-premiazione-del-concorso-internazionale-di-composizione-dante-moro-13ee6f11-e219-41fb-bf36-c3f8b4e614cb/125661/image-thumb__125661__thumb500/images-trn-1-a0b2cd3a-c813-401b-904d-6a6d601366ce-99-image.png",
-"id": "842828be46"
-},
-{
 "title": "Donna Vincenza, un tuffo nella storia culinaria veneta",
 "cat": "visite",
 "start": "2026-12-29",
@@ -570,30 +534,6 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
 "id": "4a2de35d6b"
-},
-{
-"title": "Mostra di illustrazioni",
-"cat": "mostre",
-"start": "2026-12-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-di-illustrazioni",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Sala Don Tamis",
-"town": "Agordo",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-di-illustrazioni-37cb8791-7cff-4521-b54c-1ccfe40426f1/124746/image-thumb__124746__thumb500/images-trn-1-2029907b-7c0b-4a37-8a84-6541fa846e22-99-image.jpg",
-"id": "fa739ab642"
-},
-{
-"title": "Musiche natalizie con la cornamusa",
-"cat": "classica",
-"start": "2026-12-29",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/musiche-natalizie-con-la-cornamusa?day=2026-12-29",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "pPer le vie del paese",
-"town": "Zoppè di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musiche-natalizie-con-la-cornamusa-7e6c3617-ba8c-4beb-9ac4-5494d7c7dfa4/123389/image-thumb__123389__thumb500/images-trn-1-65f066cb-6c42-4f41-8852-ebdcf77fe8c6-99-image.jpg",
-"id": "b0d94b5f8e"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
@@ -1123,6 +1063,7 @@
 "prov": "VI",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/b7ee9236b82dad4b4b56fdbbb1ee1181.webp",
 "price": "14€",
+"more": 1,
 "id": "9227f5a8d0"
 },
 {
@@ -1242,14 +1183,14 @@
 "title": "Concerto dell'Epifania",
 "cat": "classica",
 "start": "2027-01-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b94b2cd-1cfe-4e27-a27a-2555e90478b3/concerto-dell-epifania",
-"src": "Adorable Belluno",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/concerto-dell-epifania",
+"src": "Visit Dolomiti Bellunesi",
 "end": "2027-12-01",
 "venue": "Chiesa Santa Maria degli Angeli",
 "town": "Feltre",
 "prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/17bd1fb7-7a35-40b4-b65c-9ab5c947c664/54/coro.jpg",
-"id": "504022fc9d"
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concerto-dell-epifania-0b94b2cd-1cfe-4e27-a27a-2555e90478b3/126333/image-thumb__126333__thumb500/images-trn-1-17bd1fb7-7a35-40b4-b65c-9ab5c947c664-99-image.jpg",
+"id": "0cdd5fada1"
 },
 {
 "title": "Escursione nella Valle dei Mulini e apertura straordinaria alla Grotta di S. Bernardino",
@@ -2106,18 +2047,6 @@
 "id": "a8fb0776be"
 },
 {
-"title": "L'OASI DI VALLEVECCHIA - NEI LUOGHI DEL CUORE DI HEMINGWAY",
-"cat": "visite",
-"start": "2027-02-07",
-"url": "https://venetosegreto.com/evento/l-oasi-di-vallevecchia-nei-luoghi-del-cuore-di-hemingway/",
-"src": "Veneto Segreto",
-"venue": "Natura e parchi",
-"prov": "TV",
-"img": "https://mio.venetosegreto.com/storage/events/thumbs/a70d1b8d4e003d0fe562066744616fd6.webp",
-"price": "15€",
-"id": "7a6ce569c5"
-},
-{
 "title": "🗝️SECRET TOUR®: Villa Barbaro Maser con aperture straordinarie",
 "cat": "visite",
 "start": "2027-02-07",
@@ -2217,6 +2146,18 @@
 "img": "https://belcircolo.org/wp-content/uploads/2026/12/Montafia-569x400.png",
 "price": "Interi € 15; Soci € 10; Studenti € 5.",
 "id": "b07e650039"
+},
+{
+"title": "L'OASI DI VALLEVECCHIA - NEI LUOGHI DEL CUORE DI HEMINGWAY",
+"cat": "visite",
+"start": "2027-02-14",
+"url": "https://venetosegreto.com/evento/l-oasi-di-vallevecchia-nei-luoghi-del-cuore-di-hemingway/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c12cce2266e19538308fc823cba71359.webp",
+"price": "15€",
+"id": "53f3816c6a"
 },
 {
 "title": "Concerto & Cena di San Valentino",
