@@ -1,7 +1,7 @@
 [
  {
   "title": "Le escursioni con Dolomiti Trek&Hike",
-  "date": "2026-12-29T00:00:00",
+  "date": "2026-12-30T00:00:00",
   "town": "Belluno",
   "place": "Monte Avena",
   "reason": "nessuna categoria",
@@ -9,7 +9,7 @@
  },
  {
   "title": "Speciale vacanze di Natale con il Mazarol",
-  "date": "2026-12-29T00:00:00",
+  "date": "2026-12-30T00:00:00",
   "town": "Limana",
   "place": "Dolomiti Bellunesi",
   "reason": "nessuna categoria",
@@ -17,7 +17,7 @@
  },
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2026-12-29T00:00:00",
+  "date": "2026-12-30T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
@@ -25,7 +25,7 @@
  },
  {
   "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
-  "date": "2026-12-29T00:00:00",
+  "date": "2026-12-30T00:00:00",
   "town": "Pedavena",
   "place": "vie di Teven e Travagola e Facen",
   "reason": "nessuna categoria",
@@ -33,7 +33,7 @@
  },
  {
   "title": "Casartigiani Belluno Dolomiti",
-  "date": "2026-12-29T10:00:00",
+  "date": "2026-12-30T10:00:00",
   "town": "Belluno",
   "place": "Urban Hub",
   "reason": "nessuna categoria",
@@ -41,27 +41,11 @@
  },
  {
   "title": "Natale a Belluno",
-  "date": "2026-12-29T10:00:00",
+  "date": "2026-12-30T10:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2026-12-29T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Gli Schiaccianoci - trampolieri",
-  "date": "2026-12-29T17:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Martedì 29 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Gli Schiaccianoci per uno spettacolo itinerante con i trampolieri più alti d'Italia. L'evento è inserito nel Natale a Belluno, "
  },
  {
   "title": "L'architettura svelata. Giuseppe Segusini",
@@ -72,20 +56,20 @@
   "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
  },
  {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2026-12-30T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
+ },
+ {
   "title": "Ale Juggling - giocoleria",
   "date": "2026-12-30T17:00:00",
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Mercoledì 30 dicembre alle ore 17, in Piazza dei Martiri, appuntamento con Ale Juggling per uno spettacolo di giocoleria. L'evento è inserito nel Natale a Belluno, con il Villaggio di Natale in Piazza"
- },
- {
-  "title": "VDZ set acustico",
-  "date": "2026-12-30T21:00:00",
-  "town": "Feltre",
-  "place": "El Cantonet",
-  "reason": "nessuna categoria",
-  "desc": "Voce, chitarra e una scaletta che pesca a piene mani dai più grandi successi pop rock italiani e stranieri. Mercoledì 30 dicembre al Cantonet ci saranno VDZ Set Acustico: la nostra risposta a quel lim"
  },
  {
   "title": "Natale a Feltre",
