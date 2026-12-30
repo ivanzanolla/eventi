@@ -1,13 +1,11 @@
 {
-"generated": "2026-12-30T12:56+01:00",
+"generated": "2026-12-30T21:50+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": false,
-"count": 0,
-"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
-"stale": 19
+"ok": true,
+"count": 29
 },
 {
 "name": "Adorable Belluno",
@@ -25,7 +23,7 @@
 "name": "Veneto Segreto",
 "url": "https://venetosegreto.com/eventi/",
 "ok": true,
-"count": 63
+"count": 66
 },
 {
 "name": "il Tacco di Bacco",
@@ -54,8 +52,10 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
+"stale": 3
 },
 {
 "name": "Musei Civici Treviso",
@@ -512,18 +512,6 @@
 "id": "38648cd44a"
 },
 {
-"title": "Concert di fine anno",
-"cat": "concerti",
-"start": "2026-12-30",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/concert-di-fine-anno?day=2026-12-30",
-"src": "Visit Dolomiti Bellunesi",
-"venue": "Sala conferenze Museo V. Cazzetta",
-"town": "Selva di Cadore",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/concert-di-fine-anno-0cbbe77b-f66e-4853-a3bd-909c5a6c6c15/126016/image-thumb__126016__thumb500/images-trn-1-dc1ba79e-ca28-42cf-b68b-f2cda097686d-99-image.jpg",
-"id": "1cf16e22a4"
-},
-{
 "title": "Equilibri & montagne",
 "cat": "mostre",
 "start": "2026-12-30",
@@ -576,16 +564,17 @@
 "id": "983afc23ea"
 },
 {
-"title": "Musica con Mely & the Moodies",
-"cat": "concerti",
+"title": "Mostra Naturalistica, Geologica e dell' Artigianato",
+"cat": "mostre",
 "start": "2026-12-30",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-mely-the-moodies?day=2026-12-30",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-naturalistica-geologica-e-dell-artigianato",
 "src": "Visit Dolomiti Bellunesi",
-"venue": "Piazza Santa Giustina",
-"town": "Auronzo di Cadore",
+"end": "2027-01-06",
+"venue": "Piazza San Floriano, Pieve",
+"town": "Val di Zoldo",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-mely-the-moodies-e00e59c1-ded7-4f79-b4ca-b6e36af4d08a/124431/image-thumb__124431__thumb500/images-trn-1-da03964c-c21e-44a7-b13f-50d94c53510b-99-image.jpg",
-"id": "308c348a42"
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-naturalistica-geologica-e-dell-artigianato-96019183-cd75-4996-84f8-28e3fbe46228/126361/image-thumb__126361__thumb500/images-trn-1-9a47d081-5a83-4fd4-a0b4-697f9cbba18f-99-image.jpg",
+"id": "c1133d2d1b"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
@@ -686,7 +675,7 @@
 "venue": "Arabba",
 "town": "Livinallongo del Col di Lana",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-canto-te-deum-fine-anno-fc64c433-c2fe-45ca-aa53-8cbe635daeff/124542/image-thumb__124542__thumb500/images-trn-1-a4661793-2221-4047-9251-aae58171b368-99-image.png",
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/messa-solenne-canto-te-deum-fine-anno-fc64c433-c2fe-45ca-aa53-8cbe635daeff/126379/image-thumb__126379__thumb500/images-trn-1-a4661793-2221-4047-9251-aae58171b368-99-image.jpg",
 "id": "beb8a6a1ec"
 },
 {
@@ -1024,6 +1013,7 @@
 "prov": "PD",
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/e4b6f5562131e06f89d845e39807b992.webp",
 "price": "19€",
+"more": 1,
 "id": "ffd25a7218"
 },
 {
@@ -1126,19 +1116,6 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
 "id": "b6e714ffba"
-},
-{
-"title": "Concerto dell'Epifania",
-"cat": "classica",
-"start": "2027-01-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b94b2cd-1cfe-4e27-a27a-2555e90478b3/concerto-dell-epifania",
-"src": "Adorable Belluno",
-"end": "2027-12-01",
-"venue": "Chiesa Santa Maria degli Angeli",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/17bd1fb7-7a35-40b4-b65c-9ab5c947c664/54/coro.jpg",
-"id": "504022fc9d"
 },
 {
 "title": "Concerto dell'Epifania",
@@ -1596,6 +1573,18 @@
 "img": "https://mio.venetosegreto.com/storage/events/thumbs/c7113b0222242cb6aa3f1ff1f7b40986.webp",
 "price": "23€",
 "id": "393f4031f8"
+},
+{
+"title": "L'arte della stampa: visita guidata alla Tipoteca di Cornuda",
+"cat": "visite",
+"start": "2027-01-23",
+"url": "https://venetosegreto.com/evento/l-arte-della-stampa-visita-guidata-alla-tipoteca-di-cornuda/",
+"src": "Veneto Segreto",
+"venue": "Musei",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/acb96eb20ac95ff89aca9fdced310c0c.webp",
+"price": "15€",
+"id": "7e10e55a3a"
 },
 {
 "title": "Treviso e i suoi scorci veneziani",
@@ -2222,6 +2211,18 @@
 "id": "cf7e1344fc"
 },
 {
+"title": "Escursione al Pianoro del Mottolone, nei magici Colli Euganei",
+"cat": "visite",
+"start": "2027-02-20",
+"url": "https://venetosegreto.com/evento/escursione-al-pianoro-del-mottolone-nei-magici-colli-euganei/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "PD",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/f9e04fbe57d5e0de855c6a6d3bc8c280.webp",
+"price": "15€",
+"id": "48860d4f27"
+},
+{
 "title": "Vespri in Cattedrale – Incontro musicale",
 "cat": "classica",
 "start": "2027-02-20",
@@ -2407,6 +2408,18 @@
 "town": "Venezia",
 "prov": "VE",
 "id": "f2babcc9e9"
+},
+{
+"title": "Escursione tra le colline di Asolo, la città dai cento orizzonti",
+"cat": "visite",
+"start": "2027-03-06",
+"url": "https://venetosegreto.com/evento/escursione-tra-le-colline-di-asolo-la-citt-dai-cento-orizzonti/",
+"src": "Veneto Segreto",
+"venue": "Natura e parchi",
+"prov": "TV",
+"img": "https://mio.venetosegreto.com/storage/events/thumbs/c9ae19d7144c13983c5429989b4a0c13.webp",
+"price": "14€",
+"id": "c74db66d20"
 },
 {
 "title": "EVENTO SOCI: VISITA AL GRANDIOSO PALAZZO GUALDO, NEL CUORE DI VICENZA",
