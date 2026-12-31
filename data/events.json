@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-31T13:26+01:00",
+"generated": "2026-12-31T22:01+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
@@ -53,8 +53,10 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
+"stale": 3
 },
 {
 "name": "Musei Civici Treviso",
