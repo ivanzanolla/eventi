@@ -1,13 +1,11 @@
 {
-"generated": "2027-01-01T13:53+01:00",
+"generated": "2027-01-01T22:24+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": false,
-"count": 0,
-"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
-"stale": 17
+"ok": true,
+"count": 26
 },
 {
 "name": "Adorable Belluno",
@@ -54,8 +52,10 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": true,
-"count": 3
+"ok": false,
+"count": 0,
+"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
+"stale": 3
 },
 {
 "name": "Musei Civici Treviso",
@@ -433,19 +433,6 @@
 "id": "4588f64555"
 },
 {
-"title": "Mostra Naturalistica, Geologica e dell' Artigianato",
-"cat": "mostre",
-"start": "2026-12-31",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-naturalistica-geologica-e-dell-artigianato",
-"src": "Visit Dolomiti Bellunesi",
-"end": "2027-01-06",
-"venue": "Piazza San Floriano, Pieve",
-"town": "Val di Zoldo",
-"prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-naturalistica-geologica-e-dell-artigianato-96019183-cd75-4996-84f8-28e3fbe46228/126361/image-thumb__126361__thumb500/images-trn-1-9a47d081-5a83-4fd4-a0b4-697f9cbba18f-99-image.jpg",
-"id": "4b5c48d07c"
-},
-{
 "title": "“Note di rinascita della piccola Fenice”",
 "cat": "classica",
 "start": "2027-01-01",
@@ -499,16 +486,17 @@
 "id": "92197166d1"
 },
 {
-"title": "Musica con Alter Ego",
-"cat": "concerti",
+"title": "Mostra Naturalistica, Geologica e dell' Artigianato",
+"cat": "mostre",
 "start": "2027-01-01",
-"url": "https://www.visitdolomitibellunesi.com/it/eventi/musica-con-alter-ego?day=2027-01-01",
+"url": "https://www.visitdolomitibellunesi.com/it/eventi/mostra-naturalistica-geologica-e-dell-artigianato",
 "src": "Visit Dolomiti Bellunesi",
-"venue": "Piazza Santa Giustina",
-"town": "Auronzo di Cadore",
+"end": "2027-01-06",
+"venue": "Piazza San Floriano, Pieve",
+"town": "Val di Zoldo",
 "prov": "BL",
-"img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-alter-ego-9308f4cf-4793-40ee-ab17-3eebf8e68ec1/124400/image-thumb__124400__thumb500/images-trn-1-e40796a7-ea83-4ede-860c-90876fc9c5fa-99-image.jpg",
-"id": "66f972f414"
+"img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-naturalistica-geologica-e-dell-artigianato-96019183-cd75-4996-84f8-28e3fbe46228/126361/image-thumb__126361__thumb500/images-trn-1-9a47d081-5a83-4fd4-a0b4-697f9cbba18f-99-image.jpg",
+"id": "c13c1520b6"
 },
 {
 "title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
@@ -976,19 +964,6 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/75d36083-9848-4c5a-909d-4de32a70a570/54/Luci_di_Natale_a_Limana.jpg",
 "id": "b6e714ffba"
-},
-{
-"title": "Concerto dell'Epifania",
-"cat": "classica",
-"start": "2027-01-06",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b94b2cd-1cfe-4e27-a27a-2555e90478b3/concerto-dell-epifania",
-"src": "Adorable Belluno",
-"end": "2027-12-01",
-"venue": "Chiesa Santa Maria degli Angeli",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/17bd1fb7-7a35-40b4-b65c-9ab5c947c664/54/coro.jpg",
-"id": "504022fc9d"
 },
 {
 "title": "Concerto dell'Epifania",
