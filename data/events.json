@@ -1,23 +1,25 @@
 {
-"generated": "2027-01-01T22:24+01:00",
+"generated": "2027-01-02T12:32+01:00",
 "sources": [
 {
 "name": "Visit Dolomiti Bellunesi",
 "url": "https://www.visitdolomitibellunesi.com/it/eventi/calendario-eventi",
-"ok": true,
-"count": 26
+"ok": false,
+"count": 0,
+"error": "ReadTimeout: HTTPSConnectionPool(host='www.visitdolomitibellunesi.com', port=443): Read timed out. (read timeout=30)",
+"stale": 16
 },
 {
 "name": "Adorable Belluno",
 "url": "https://adorable.belluno.it/calendar/#/eventi",
 "ok": true,
-"count": 33
+"count": 40
 },
 {
 "name": "Dolomiti Prealpi",
 "url": "https://www.dolomitiprealpi.it/eventi/",
 "ok": true,
-"count": 4
+"count": 3
 },
 {
 "name": "Veneto Segreto",
@@ -35,7 +37,7 @@
 "name": "Teatro La Fenice",
 "url": "https://www.teatrolafenice.it/calendario/",
 "ok": true,
-"count": 105
+"count": 104
 },
 {
 "name": "Circolo Culturale Bellunese",
@@ -52,10 +54,8 @@
 {
 "name": "Museo Salce",
 "url": "https://museiveneto.cultura.gov.it/eventi-e-mostre/mostre",
-"ok": false,
-"count": 0,
-"error": "ConnectTimeout: HTTPSConnectionPool(host='museiveneto.cultura.gov.it', port=443): Max retries exceeded with url: /eventi-e-mostre/mostre?page=0 (Caused by ConnectTimeoutError(<",
-"stale": 3
+"ok": true,
+"count": 3
 },
 {
 "name": "Musei Civici Treviso",
@@ -433,59 +433,6 @@
 "id": "4588f64555"
 },
 {
-"title": "“Note di rinascita della piccola Fenice”",
-"cat": "classica",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/bf395d87-4444-4a03-9510-2949ee1e1aae/-note-di-rinascita-della-piccola-fenice-",
-"src": "Adorable Belluno",
-"time": "17:30",
-"venue": "Teatro della Sena",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c758c69d-c7ea-49bd-915d-875adbe9206d/54/Porticato_Palladiano_ove_%c3%a8_ubicato_il_Teatro_Sena.jpg",
-"more": 2,
-"id": "0bf6c47df6"
-},
-{
-"title": "Cometa del Mondo",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
-"src": "Adorable Belluno",
-"end": "2027-03-01",
-"venue": "Museo dei sogni, memoria, coscienza e presepi",
-"town": "Feltre",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
-"id": "5730c7f2d6"
-},
-{
-"title": "Inclini. Mario/Valentino/Vico.",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "dolomiti Hub",
-"town": "Fonzaso",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
-"id": "dba43a8fae"
-},
-{
-"title": "Mauro Bianchet - Fotografie",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
-"src": "Adorable Belluno",
-"end": "2027-01-31",
-"venue": "Bar da Stringa",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
-"id": "92197166d1"
-},
-{
 "title": "Mostra Naturalistica, Geologica e dell' Artigianato",
 "cat": "mostre",
 "start": "2027-01-01",
@@ -497,84 +444,6 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/mostra-naturalistica-geologica-e-dell-artigianato-96019183-cd75-4996-84f8-28e3fbe46228/126361/image-thumb__126361__thumb500/images-trn-1-9a47d081-5a83-4fd4-a0b4-697f9cbba18f-99-image.jpg",
 "id": "c13c1520b6"
-},
-{
-"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
-"src": "Adorable Belluno",
-"end": "2027-01-17",
-"venue": "Lungo le vie del Borgo San Vittore",
-"town": "Setteville",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
-"id": "fe54ac215e"
-},
-{
-"title": "Natale nella valigia",
-"cat": "classica",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Chiesa di Carve",
-"town": "Borgo Valbelluna",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
-"id": "26045e3e69"
-},
-{
-"title": "Presepi a Natale",
-"cat": "visite",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
-"src": "Adorable Belluno",
-"end": "2027-01-10",
-"venue": "San Gregorio nelle Alpi e frazioni",
-"town": "San Gregorio nelle Alpi",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
-"id": "9b315fa65a"
-},
-{
-"title": "Presepi a ‘Gnan",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
-"src": "Adorable Belluno",
-"end": "2027-01-06",
-"venue": "Casello di Ignan",
-"town": "Santa Giustina",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
-"id": "5a13cd2934"
-},
-{
-"title": "Ski Land - Storie di sci e passione",
-"cat": "mostre",
-"start": "2027-01-01",
-"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/6cc9c982-8de3-44b3-8e78-66e25200d1f1/ski-land---storie-di-sci-e-passione",
-"src": "Adorable Belluno",
-"end": "2027-04-25",
-"venue": "Centro Le Torri, Nevegàl",
-"town": "Belluno",
-"prov": "BL",
-"img": "https://resc.deskline.net/images/TRN/1/1aca0875-eec1-4f14-b517-98c22c390aac/54/Mostra_sci.jpg",
-"id": "19156aa61a"
-},
-{
-"title": "Concerto di Capodanno 2027",
-"cat": "classica",
-"start": "2027-01-01",
-"url": "https://www.teatrolafenice.it/event/concerto-di-capodanno-2027/",
-"src": "Teatro La Fenice",
-"time": "Orario: 11:15",
-"venue": "Teatro La Fenice",
-"town": "Venezia",
-"prov": "VE",
-"img": "https://www.teatrolafenice.it/wp-content/uploads/2021/01/1.jpg",
-"id": "610645590c"
 },
 {
 "title": "Ricci e Poveri",
@@ -627,6 +496,19 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/e9d563c4-7cb4-459f-9924-9f08654c2f21/54/Musica_dal_vivo.jpg",
 "id": "a68f8ea0b7"
+},
+{
+"title": "Cometa del Mondo",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a042bcc8-bf4a-4a23-a201-e136d616293f/cometa-del-mondo",
+"src": "Adorable Belluno",
+"end": "2027-03-02",
+"venue": "Museo dei sogni, memoria, coscienza e presepi",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/0eb80d87-7b0a-42c5-bd35-6498b604a6f3/54/Disegno_cometa.jpg",
+"id": "e6d7e83fda"
 },
 {
 "title": "Concerto di inizio anno del Coro Arcobaleno di Limana",
@@ -692,6 +574,32 @@
 "id": "47652ddec9"
 },
 {
+"title": "Inclini. Mario/Valentino/Vico.",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/a94badcd-34fa-484a-a307-434315fb2b95/inclini--mario-valentino-vico-",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "dolomiti Hub",
+"town": "Fonzaso",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/c6ab2382-598d-4c6c-b4db-f10a66e584f7/54/Tela_colorata.jpg",
+"id": "7f52125e92"
+},
+{
+"title": "Mauro Bianchet - Fotografie",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/9ec5ce07-7aa6-4dee-b318-fcf88c09fc60/mauro-bianchet---fotografie",
+"src": "Adorable Belluno",
+"end": "2027-01-31",
+"venue": "Bar da Stringa",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/f4cb3c13-e50e-4e57-87d7-e7c3a84b8b83/54/foto_di_Bianchet.jpg",
+"id": "272fc5b539"
+},
+{
 "title": "Musica con Black Slivers",
 "cat": "concerti",
 "start": "2027-01-02",
@@ -702,6 +610,71 @@
 "prov": "BL",
 "img": "https://www.visitdolomitibellunesi.com/imports/images/event/musica-con-black-slivers-1c546246-3957-40e2-b249-68aa19a7bd30/124435/image-thumb__124435__thumb500/images-trn-1-c7ec92ba-bb7f-4e62-9b40-a4a018ae3d3a-99-image.jpg",
 "id": "88e9f33889"
+},
+{
+"title": "Natale ad Alano e Presepi nel borgo di S.Vittore",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/14f34299-919e-4e88-b364-bc2ade3a320b/natale-ad-alano-e-presepi-nel-borgo-di-s-vittore",
+"src": "Adorable Belluno",
+"end": "2027-01-17",
+"venue": "Lungo le vie del Borgo San Vittore",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/344beb8e-43c1-4b0b-8dd8-a539bcd59308/54/immagine_presepi.jpg",
+"id": "c63ceb55f8"
+},
+{
+"title": "Natale nella valigia",
+"cat": "classica",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/837e076e-7b6d-4ed5-941c-3fe84d4d5b56/natale-nella-valigia",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Chiesa di Carve",
+"town": "Borgo Valbelluna",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/5533944e-6b0a-42d5-87b9-9e7a463076b5/54/treno.jpg",
+"id": "0e3661bd0d"
+},
+{
+"title": "Presepi a Natale",
+"cat": "visite",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/eff73b15-21a9-49ff-9c55-10be830d7bbc/presepi-a-natale",
+"src": "Adorable Belluno",
+"end": "2027-01-10",
+"venue": "San Gregorio nelle Alpi e frazioni",
+"town": "San Gregorio nelle Alpi",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/cc73bb35-b039-4321-b1e1-5a98319de94c/54/Presepi_a_Natale.jpg",
+"id": "ff1ce3f48c"
+},
+{
+"title": "Presepi a ‘Gnan",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/3cd74a38-bd26-4c00-b6fd-fc74c1ea4d5f/presepi-a--gnan",
+"src": "Adorable Belluno",
+"end": "2027-01-06",
+"venue": "Casello di Ignan",
+"town": "Santa Giustina",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/64cce2d0-880c-4a76-9a54-ebb09c7f8d3c/54/presepe.jpg",
+"id": "80e6325dba"
+},
+{
+"title": "Ski Land - Storie di sci e passione",
+"cat": "mostre",
+"start": "2027-01-02",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/6cc9c982-8de3-44b3-8e78-66e25200d1f1/ski-land---storie-di-sci-e-passione",
+"src": "Adorable Belluno",
+"end": "2027-04-25",
+"venue": "Centro Le Torri, Nevegàl",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1aca0875-eec1-4f14-b517-98c22c390aac/54/Mostra_sci.jpg",
+"id": "c3fba47667"
 },
 {
 "title": "Sperimentazioni",
@@ -878,6 +851,19 @@
 "id": "739cad78df"
 },
 {
+"title": "Concerto di Natale",
+"cat": "classica",
+"start": "2027-01-04",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/563c57db-649d-485e-aed7-6ed4afa189ef/concerto-di-natale",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "Chiesa di Orzes",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/2eeef8bd-7d8f-4283-bb97-83ae02ab1cd6/54/Coro_Castion.jpg",
+"id": "137f0d76da"
+},
+{
 "title": "Concerto Coro Val di Zoldo bambini e giovani",
 "cat": "classica",
 "start": "2027-01-04",
@@ -966,6 +952,32 @@
 "id": "b6e714ffba"
 },
 {
+"title": "Concerto di Natale",
+"cat": "concerti",
+"start": "2027-01-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/625c4a89-6da6-410b-b392-6394a48714dc/concerto-di-natale",
+"src": "Adorable Belluno",
+"time": "17:30",
+"venue": "Chiesa di San Fermo",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/1ff098f4-a7df-4ac5-a1ec-a7cea2f4d688/54/Coro.jpg",
+"id": "4a025cc2ad"
+},
+{
+"title": "Concerto dell'Epifania",
+"cat": "classica",
+"start": "2027-01-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/0b94b2cd-1cfe-4e27-a27a-2555e90478b3/concerto-dell-epifania",
+"src": "Adorable Belluno",
+"end": "2027-12-01",
+"venue": "Chiesa Santa Maria degli Angeli",
+"town": "Feltre",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/17bd1fb7-7a35-40b4-b65c-9ab5c947c664/54/coro.jpg",
+"id": "504022fc9d"
+},
+{
 "title": "Concerto dell'Epifania",
 "cat": "classica",
 "start": "2027-01-06",
@@ -1027,6 +1039,20 @@
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/fed0b3ec-5375-4671-9454-020c8c083771/54/immagine_archi_color_oro_e_azzurro.jpg",
 "id": "071b7a9594"
+},
+{
+"title": "\"Quisquilie e bazzecole!!!\"...",
+"cat": "concerti",
+"start": "2027-01-09",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/faecce26-7629-40e2-960b-45bb7846b2ec/-quisquilie-e-bazzecole-------",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "centro culturale Bice Lazzari",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/771198e5-17f7-4387-9827-7323b943f827/54/Maschera.jpg",
+"more": 3,
+"id": "141276da6c"
 },
 {
 "title": "Tributo a Morricone - Film history",
@@ -1119,14 +1145,14 @@
 "title": "Marta e Leonardo MABILIA",
 "cat": "classica",
 "start": "2027-01-10",
-"url": "https://belcircolo.org/leonardo-mabilia-pianoforte/",
-"src": "Circolo Culturale Bellunese",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/ff672407-62cd-4e31-91f4-1520aa7908c6/marta-e-leonardo-mabilia",
+"src": "Adorable Belluno",
 "time": "10:30",
-"venue": "Auditorium Comunale Ingresso libero, con contributo responsabile.",
+"venue": "Auditorium Comunale",
 "town": "Belluno",
 "prov": "BL",
-"img": "https://belcircolo.org/wp-content/uploads/2026/12/Leonardo-e-Marta-Mabilia-600x400.jpeg",
-"id": "671669000e"
+"img": "https://resc.deskline.net/images/TRN/1/38fa544c-8cf4-4904-98e1-0c6ea0e52d9a/54/MABILIA.jpg",
+"id": "dbddb282d7"
 },
 {
 "title": "Echi veneziani, da Vivaldi a Rossini",
@@ -1239,6 +1265,19 @@
 "img": "https://belcircolo.org/wp-content/uploads/2026/11/il-duo-violino-pianoforte-domenico-nordio-e-roberto-plano-al-teatro-alighieri--600x394.jpg",
 "price": "Interi € 20; Soci € 15; Studenti € 5.",
 "id": "7f3e2fd50c"
+},
+{
+"title": "Domenico Nordio e Roberto Plano",
+"cat": "classica",
+"start": "2027-01-16",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/abb87e73-bdd4-4486-a2ca-b121cd7773f5/domenico-nordio-e-roberto-plano",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "Auditorium Comunale",
+"town": "Belluno",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/aa902239-879e-41e6-ac29-4ebc8ea246d5/54/Nordio_e_Plano.jpg",
+"id": "5bb2b6e97b"
 },
 {
 "title": "LA BASILICA DEI FRARI A VENEZIA",
@@ -1908,6 +1947,19 @@
 "id": "561821c09b"
 },
 {
+"title": "\"Quisquilie e bazzecole!!!\"...",
+"cat": "concerti",
+"start": "2027-02-13",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/faecce26-7629-40e2-960b-45bb7846b2ec/-quisquilie-e-bazzecole-------",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "centro culturale Bice Lazzari",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/771198e5-17f7-4387-9827-7323b943f827/54/Maschera.jpg",
+"id": "28f18782b3"
+},
+{
 "title": "EVENTO SOCI: Alla scoperta della Libreria Roberti di Bassano del Grappa",
 "cat": "visite",
 "start": "2027-02-13",
@@ -2007,6 +2059,7 @@
 "town": "Feltre",
 "prov": "BL",
 "img": "https://resc.deskline.net/images/TRN/1/c758c69d-c7ea-49bd-915d-875adbe9206d/54/Porticato_Palladiano_ove_%c3%a8_ubicato_il_Teatro_Sena.jpg",
+"more": 1,
 "id": "7e7c660f8a"
 },
 {
@@ -2184,6 +2237,19 @@
 "id": "00c155a5c7"
 },
 {
+"title": "\"Quisquilie e bazzecole!!!\"...",
+"cat": "concerti",
+"start": "2027-02-27",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/faecce26-7629-40e2-960b-45bb7846b2ec/-quisquilie-e-bazzecole-------",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "centro culturale Bice Lazzari",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/771198e5-17f7-4387-9827-7323b943f827/54/Maschera.jpg",
+"id": "e3f78b3cad"
+},
+{
 "title": "EVENTO SOCI: VISITA GUIDATA ALLA STORICA CANTINA IL PIANZIO",
 "cat": "visite",
 "start": "2027-02-27",
@@ -2256,6 +2322,19 @@
 "town": "Venezia",
 "prov": "VE",
 "id": "f2babcc9e9"
+},
+{
+"title": "\"Quisquilie e bazzecole!!!\"...",
+"cat": "concerti",
+"start": "2027-03-06",
+"url": "https://adorable.belluno.it/calendar/#/eventi/TRN/faecce26-7629-40e2-960b-45bb7846b2ec/-quisquilie-e-bazzecole-------",
+"src": "Adorable Belluno",
+"time": "20:30",
+"venue": "centro culturale Bice Lazzari",
+"town": "Setteville",
+"prov": "BL",
+"img": "https://resc.deskline.net/images/TRN/1/771198e5-17f7-4387-9827-7323b943f827/54/Maschera.jpg",
+"id": "9d542ca8a4"
 },
 {
 "title": "Escursione tra le colline di Asolo, la città dai cento orizzonti",

@@ -1,7 +1,7 @@
 [
  {
   "title": "Le escursioni con Dolomiti Trek&Hike",
-  "date": "2027-01-01T00:00:00",
+  "date": "2027-01-02T00:00:00",
   "town": "Belluno",
   "place": "Monte Avena",
   "reason": "nessuna categoria",
@@ -9,7 +9,7 @@
  },
  {
   "title": "Speciale vacanze di Natale con il Mazarol",
-  "date": "2027-01-01T00:00:00",
+  "date": "2027-01-02T00:00:00",
   "town": "Limana",
   "place": "Dolomiti Bellunesi",
   "reason": "nessuna categoria",
@@ -17,67 +17,11 @@
  },
  {
   "title": "Laboratorio di Musical – Musical On Stage",
-  "date": "2027-01-01T00:00:00",
+  "date": "2027-01-02T00:00:00",
   "town": "Alpago",
   "place": "Alpago (BL)",
   "reason": "nessuna categoria",
   "desc": "Musical On Stage – Laboratorio di Arti Sceniche propone un percorso dedicato al mondo del musical e del teatro, pensato per bambini, ragazzi e adulti dai 6 anni in su. Durante il laboratorio i parteci"
- },
- {
-  "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
-  "date": "2027-01-01T00:00:00",
-  "town": "Pedavena",
-  "place": "vie di Teven e Travagola e Facen",
-  "reason": "nessuna categoria",
-  "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
- },
- {
-  "title": "Dalle viscere della Terra.",
-  "date": "2027-01-01T09:00:00",
-  "town": "Feltre",
-  "place": "Museo Diocesano",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
- },
- {
-  "title": "Casartigiani Belluno Dolomiti",
-  "date": "2027-01-01T10:00:00",
-  "town": "Belluno",
-  "place": "Urban Hub",
-  "reason": "nessuna categoria",
-  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
- },
- {
-  "title": "Natale a Belluno",
-  "date": "2027-01-01T10:00:00",
-  "town": "Belluno",
-  "place": "Piazza dei Martiri",
-  "reason": "nessuna categoria",
-  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
- },
- {
-  "title": "L'architettura svelata. Giuseppe Segusini",
-  "date": "2027-01-01T10:00:00",
-  "town": "Feltre",
-  "place": "Galleria d'arte moderna Rizzarda",
-  "reason": "nessuna categoria",
-  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
- },
- {
-  "title": "Passeggiare tra i presepi di Col e Pagogna",
-  "date": "2027-01-01T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Col e Pagogna",
-  "reason": "nessuna categoria",
-  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
- },
- {
-  "title": "Chi non cammina il primo dell'anno, non cammina tutto l'anno!",
-  "date": "2027-01-01T10:00:00",
-  "town": "Borgo Valbelluna",
-  "place": "Partenza dal Rifugio Pranolz",
-  "reason": "nessuna categoria",
-  "desc": "Un percorso facile di circa 7 km, adatto anche a chi vuole iniziare l'anno con una bella passeggiata all'aria aperta.E una volta tornati al rifugio, ci scalderemo con un aperitivo caldo! 1° gennaio | "
  },
  {
   "title": "Torneo di calcio a 5",
@@ -86,6 +30,54 @@
   "place": "Palestra comunale di Lamon",
   "reason": "nessuna categoria",
   "desc": "Torneo di calcio a 5 presso la palestra comunale di LamonIscrizioni entro il 30/12Iscrizione squadra: 120 euro Memorial Daniel Tollardo"
+ },
+ {
+  "title": "Presepi ed addobbi tra Teven,Travagola e Facen",
+  "date": "2027-01-02T00:00:00",
+  "town": "Pedavena",
+  "place": "vie di Teven e Travagola e Facen",
+  "reason": "nessuna categoria",
+  "desc": " Oltre 130 tra presepi e addobbi per le vie del paese"
+ },
+ {
+  "title": "Dalle viscere della Terra.",
+  "date": "2027-01-02T09:00:00",
+  "town": "Feltre",
+  "place": "Museo Diocesano",
+  "reason": "nessuna categoria",
+  "desc": "Un percorso in 12 sezioni tematiche, a cura di Matteo Melchiorre, che ricostruisce la filiera metallurgica e manifatturiera del Cinquecento nel territorio feltrino. Non si tratta una sfilata di pezzi "
+ },
+ {
+  "title": "Casartigiani Belluno Dolomiti",
+  "date": "2027-01-02T10:00:00",
+  "town": "Belluno",
+  "place": "Urban Hub",
+  "reason": "nessuna categoria",
+  "desc": "Casartigiani Belluno promuove e valorizza il saper fare artigiano e le eccellenze del territorio attraverso una rassegna di incontri e appuntamenti dedicati alle professionalità, alle tradizioni e all"
+ },
+ {
+  "title": "Natale a Belluno",
+  "date": "2027-01-02T10:00:00",
+  "town": "Belluno",
+  "place": "Piazza dei Martiri",
+  "reason": "nessuna categoria",
+  "desc": "Belluno si trasforma in un incantevole villaggio natalizio, dove l'atmosfera festosa dei mercatini avvolge il centro storico in un abbraccio di luci e tradizioni. Una città che si prepara ad accoglier"
+ },
+ {
+  "title": "L'architettura svelata. Giuseppe Segusini",
+  "date": "2027-01-02T10:00:00",
+  "town": "Feltre",
+  "place": "Galleria d'arte moderna Rizzarda",
+  "reason": "nessuna categoria",
+  "desc": "Un viaggio nella mente e nella matita di Giuseppe Segusini, tra architetture realizzate e visioni rimaste sulla carta.La città di Feltre omaggia così l'artista a 150 anni dalla morte. Architetto, dise"
+ },
+ {
+  "title": "Passeggiare tra i presepi di Col e Pagogna",
+  "date": "2027-01-02T10:00:00",
+  "town": "Borgo Valbelluna",
+  "place": "Col e Pagogna",
+  "reason": "nessuna categoria",
+  "desc": "Un'iniziativa nata dall'idea del Comitato frazionale per la chiesa di Col che da tempo si impegna nelle raccolte fondi a favore del restauro del campanile dichiarato pericolante della bella chiesetta "
  },
  {
   "title": "La Befana degli alpini",
@@ -134,14 +126,6 @@
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
   "desc": "Domenica 3 gennaio, tra le vie del centro, tutti i bambini sono chiamati a partecipare al gioco interattivo \"Escape room\".Gioco di enigmi per bambini e ragazzi dai 6 ai 12 anni. Due turni dispnibili: "
- },
- {
-  "title": "Ritrovarsi con l'Auser",
-  "date": "2027-01-03T14:00:00",
-  "town": "Pedavena",
-  "place": "Sede Auser",
-  "reason": "nessuna categoria",
-  "desc": "Da dicembre 2026 a marzo 2027 l’amministrazione comunale in collaborazione con l'Auser propone a Pedavena \"Ritrovarsi con l'Auser\", un ciclo di quattro incontri per pensare, condividere e crescere ins"
  },
  {
   "title": "Laboratorio con Fabio",
@@ -205,7 +189,7 @@
   "town": "Belluno",
   "place": "Piazza dei Martiri",
   "reason": "nessuna categoria",
-  "desc": "Mercoledì 6 gennaio dalle 10:00 si terrà il tradizionale evento La Befana del Vigile presso Piazza dei Martiri, a cura del Comune di Belluno e del Circolo Bellunese Auto Moto d'epoca Berto Gidoni.Even"
+  "desc": "Mercoledì 6 gennaio dalle 10:00 si terrà il tradizionale evento La Befana del Vigile presso Piazza dei Martiri, a cura del Comune di Belluno e del Circolo Bellunese Auto Moto d'epoca Berto Gidoni.PROG"
  },
  {
   "title": "Coccole da leggere",
@@ -222,6 +206,14 @@
   "place": "Biblioteca Civica di Palazzo Crepadona",
   "reason": "nessuna categoria",
   "desc": "La Biblioteca civica di Belluno, ogni venerdì del mese di ottobre ripropone il progetto “Attenti al libro!”, con letture ad alta voce per bambini dai 3 ai 7 anni. Le letture saranno curate dalle brave"
+ },
+ {
+  "title": "Capire il passato per costruire il futuro",
+  "date": "2027-01-08T18:00:00",
+  "town": "Belluno",
+  "place": "Palazzo Crepadona",
+  "reason": "nessuna categoria",
+  "desc": "Venerdì 8 gennaio alle ore 18:00 presso Palazzo Crepadona si terrà la conferenza \"Capire il passato per costruire il futuro - La lezione civile di Giuliano Procacci. Dai banchi del liceo alla cattedra"
  },
  {
   "title": "Il giudizio: la prigione dell'anima",
@@ -256,6 +248,14 @@
   "desc": "È la prima sagra di paese dell’anno solare e ormai sono oltrequarant'anni che l’intero Feltrino aspetta la Festa di San Marcello a Umin per fare un tuffo tra fede, tradizione e antichi sapori, come ri"
  },
  {
+  "title": "Ritrovarsi con l'Auser",
+  "date": "2027-01-13T14:00:00",
+  "town": "Pedavena",
+  "place": "Sede Auser",
+  "reason": "nessuna categoria",
+  "desc": "Da dicembre 2026 a marzo 2027 l’amministrazione comunale in collaborazione con l'Auser propone a Pedavena \"Ritrovarsi con l'Auser\", un ciclo di quattro incontri per pensare, condividere e crescere ins"
+ },
+ {
   "title": "Madre per sempre",
   "date": "2027-01-13T20:45:00",
   "town": "Belluno",
@@ -264,12 +264,28 @@
   "desc": "Mercoledì 13 gennaio alle ore 20:45 si terrà lo spettacolo \"Madre per sempre\", della 50^ Stagione di Prosa al Teatro Comunale Dino Buzzati. Madre per sempre (titolo originale Tocar mare) è un testo te"
  },
  {
+  "title": "Read & Chat",
+  "date": "2027-01-14T16:30:00",
+  "town": "Belluno",
+  "place": "Biblioteca Civica di Palazzo Crepadona",
+  "reason": "nessuna categoria",
+  "desc": "Giovedì 5 novembre, 14 gennaio e 11 febbraio alle ore 16:30 si terrà \"Read & Chat\", il book Club in lingua inglese della Biblioteca Civica di Belluno.Vuoi leggere in lingua originale e allenare la con"
+ },
+ {
   "title": "I giovedì del CAI di Feltre",
   "date": "2027-01-14T20:30:00",
   "town": "Feltre",
   "place": "Sala rappresentanza confindustria e Pedavena",
   "reason": "nessuna categoria",
   "desc": "15/10Titolo: \"MONTE PAVIONE - Tra storia e natura\" Luogo e orario: Sala Confindustria Palazzo Bianco - Feltre | ore 20.30 Collaborazione: Serata in collaborazione con TAM Presentazione: Conferenza pre"
+ },
+ {
+  "title": "Gran Casinò. Storie di chi gioca sulla pelle degli altri",
+  "date": "2027-01-15T20:30:00",
+  "town": "Feltre",
+  "place": "Auditorium Canossiane",
+  "reason": "nessuna categoria",
+  "desc": "Storie di chi gioca sulla pelle degli altri L'azzardo è un cancro sociale\" dichiarava Papa Bergoglio, che lo definiva “un flagello al pari del narcotraffico”.Prima del 1994 l’AZZARDO era un problema. "
  },
  {
   "title": "Atto zero. Scuola di teatro",
@@ -286,6 +302,14 @@
   "place": "Teatro San Gaetano",
   "reason": "nessuna categoria",
   "desc": "Due giovani attori. Cosimo e Margherita. Un testo da mettere in scena. Romeo e Giulietta. Muoiono tutti non mette in scena uno spettacolo, ma tutti i materiali che ruotano attorno alla sua realizzazio"
+ },
+ {
+  "title": "Lecturas y charlas",
+  "date": "2027-01-19T16:30:00",
+  "town": "Belluno",
+  "place": "Biblioteca Civica di Palazzo Crepadona",
+  "reason": "nessuna categoria",
+  "desc": "Nuovo gruppo di lettura in lingua spagnola animato da Cecilia Perin, presso Palazzo Crepadona, Sala didattica 2° piano.L’iniziativa è pensata per chi desidera condividere il piacere della lettura e de"
  },
  {
   "title": "Festival Miramonti: quattro serate di cinema e riflessione sulla montagna",
@@ -312,12 +336,28 @@
   "desc": "Giovedì 21 gennaio alle ore 21:00 si terrà lo spettacolo \"Lettere dall'Aldilà\", presso il Teatro Comunale Dino Buzzati. Quanto spazio occupa quello che non c’è più? Elio non sa piangere, non ci riesce"
  },
  {
+  "title": "Disarmare il futuro: Magistero ecclesiale e Costituzione italiana",
+  "date": "2027-01-22T18:00:00",
+  "town": "Belluno",
+  "place": "Centro Giovanni XXIII",
+  "reason": "nessuna categoria",
+  "desc": "Venerdì 22 gennaio alle ore 18:00 si terrà la conferenza \"Disarmare il futuro: Magistero ecclesiale e Costituzione italiana\", presso il Teatro del Centro Giovanni XXIII.L’Ufficio per la Comunicazione "
+ },
+ {
   "title": "Magia e fatica del crescere. Lettere a una fata.",
   "date": "2027-01-22T18:00:00",
   "town": "Borgo Valbelluna",
   "place": "Biblioteca Trichiana",
   "reason": "nessuna categoria",
   "desc": "Presenta Antonella Giacomini Ingresso libero. Patrizia Dalla Rosa è una nota studiosa feltrina dell’opera di Dino Buzzati, cui dedica da oltre trent’anni attività di ricerca, divulgazione e curatela. "
+ },
+ {
+  "title": "Pedali e altre storie",
+  "date": "2027-01-22T20:30:00",
+  "town": "Belluno",
+  "place": "Sala Bianchi",
+  "reason": "nessuna categoria",
+  "desc": "Ciclo di serate “Pedali e altre storie”, dedicato ai viaggi in bicicletta e al cicloturismo, organizzato dalla FIAB Belluno APS che si svolgeranno in Sala Bianchi alle ore 20:45. Venerdì 22 gennaio: L"
  },
  {
   "title": "Tape - La registrazione",
